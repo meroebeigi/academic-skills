@@ -22,17 +22,57 @@ This skill collection is shared by **Apply to Scandinavia**.
 | Outreach | [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Prepare personalized initial and follow-up drafts | Word document with drafts and source notes |
 | Workflow | [Academic application workflow](skills/workflows/academic-application-workflow/SKILL.md) | Build a LaTeX CV, find professors, draft outreach, tailor applications, and find open positions | CV source and PDF when buildable, verified shortlists, and outreach drafts |
 
-## Suggested workflows
+## Academic application workflow
 
-For the full academic application workflow, install the workflow skill and the companion skills you need from the catalog. In Codex, start with `Use $academic-application-workflow to create my LaTeX CV and guide my PhD search.` Bring your existing CV or academic notes and your research interests. Attach your CV in the chat or share a local file path to resume at professor discovery. The workflow can start at any stage and returns to CV tailoring once you select a posting.
+[Download the editable LaTeX CV template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/codex/academic-application-workflow/skills/workflows/academic-application-workflow/assets/academic-cv.tex) or [view the source](skills/workflows/academic-application-workflow/assets/academic-cv.tex). Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
 
-- Master's applications: find programmes, then tailor the CV to each selected programme.
-- PhD applications: find supervisors, tailor the CV to the opportunity, then draft outreach using the verified shortlist.
-- Postdoctoral applications: tailor the CV to a specific research posting. Supervisor discovery can also support collaborator research; the email skill is specifically for PhD inquiries.
+```powershell
+tectonic --untrusted academic-cv.tex
+# Or, with pdfLaTeX installed
+pdflatex -halt-on-error academic-cv.tex
+```
+
+Tectonic may need network access on the first run to fetch its LaTeX bundle. A successful build writes `academic-cv.pdf`. If you already have a CV, attach it in Codex and start at supervisor discovery.
+
+### How the automation works
+
+```mermaid
+flowchart TD
+    A["Academic notes or existing CV"] --> B["Reusable LaTeX CV and PDF"]
+    B --> C["Verified supervisor shortlist"]
+    C --> D["Personalized outreach drafts"]
+    D --> E{"Posting selected?"}
+    E -->|Yes| F["Tailored CV for that posting"]
+    E -->|No| G["Live search for open positions"]
+    F --> G
+    G -->|Applicant selects a posting| F
+```
+
+| Step | What Codex does | What the applicant provides or reviews |
+| --- | --- | --- |
+| 1. Create a CV | Uses academic evidence to fill the LaTeX template and compiles a PDF when a compiler is available. | Academic notes or an existing CV, plus a review of the master CV. |
+| 2. Find professors | Searches official university and lab sources. Produces a shortlist with profile links, fit evidence, and search coverage. | Research interests, target countries, and search preferences. |
+| 3. Draft outreach | Reuses the master CV and supervisor shortlist to draft individualized PhD emails for review. | Recipients or shortlist, the main inquiry, and a signature. The applicant chooses which drafts to send. |
+| 4. Tailor the CV | Matches a posting’s criteria to evidence from the master CV and creates a separate version for that target. | A selected posting or programme description and a review of the tailored CV. |
+| 5. Find open positions | Searches university and lab vacancy pages and academic job boards. Deduplicates listings and records deadlines, funding when stated, and official links. | Target level, location, and any funding or start-date requirements. |
+
+### Try it with an example
+
+After [installing the skills](#installation), attach your notes or CV privately in Codex and use this sample prompt. Adapt the research area and countries to your search.
+
+> Use $academic-application-workflow. Create a LaTeX CV from my attached notes, then use it to find PhD supervisors in coastal ecology in Denmark and Sweden. Prepare drafts that ask whether they are accepting PhD students. Search for open positions and use the posting I select to tailor my CV.
+
+The workflow carries the **master CV** into discovery, outreach, and tailoring. It passes the **verified supervisor shortlist** into outreach and the **selected posting** into tailoring. You can resume from any existing artifact, including by attaching the CV in a new chat. Keep completed CVs and drafts private.
 
 ## Installation
 
-Download or clone this repository. Copy each desired skill folder into your Codex skills directory, typically `~/.codex/skills/` (Windows: `%USERPROFILE%\.codex\skills\`). Copy the folder containing `SKILL.md`, not the enclosing category folder. If `CODEX_HOME` is configured, use its `skills` directory. Review existing versions before replacing them.
+Clone the branch below to get the workflow, template, and companion skills together.
+
+```sh
+git clone --branch codex/academic-application-workflow --single-branch https://github.com/meroebeigi/academic-skills.git
+```
+
+Copy each desired skill folder into your Codex skills directory, typically `~/.codex/skills/` (Windows: `%USERPROFILE%\.codex\skills\`). Copy the folder containing `SKILL.md`, not the enclosing category folder. If `CODEX_HOME` is configured, use its `skills` directory. Review existing versions before replacing them.
 
 Category directories organize this repository; installed skills are individual folders:
 
