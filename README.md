@@ -20,7 +20,6 @@ This skill collection is shared by **Apply to Scandinavia**.
 | Discovery | [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Identify and verify research-fit supervisors and collaborators | Sourced Excel shortlist and coverage |
 | Applications | [Tailor academic CV](skills/applications/tailor-resume/SKILL.md) | Adapt every applicable CV section for master's, PhD, or postdoctoral applications | Complete tailored academic CV |
 | Outreach | [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Prepare personalized initial and follow-up drafts | Word document with drafts and source notes |
-
 | Workflow | [Academic application workflow](skills/workflows/academic-application-workflow/SKILL.md) | Build a LaTeX CV, find professors, draft outreach, tailor applications, and find open positions | CV source and PDF when buildable, verified shortlists, and outreach drafts |
 
 ## Suggested workflows
