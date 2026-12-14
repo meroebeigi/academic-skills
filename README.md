@@ -21,7 +21,11 @@ This skill collection is shared by **Apply to Scandinavia**.
 | Applications | [Tailor academic CV](skills/applications/tailor-resume/SKILL.md) | Adapt every applicable CV section for master's, PhD, or postdoctoral applications | Complete tailored academic CV |
 | Outreach | [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Prepare personalized initial and follow-up drafts | Word document with drafts and source notes |
 
+| Workflow | [Academic application workflow](skills/workflows/academic-application-workflow/SKILL.md) | Build a LaTeX CV, find professors, draft outreach, tailor applications, and find open positions | CV source and PDF when buildable, verified shortlists, and outreach drafts |
+
 ## Suggested workflows
+
+For the full academic application workflow, install the workflow skill and the companion skills you need from the catalog. In Codex, start with `Use $academic-application-workflow to create my LaTeX CV and guide my PhD search.` Bring your existing CV or academic notes and your research interests. Attach your CV in the chat or share a local file path to resume at professor discovery. The workflow can start at any stage and returns to CV tailoring once you select a posting.
 
 - Master's applications: find programmes, then tailor the CV to each selected programme.
 - PhD applications: find supervisors, tailor the CV to the opportunity, then draft outreach using the verified shortlist.
@@ -39,6 +43,8 @@ skills/
   find-academic-supervisors/SKILL.md
   tailor-resume/SKILL.md
   draft-phd-supervisor-emails/SKILL.md
+  academic-application-workflow/SKILL.md
+  academic-application-workflow/assets/academic-cv.tex
 ```
 
 ## Example requests
