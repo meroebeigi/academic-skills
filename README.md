@@ -2,15 +2,13 @@
 
 Reusable Codex skills for discovering academic opportunities, preparing applications, and drafting research outreach.
 
-## Apply to Scandinavia
+## About the project
 
-This skill collection is shared by **Apply to Scandinavia**.
+I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping people apply to universities and research positions in Scandinavia through **Apply to Scandinavia**. I built this collection so others can automate parts of their own academic applications, from finding supervisors and open positions to drafting outreach emails and tailoring their CVs.
 
-خوشحال می‌شویم اگر ما را به دوستانتان معرفی کنید.
-
-- **Telegram channel / کانال تلگرام:** [@applytoscandinavian](https://t.me/applytoscandinavian)
-- **Discussion group / گروه تبادل:** [@applydenmarkfinland](https://t.me/applydenmarkfinland)
-- **Instagram / اینستاگرام:** [@applytoscandinavian](https://instagram.com/applytoscandinavian)
+- Telegram channel [@applytoscandinavian](https://t.me/applytoscandinavian)
+- Telegram discussion group [@applydenmarkfinland](https://t.me/applydenmarkfinland)
+- Instagram [@applytoscandinavian](https://instagram.com/applytoscandinavian)
 
 ## Skills
 
