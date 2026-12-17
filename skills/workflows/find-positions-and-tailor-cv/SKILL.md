@@ -11,7 +11,7 @@ Ask together for missing essentials. Obtain a readable CV or evidence-based prof
 
 ## Find and verify openings
 
-Search live across university vacancy portals, lab sites, and academic boards such as EURAXESS and Academic Positions. Use the original institution's posting to check that applications are open, identify the deadline and time zone where stated, and verify application requirements and funding. Deduplicate by official URL or vacancy ID. Record the date checked. Mark rolling deadlines and unspecified details accordingly. List leads without a current official source separately. If browsing is unavailable, state what could be assessed from supplied posting text and which openings need verification.
+Start with [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) and [Academic Positions](https://academicpositions.com/find-jobs) for both role types. Add [FindAPhD](https://www.findaphd.com/PhDs/) for doctoral searches and [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) when Norway is in scope. Filter by selected country and role level, then check relevant university and lab careers pages for openings missed by the boards. Record the sources searched and any coverage limits. Use the original institution's posting to check that applications are open, identify the deadline and time zone where stated, and verify application requirements and funding. Deduplicate by official URL or vacancy ID. Record the date checked. Mark rolling deadlines and unspecified details accordingly. List leads without a current official source separately. If browsing is unavailable, state what could be assessed from supplied posting text and which openings need verification.
 
 ## Assess fit and chances
 
