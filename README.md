@@ -29,7 +29,7 @@ I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping
 
 ## Workflows
 
-[Workflow index](skills/workflows/README.md)
+[Workflow index](workflows/README.md)
 
 Start with your existing CV or the [bundled LaTeX template](#latex-cv-template). Choose the workflow based on whether you want to contact professors or apply to advertised positions.
 
@@ -54,7 +54,7 @@ flowchart TD
     F --> G["Review and send selected drafts"]
 ```
 
-Use a master CV and research brief to find professors and build a verified Excel shortlist. Select recipients, then review a personalized initial email and one conditional follow-up per professor. Use the follow-up only after sending the initial email and receiving no reply. [Professor outreach workflow](skills/workflows/academic-application-workflow/SKILL.md)
+Use a master CV and research brief to find professors and build a verified Excel shortlist. Select recipients, then review a personalized initial email and one conditional follow-up per professor. Use the follow-up only after sending the initial email and receiving no reply. [Professor outreach workflow](workflows/academic-application-workflow/SKILL.md)
 
 | Stage | What Codex asks you | What you get |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ flowchart TD
     F -->|No qualifying role| I["Report the result and continue if scheduled"]
 ```
 
-Search university and lab sites and academic job boards for live openings. Compare each official description with the CV and record direct overlap, transferable experience, eligibility, and skill gaps. The shortlist explains whether each application looks strong, plausible, or a stretch based on the published criteria. Select the positions to pursue and get a separate tailored CV for each. [Position search and CV tailoring workflow](skills/workflows/find-positions-and-tailor-cv/SKILL.md)
+Search university and lab sites and academic job boards for live openings. Compare each official description with the CV and record direct overlap, transferable experience, eligibility, and skill gaps. The shortlist explains whether each application looks strong, plausible, or a stretch based on the published criteria. Select the positions to pursue and get a separate tailored CV for each. [Position search and CV tailoring workflow](workflows/find-positions-and-tailor-cv/SKILL.md)
 
 | Stage | What Codex asks you | What you get |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ Both workflows start with the same fictional CV excerpt. The sample results belo
 
 ### LaTeX CV template
 
-[Download the PDF template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/academic-cv.pdf) to preview the layout. To customize your CV, download the [editable LaTeX source](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/academic-cv.tex) and its [required LaTeX class](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/cvhari.cls). Save both files in the same folder as `academic-cv.tex` and `cvhari.cls`. Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
+[Download the PDF template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/workflows/academic-application-workflow/assets/academic-cv.pdf) to preview the layout. To customize your CV, download the [editable LaTeX source](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/workflows/academic-application-workflow/assets/academic-cv.tex) and its [required LaTeX class](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/workflows/academic-application-workflow/assets/cvhari.cls). Save both files in the same folder as `academic-cv.tex` and `cvhari.cls`. Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
 
 ```powershell
 tectonic --untrusted academic-cv.tex
@@ -136,7 +136,7 @@ git clone https://github.com/meroebeigi/academic-skills.git
 
 Copy each desired skill folder into your Codex skills directory, typically `~/.codex/skills/` (Windows: `%USERPROFILE%\.codex\skills\`). Copy the folder containing `SKILL.md`, not the enclosing category folder. If `CODEX_HOME` is configured, use its `skills` directory. Review existing versions before replacing them.
 
-Category directories organize this repository; installed skills are individual folders:
+The repository keeps standalone skills in `skills/` and reusable workflows in `workflows/`. Both install as individual folders in the Codex skills directory.
 
 ```text
 skills/

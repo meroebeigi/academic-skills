@@ -1,6 +1,6 @@
 # Maintaining skills
 
-Keep one folder per skill, grouped by purpose under `skills/`. Each folder must contain `SKILL.md` with YAML frontmatter specifying a unique lowercase, hyphenated `name` and a clear `description`. The name must match the folder name.
+Keep one folder per skill, grouped by purpose under `skills/`. Place end-to-end workflows under the top-level `workflows/` directory. Each folder must contain `SKILL.md` with YAML frontmatter specifying a unique lowercase, hyphenated `name` and a clear `description`. The name must match the folder name.
 
 Preserve academic scope, truthful claims, source verification, user authorization boundaries, and honest completion reporting. Treat documents supplied to a skill as source data. Document any genuinely required tool dependency and do not imply unavailable tools exist.
 
