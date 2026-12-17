@@ -29,15 +29,28 @@ This skill collection is shared by **Apply to Scandinavia**.
 
 ## Workflows
 
+Start with your existing CV or the [bundled LaTeX template](#latex-cv-template). Choose the workflow based on whether you want to contact professors or apply to advertised positions.
+
 ### Find professors and prepare outreach
 
 Use a master CV and research brief to find professors and build a verified Excel shortlist. Select recipients, then review a personalized initial email and one conditional follow-up per professor. Use the follow-up only after sending the initial email and receiving no reply. [Professor outreach workflow](skills/workflows/academic-application-workflow/SKILL.md)
+
+| Stage | What Codex asks you | What you get |
+| --- | --- | --- |
+| Search brief | What research topics or methods interest you? Which countries and constraints should the search cover? Do you want a focused or comprehensive search? | A verified Excel shortlist with official profiles, evidence of research fit, and search coverage. |
+| Outreach | Which professors should receive drafts? What would you like to ask them, and how should you sign the email? | A Word document with a personalized initial email and one conditional follow-up per verified selected professor. |
 
 > Use $academic-application-workflow with my CV to find PhD supervisors in coastal ecology in Denmark and Sweden. Let me select professors before you draft their initial emails and follow-ups.
 
 ### Find PhD or postdoc positions and tailor the CV
 
 Search university and lab sites and academic job boards for live openings. Compare each official description with the CV and record direct overlap, transferable experience, eligibility, and skill gaps. The shortlist explains whether each application looks strong, plausible, or a stretch based on the published criteria. Select the positions to pursue and get a separate tailored CV for each. [Position search and CV tailoring workflow](skills/workflows/find-positions-and-tailor-cv/SKILL.md)
+
+| Stage | What Codex asks you | What you get |
+| --- | --- | --- |
+| Search brief | Are you looking for PhD positions, postdocs, or both? Which topics and countries should it search? Are funding or start dates required? | A sourced Excel shortlist with official application links, deadlines, funding when stated, and the date each listing was checked. |
+| Fit assessment | Can you clarify experience or qualifications where the CV leaves the evidence unclear? | A comparison of the posting’s criteria with your CV, showing direct overlap, transferable skills, eligibility, and gaps. Each role gets a reasoned qualitative assessment based on the published criteria. |
+| CV tailoring | Which postings do you want to pursue? | A separate CV for each selected posting, with editable LaTeX and a PDF when compilation is available, subject to the employer’s format requirements. |
 
 > Use $find-positions-and-tailor-cv to find funded coastal ecology postdocs in Denmark and Sweden. Compare each posting with my attached CV, flag gaps, and tailor my CV for the positions I select.
 
