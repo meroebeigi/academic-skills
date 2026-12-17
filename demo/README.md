@@ -16,4 +16,8 @@ Both workflows start with [Alex Morgan’s master CV (PDF)](alex-morgan-cv.pdf).
 - [Position shortlist and fit assessment (Excel)](position-shortlist.xlsx) show the deadline, funding, eligibility, and comparison with Alex’s CV. The MSc and R experience directly match required criteria, QGIS is transferable, and the CV contains no evidence for preferred eDNA experience.
 - [CV tailored to the PhD posting (PDF)](tailored-alex-morgan-cv.pdf) leads with the seagrass thesis and brings R modelling and field sampling forward. Compare it with the master CV to see the change in emphasis.
 
+## Python vacancy tracker
+
+[Try the weekly vacancy tracker](weekly-phd-vacancy-tracker/README.md) with two fictional exports and the resulting Excel report.
+
 [Back to the workflow guide](../README.md#workflows)

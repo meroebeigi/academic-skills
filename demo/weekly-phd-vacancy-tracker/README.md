@@ -1,0 +1,42 @@
+# Weekly PhD vacancy tracker
+
+Compare two local Excel snapshots and generate a report for the next step of the PhD position workflow. The tracker uses Python and openpyxl. It runs locally on supplied files without network access or an API key.
+
+## Run the demo
+
+From this folder, with Python 3.10 or later:
+
+```sh
+python -m pip install -r requirements.txt
+python tracker.py fixtures/previous-week.xlsx fixtures/current-week.xlsx --out weekly-report.xlsx
+python -m unittest -v
+```
+
+[Previous week](fixtures/previous-week.xlsx) and [current week](fixtures/current-week.xlsx) are fictional inputs. Open the [example Excel report](fixtures/weekly-report.xlsx) to see the output. To regenerate the two fixtures, run `python make_demo_inputs.py`.
+
+## Before and after
+
+| Before | After |
+| --- | --- |
+| `PHD-01` appears twice this week. Its employer listing says Denmark and March 22. Its job-board listing says DK and March 15. | The tracker keeps the employer record and shows the deadline change from March 15 to March 22. Denmark and DK normalize to the same country. |
+| `PHD-03` appears for the first time, with country code SE. | The New tab lists the opening under Sweden. |
+| `PHD-04` has the date `03/04/30`. | Needs review shows the source row so the applicant can confirm the deadline. |
+| `PHD-02` appeared last week and is absent this week. | Not seen lists it for an employer-site check. |
+
+## Input contract
+
+Put one row per listing in a worksheet named `Vacancies` with these column headers:
+
+```text
+institution  vacancy_id  title  country  deadline  source  url
+```
+
+Use the employer’s vacancy ID on every copy of a posting. Records match on institution and vacancy ID after trimming and ignoring case. Use `employer` for direct listings and `board` for aggregator listings. Use Excel dates or YYYY-MM-DD. A conflict between equally preferred sources goes to Needs review. Rows with invalid inputs and a known vacancy ID are withheld from the comparison pending review.
+
+## Use it in the weekly application workflow
+
+Save the first search result as a baseline using the input columns above. Export the next search to another workbook and run the tracker with both files. Correct any flagged rows, then send the New and Changed tabs to the [position-search and CV tailoring workflow](../../workflows/find-positions-and-tailor-cv/SKILL.md) with your master CV. Check the original postings before assessing eligibility or tailoring. Keep legacy exports and candidate data in a private folder.
+
+## What the tests cover
+
+The tests reopen the generated Excel report and check the new opening, employer-preferred deadline change, ambiguous date, duplicate count, and missing listing. They also cover disagreements between employer records and protection against overwriting an input workbook.

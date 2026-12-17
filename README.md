@@ -137,6 +137,10 @@ skills/
   academic-application-workflow/SKILL.md
 ```
 
+## Python demo — Weekly PhD vacancy tracker
+
+Compare two weekly Excel exports with a Python command. The tracker merges duplicate listings, prefers employer records, shows deadline changes, and flags ambiguous data for review. The demo includes two fictional inputs, a generated Excel report, and automated tests. [Run the tracker and see before and after](demo/weekly-phd-vacancy-tracker/README.md)
+
 ## Copy-ready prompts
 
 Attach your CV and any supporting documents privately in Codex. Replace the bracketed fields before running a prompt. Each example specifies the inputs, the evidence to check, and the expected deliverable.
