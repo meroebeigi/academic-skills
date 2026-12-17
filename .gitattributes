@@ -1,2 +1,5 @@
 * text=auto
 *.md text eol=lf
+
+# Count the repository's Python tracker source in GitHub language statistics.
+tools/weekly-phd-vacancy-tracker/**/*.py linguist-language=Python linguist-detectable -linguist-vendored -linguist-documentation
