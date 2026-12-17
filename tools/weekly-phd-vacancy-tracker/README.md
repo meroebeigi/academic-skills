@@ -44,3 +44,5 @@ Keep the snapshots, reports, and CV in a private folder that remains accessible 
 ## What the tests cover
 
 The tests reopen the generated Excel report and check the new opening, employer-preferred deadline change, ambiguous date, duplicate count, and missing listing. They also cover disagreements between employer records and protection against overwriting an input workbook.
+
+GitHub Actions runs the test suite on pushes and pull requests targeting `main`. It regenerates the [published demo report](../../demo/weekly-phd-results/python-comparison.xlsx) from the two exported snapshots and compares worksheet names and cell values. The test ignores Excel file packaging metadata.

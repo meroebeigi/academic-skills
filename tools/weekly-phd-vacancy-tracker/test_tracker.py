@@ -59,6 +59,28 @@ class TrackerTests(unittest.TestCase):
             self.assertIn("Conflicting listings", issues[0][4])
             self.assertEqual(duplicates, 1)
 
+    def test_published_demo_report_matches_regenerated_cells(self):
+        demo = ROOT.parents[2] / "demo" / "weekly-phd-results"
+        with TemporaryDirectory() as directory:
+            generated = Path(directory) / "comparison.xlsx"
+            result = build_report(demo / "week-01-export.xlsx", demo / "week-02-export.xlsx", generated)
+            self.assertEqual(result, (1, 1, 1))
+
+            expected = load_workbook(demo / "python-comparison.xlsx", read_only=True, data_only=True)
+            actual = load_workbook(generated, read_only=True, data_only=True)
+            try:
+                self.assertEqual(actual.sheetnames, expected.sheetnames)
+                for name in expected.sheetnames:
+                    with self.subTest(sheet=name):
+                        self.assertEqual(
+                            list(actual[name].values),
+                            list(expected[name].values),
+                            f"Published demo report differs in {name}. Regenerate it before committing.",
+                        )
+            finally:
+                actual.close()
+                expected.close()
+
     def test_input_cannot_be_overwritten(self):
         previous = ROOT / "previous-week.xlsx"
         with self.assertRaisesRegex(ValueError, "different from both inputs"):

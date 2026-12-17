@@ -1,5 +1,7 @@
 # Academic Skills
 
+[![Weekly PhD tracker](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml/badge.svg?branch=main)](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml)
+
 Reusable Codex skills for discovering academic opportunities, preparing applications, and drafting research outreach.
 
 ## About the project
