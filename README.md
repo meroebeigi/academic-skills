@@ -61,7 +61,7 @@ Use a master CV and research brief to find professors and build a verified Excel
 | Search brief | What research topics or methods interest you? Which countries and constraints should the search cover? Do you want a focused or comprehensive search? | A verified Excel shortlist with official profiles, evidence of research fit, and search coverage. |
 | Outreach | Which professors should receive drafts? What would you like to ask them, and how should you sign the email? | A Word document with a personalized initial email and one conditional follow-up per verified selected professor. |
 
-> Use $academic-application-workflow with my CV to find PhD supervisors in coastal ecology in Denmark and Sweden. Let me select professors before you draft their initial emails and follow-ups.
+[Copy the professor outreach prompt](#workflow--find-professors-and-prepare-outreach).
 
 ### Find PhD or postdoc positions and tailor the CV
 
@@ -86,7 +86,7 @@ Search university and lab sites and academic job boards for live openings. Compa
 | Fit assessment | Can you clarify experience or qualifications where the CV leaves the evidence unclear? | A comparison of the posting’s criteria with your CV, showing direct overlap, transferable skills, eligibility, and gaps. Each role gets a reasoned qualitative assessment based on the published criteria. |
 | CV tailoring | Which postings do you want to pursue? | A separate CV for each selected posting, with editable LaTeX and a PDF when compilation is available, subject to the employer’s format requirements. |
 
-> Use $find-positions-and-tailor-cv to find funded coastal ecology postdocs in Denmark and Sweden. Compare each posting with my attached CV, flag gaps, and tailor my CV for the positions I select.
+[Copy the position search and tailoring prompt](#workflow--find-phd-or-postdoc-positions-and-tailor-the-cv).
 
 ### Run the position workflow weekly
 
@@ -150,14 +150,54 @@ skills/
   academic-application-workflow/assets/cvhari.cls
 ```
 
-## Example requests
+## Copy-ready prompts
 
-- `Use $find-masters-programs to find programmes in my selected countries using my CV and transcript.`
-- `Use $find-academic-supervisors to find researchers matching my CV and research interests.`
-- `Use $tailor-resume to adapt my academic CV to this PhD posting, including Research Experience.`
-- `Use $draft-phd-supervisor-emails with my CV and supervisor workbook to prepare email drafts.`
+Attach your CV and any supporting documents privately in Codex. Replace the bracketed fields before running a prompt. Each example specifies the inputs, the evidence to check, and the expected deliverable.
 
-Supply the inputs requested by each skill. Do not commit candidate CVs, transcripts, contact lists, generated drafts, or application documents to this repository.
+### Workflow — Find professors and prepare outreach
+
+```text
+Use $academic-application-workflow. I’ve attached my CV or academic notes. If I provided notes, create a master LaTeX CV from the bundled template. My research interests are [topics and methods]. Run a focused supervisor search in [country] and return up to [number] verified matches in Excel. Include official profile links, research-fit evidence, and search coverage.
+Pause so I can select professors. For those I select, use [main inquiry] and [signature] to draft a personalized initial email and one conditional follow-up per professor. Deliver the drafts and source notes in a Word document. Label each follow-up for use only if the initial email is sent and goes unanswered.
+```
+
+### Workflow — Find PhD or postdoc positions and tailor the CV
+
+```text
+Use $find-positions-and-tailor-cv with my attached master CV. Search for open [PhD or postdoc] positions in [country] on [research topics or methods]. My hard filters are [funding, location, or start-date requirements].
+Verify the original employer postings. Return an Excel shortlist with links, deadlines, date checked, funding when stated, and evidence for each fit assessment. Separate mandatory criteria from preferences and distinguish direct overlap, transferable experience, missing evidence, and confirmed gaps. Explain whether each application looks strong, plausible, or a stretch based on the published criteria.
+Wait for my selections, then produce a separate CV for each selected posting while preserving my master CV. Use the required submission format, or provide editable LaTeX and a PDF if compilation is available.
+```
+
+For recurring searches, use the [weekly scheduling prompt](#run-the-position-workflow-weekly).
+
+### Skill — Find master's programmes
+
+```text
+Use $find-masters-programs with my attached CV and transcript. Search [country] for full-time, on-campus programmes in [field] for [intake]. I can study in [language]. My language test details are [test, scores, and date, or no test taken]. My annual tuition budget is [amount and currency, or no limit]. Rank by [priorities].
+Verify eligibility, prerequisites, tuition, deadlines, and scholarships against official sources. Return an Excel workbook with source links, dates checked, university coverage, and any unresolved eligibility questions.
+```
+
+### Skill — Find academic supervisors
+
+```text
+Use $find-academic-supervisors with my attached CV. Find up to [number] potential PhD supervisors in [country] whose work aligns with [research topic and methods]. Use [focused or comprehensive] search mode.
+Verify current appointments on official pages and cite a relevant project or publication for each match. Include institutional email addresses when verifiable. Return a sourced Excel shortlist with research-fit evidence and university coverage.
+```
+
+### Skill — Tailor an academic CV
+
+```text
+Use $tailor-resume with my attached CV and this official posting: [URL or attached description]. Follow [page limit, language, and file format] if specified. Map mandatory and preferred criteria to evidence in my CV, then tailor the profile, research experience, education, and skills around the strongest supported matches.
+Create a separate application-ready CV and keep my master CV intact. Flag material gaps in a separate note and preserve the original dates, credentials, and publication status.
+```
+
+### Skill — Draft PhD supervisor emails
+
+```text
+Use $draft-phd-supervisor-emails with my attached CV and supervisor workbook. Draft for [selected names or row IDs] only. My research interests are [topics], my main inquiry is [question], and my signature is [signature].
+Verify each professor’s current affiliation, research, and professional email where available. Connect one verified project or publication to one relevant experience from my CV. Return a Word document with a personalized initial email and one conditional follow-up per verified recipient. Keep source notes outside the copy-ready drafts.
+```
 
 ## Requirements and boundaries
 
