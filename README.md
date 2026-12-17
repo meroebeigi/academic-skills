@@ -40,6 +40,16 @@ These workflows are designed for **Scandinavia (Denmark, Norway, and Sweden)**. 
 
 ### Find professors and prepare outreach
 
+```mermaid
+flowchart TD
+    A["Provide a CV, research interests, and target country"] --> B["Search university, department, and lab sites"]
+    B --> C["Verify appointments and research fit"]
+    C --> D["Get a sourced Excel shortlist"]
+    D --> E["Select professors and provide your inquiry and signature"]
+    E --> F["Get a Word document with initial emails and conditional follow-ups"]
+    F --> G["Review and send selected drafts"]
+```
+
 Use a master CV and research brief to find professors and build a verified Excel shortlist. Select recipients, then review a personalized initial email and one conditional follow-up per professor. Use the follow-up only after sending the initial email and receiving no reply. [Professor outreach workflow](skills/workflows/academic-application-workflow/SKILL.md)
 
 | Stage | What Codex asks you | What you get |
@@ -50,6 +60,19 @@ Use a master CV and research brief to find professors and build a verified Excel
 > Use $academic-application-workflow with my CV to find PhD supervisors in coastal ecology in Denmark and Sweden. Let me select professors before you draft their initial emails and follow-ups.
 
 ### Find PhD or postdoc positions and tailor the CV
+
+```mermaid
+flowchart TD
+    A["Provide a master CV, role level, target country, and filters"] --> B["Search once or on a weekly schedule"]
+    B --> C["Verify open roles and deadlines on employer sites"]
+    C --> D["Compare eligibility, CV alignment, and skill gaps"]
+    D --> E["Get a ranked shortlist with evidence"]
+    E --> F{"Posting selected or covered by your rule?"}
+    F -->|Yes| G["Get a tailored CV for that posting"]
+    F -->|Awaiting selection| H["Review the shortlist and choose a posting"]
+    H --> F
+    F -->|No qualifying role| I["Report the result and continue if scheduled"]
+```
 
 Search university and lab sites and academic job boards for live openings. Compare each official description with the CV and record direct overlap, transferable experience, eligibility, and skill gaps. The shortlist explains whether each application looks strong, plausible, or a stretch based on the published criteria. Select the positions to pursue and get a separate tailored CV for each. [Position search and CV tailoring workflow](skills/workflows/find-positions-and-tailor-cv/SKILL.md)
 
