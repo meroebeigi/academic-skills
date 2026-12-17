@@ -63,6 +63,10 @@ Keep the body readable within the word limit. Include one meaningful experience 
 
 Add the candidate's preferred signature outside the body. Keep source URLs, research notes, and verification flags outside the email text so the draft can be copied directly.
 
+## Conditional follow-up drafts
+
+When the candidate requests an initial outreach package with a follow-up, draft one conditional follow-up alongside each verified initial draft. Base it on the planned email, keep the same subject with a single Re: prefix, and omit any claim about when it was sent. Label it outside the draft as usable only after the initial email was sent and received no reply. Apply the 50–80-word body limit below. For an existing thread, use the sent-history checks below.
+
 ## Follow-ups after no reply
 
 Support only one follow-up per professor, and only for an unanswered initial email. Do not draft responses to professors' replies under this workflow.
@@ -106,7 +110,7 @@ Before delivery:
 - Confirm every unique professor has a draft or an explicit skipped/blocked status, and duplicates are accounted for.
 - Check the candidate facts, identity, affiliation, research connection, greeting, subject, signature, and selected request against their sources.
 - Confirm initial bodies have three paragraphs and 100–150 words, and follow-up bodies have 50–80 words. Count body words only, consistently using whitespace-separated words.
-- Ensure follow-ups use original subjects, have adequate conversation history, and do not duplicate an already-sent follow-up.
+- Ensure follow-ups use the matching subject and are either clearly conditional or supported by verified conversation history. Exclude anyone who has replied or already received a follow-up.
 - Check that each research idea is tentative, every source note supports the associated claim, and missing addresses are flagged.
 - Reopen and render the saved Word document, inspect page images, and fix clipping, awkward breaks, or unreadable layout through the document workflow.
 
