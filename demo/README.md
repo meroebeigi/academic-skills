@@ -18,6 +18,8 @@ Both workflows start with [Alex Morgan’s master CV (PDF)](alex-morgan-cv.pdf).
 
 ## Python vacancy tracker
 
+[Open the end-to-end weekly demo](weekly-phd-vacancy-tracker/end-to-end/README.md) to see both Excel exports, the Python report, and the final tailored CV.
+
 [Try the weekly vacancy tracker](weekly-phd-vacancy-tracker/README.md) with two fictional exports and the resulting Excel report.
 
 [Back to the workflow guide](../README.md#workflows)

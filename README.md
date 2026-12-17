@@ -117,7 +117,7 @@ Test the search and export once, then ask Codex in the same project chat to sche
 
 > Every Monday at 09:00 Europe/Copenhagen for eight weeks, run $find-positions-and-tailor-cv in this project. Use my master CV and search for funded coastal ecology PhDs in Denmark. Export all verified matches to a dated Excel snapshot in [private output folder] using the Python tracker schema. On the first successful run, establish a baseline. On later runs, compare against the last successful snapshot with the bundled Python tracker. Keep the prior baseline if the search or export is incomplete. Report new and changed openings, review flags, eligibility, CV alignment, and gaps. Draft one tailored CV only for the strongest new match that meets every published mandatory criterion based on my CV. Preserve the master CV and all prior drafts. Stop after eight runs.
 
-[Try the tracker with fictional Excel files](demo/weekly-phd-vacancy-tracker/README.md) · [See both workflows in action](demo/README.md)
+[View the complete weekly run](demo/weekly-phd-vacancy-tracker/end-to-end/README.md) · [Try the tracker with fictional Excel files](demo/weekly-phd-vacancy-tracker/README.md) · [See both workflows in action](demo/README.md)
 
 ### LaTeX CV template
 

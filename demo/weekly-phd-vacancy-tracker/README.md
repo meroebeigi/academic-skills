@@ -14,6 +14,8 @@ python -m unittest -v
 
 [Previous week](fixtures/previous-week.xlsx) and [current week](fixtures/current-week.xlsx) are fictional inputs. Open the [example Excel report](fixtures/weekly-report.xlsx) to see the output. To regenerate the two fixtures, run `python make_demo_inputs.py`.
 
+[See the complete weekly run](end-to-end/README.md), from the fictional master CV and both exports to the Python report and tailored CV.
+
 ## Before and after
 
 | Before | After |
