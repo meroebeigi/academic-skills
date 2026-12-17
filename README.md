@@ -12,19 +12,28 @@ This skill collection is shared by **Apply to Scandinavia**.
 - **Discussion group / گروه تبادل:** [@applydenmarkfinland](https://t.me/applydenmarkfinland)
 - **Instagram / اینستاگرام:** [@applytoscandinavian](https://instagram.com/applytoscandinavian)
 
-## Skill catalog
+## Skills
 
-| Category | Skill | Purpose | Deliverable |
-| --- | --- | --- | --- |
-| Discovery | [Find master's programs](skills/discovery/find-masters-programs/SKILL.md) | Research programmes, eligibility, tuition, deadlines, and scholarships | Sourced Excel workbook |
-| Discovery | [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Identify and verify research-fit supervisors and collaborators | Sourced Excel shortlist and coverage |
-| Applications | [Tailor academic CV](skills/applications/tailor-resume/SKILL.md) | Adapt every applicable CV section for master's, PhD, or postdoctoral applications | Complete tailored academic CV |
-| Outreach | [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Prepare personalized initial and follow-up drafts | Word document with drafts and source notes |
-| Workflow | [Academic application workflow](skills/workflows/academic-application-workflow/SKILL.md) | Build a LaTeX CV, find professors, draft outreach, tailor applications, and find open positions | CV source and PDF when buildable, verified shortlists, and outreach drafts |
+### Discovery
 
-## Academic application workflow
+- Research programmes, eligibility, tuition, deadlines, and scholarships. Produces sourced Excel workbook. [Find master's programs](skills/discovery/find-masters-programs/SKILL.md)
+- Identify and verify research-fit supervisors and collaborators. Produces sourced Excel shortlist and coverage. [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md)
 
-[Download the editable LaTeX CV template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/academic-application-workflow/skills/workflows/academic-application-workflow/assets/academic-cv.tex) or [view the source](skills/workflows/academic-application-workflow/assets/academic-cv.tex). Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
+### Applications
+
+- Adapt every applicable CV section for master's, PhD, or postdoctoral applications. Produces complete tailored academic CV. [Tailor academic CV](skills/applications/tailor-resume/SKILL.md)
+
+### Outreach
+
+- Prepare personalized initial and follow-up drafts. Produces word document with drafts and source notes. [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md)
+
+## Workflows
+
+### Academic application workflow
+
+The [academic application workflow skill](skills/workflows/academic-application-workflow/SKILL.md) connects CV creation, supervisor discovery, outreach, tailoring, and position searches.
+
+[Download the editable LaTeX CV template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/academic-cv.tex) or [view the source](skills/workflows/academic-application-workflow/assets/academic-cv.tex). Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
 
 ```powershell
 tectonic --untrusted academic-cv.tex
@@ -66,10 +75,10 @@ The workflow carries the **master CV** into discovery, outreach, and tailoring. 
 
 ## Installation
 
-Clone the branch below to get the workflow, template, and companion skills together.
+Clone the repository to get the workflow, template, and companion skills together.
 
 ```sh
-git clone --branch academic-application-workflow --single-branch https://github.com/meroebeigi/academic-skills.git
+git clone https://github.com/meroebeigi/academic-skills.git
 ```
 
 Copy each desired skill folder into your Codex skills directory, typically `~/.codex/skills/` (Windows: `%USERPROFILE%\.codex\skills\`). Copy the folder containing `SKILL.md`, not the enclosing category folder. If `CODEX_HOME` is configured, use its `skills` directory. Review existing versions before replacing them.
