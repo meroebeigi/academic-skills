@@ -31,12 +31,12 @@ Start with your existing CV or the [bundled LaTeX template](#latex-cv-template).
 
 ### Country scope and search sources
 
-These workflows are designed for **Scandinavia (Denmark, Norway, and Sweden)**. Name the country you want to search. Start with one country, and name each additional country if you want to expand the search. Other countries can be included by request. A worldwide search takes substantially more time and tokens, so narrow broad requests to a named country list first.
+These workflows are designed for **Nordic countries of Denmark, Finland, Norway, and Sweden**. Name the country you want to search. Start with one country, and name each additional country if you want to expand the search. Other countries can be included by request. A worldwide search takes substantially more time and tokens, so narrow broad requests to a named country list first.
 
 | Search | Starting sources |
 | --- | --- |
 | Professors | Official university staff directories, department and lab pages, and research portals such as the [University of Copenhagen Research Portal](https://researchprofiles.ku.dk/en/persons/). Check original publications or project pages for research fit and institutional pages for appointments and professional email addresses. |
-| PhD and postdoc vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs), [Aarhus University vacancies](https://www.au.dk/om/stillinger/) in Denmark, [NTNU vacancies](https://www.ntnu.edu/vacancies) and institutional listings on [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) in Norway, and [Uppsala University vacancies](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies) in Sweden. Add relevant university and lab sites in the chosen country and verify each opening against the employer’s posting. |
+| PhD and postdoc vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs), [Aarhus University vacancies](https://www.au.dk/om/stillinger/) in Denmark, [University of Helsinki open positions](https://www.helsinki.fi/en/about-us/careers/open-positions) in Finland, [NTNU vacancies](https://www.ntnu.edu/vacancies) and institutional listings on [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) in Norway, and [Uppsala University vacancies](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies) in Sweden. Add relevant university and lab sites in the chosen country and verify each opening against the employer’s posting. |
 
 ### Find professors and prepare outreach
 
