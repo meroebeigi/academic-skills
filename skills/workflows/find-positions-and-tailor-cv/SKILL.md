@@ -7,7 +7,7 @@ description: Find current PhD and postdoc openings, assess candidate alignment, 
 
 ## Gather the search brief
 
-Ask together for missing essentials. Obtain a readable CV or evidence-based profile, PhD or postdoc target (or both), research topics and methods, and target countries or permission to search broadly. Ask whether funding, start date, work location, or other practical constraints are hard filters. Reuse supplied preferences. If the applicant already has postings, start with verification and assessment. Keep candidate files private and search using discipline, role, and method terms.
+Ask together for missing essentials. Obtain a readable CV or evidence-based profile, PhD or postdoc target (or both), research topics and methods, and a named target country or explicitly selected countries. The workflow focuses on Denmark, Norway, and Sweden. Start with one country by default, include other named countries when requested, and narrow broad or worldwide requests before searching. Ask whether funding, start date, work location, or other practical constraints are hard filters. Reuse supplied preferences. If the applicant already has postings, start with verification and assessment. Keep candidate files private and search using discipline, role, and method terms.
 
 ## Find and verify openings
 
@@ -24,3 +24,7 @@ Assess how competitive the application appears from the available evidence with 
 Return an Excel shortlist with titles, institutions, countries, funding when stated, deadlines, date checked, official links, eligibility, alignment evidence, gaps, and the qualitative assessment. Add a criteria-to-evidence sheet when a row cannot explain the assessment clearly. If Excel export is unavailable, return the sourced results as a table and report the export status.
 
 Ask the applicant which postings to pursue unless they already selected them. For each selection, pass the master CV, official posting, and evidence assessment to `applications/tailor-resume`. Save a separate CV per role and preserve the master. Supply editable LaTeX and a compiled PDF where available, honoring the employer's required submission format. If the candidate starts without a master CV, use their verified notes to establish one and reuse the bundled LaTeX template if available. Keep gaps and fit assessments in the shortlist or review notes. Deliver the artifacts for applicant review.
+
+## Weekly runs
+
+When invoked from a scheduled task, reuse the saved CV, countries, filters, and prior shortlist if accessible. Compare by vacancy ID or canonical URL. Report new verified openings and material changes to deadlines, eligibility, or status. If the previous shortlist is unavailable, state that and establish a baseline. If the CV is unavailable, report the missing input. Tailor only applicant-selected postings or matches that satisfy an expressly authorized selection rule. Save dated outputs and preserve the master CV and prior drafts. Follow the scheduled task’s stopping condition.
