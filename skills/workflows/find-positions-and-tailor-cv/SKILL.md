@@ -7,7 +7,7 @@ description: Find current PhD and postdoc openings, assess candidate alignment, 
 
 ## Gather the search brief
 
-Ask together for missing essentials. Obtain a readable CV or evidence-based profile, PhD or postdoc target (or both), research topics and methods, and a named target country or explicitly selected countries. The workflow focuses on Denmark, Norway, and Sweden. Start with one country by default, include other named countries when requested, and narrow broad or worldwide requests before searching. Ask whether funding, start date, work location, or other practical constraints are hard filters. Reuse supplied preferences. If the applicant already has postings, start with verification and assessment. Keep candidate files private and search using discipline, role, and method terms.
+Ask together for missing essentials. Obtain a readable CV or evidence-based profile, PhD or postdoc target (or both), research topics and methods, and a named target country or explicitly selected countries. The workflow focuses on Denmark, Finland, Norway, and Sweden. Start with one country by default, include other named countries when requested, and narrow broad or worldwide requests before searching. Ask whether funding, start date, work location, or other practical constraints are hard filters. Reuse supplied preferences. If the applicant already has postings, start with verification and assessment. Keep candidate files private and search using discipline, role, and method terms.
 
 ## Find and verify openings
 
