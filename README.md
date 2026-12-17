@@ -36,7 +36,7 @@ These workflows are designed for **Nordic countries of Denmark, Finland, Norway,
 | Search | Starting sources |
 | --- | --- |
 | Professors | Official university staff directories, department and lab pages, and research portals such as the [University of Copenhagen Research Portal](https://researchprofiles.ku.dk/en/persons/). Check original publications or project pages for research fit and institutional pages for appointments and professional email addresses. |
-| PhD and postdoc vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs), [Aarhus University vacancies](https://www.au.dk/om/stillinger/) in Denmark, [University of Helsinki open positions](https://www.helsinki.fi/en/about-us/careers/open-positions) in Finland, [NTNU vacancies](https://www.ntnu.edu/vacancies) and institutional listings on [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) in Norway, and [Uppsala University vacancies](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies) in Sweden. Add relevant university and lab sites in the chosen country and verify each opening against the employer’s posting. |
+| PhD and postdoc vacancies | Start with [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) and [Academic Positions](https://academicpositions.com/find-jobs) for both role types. Add [FindAPhD](https://www.findaphd.com/PhDs/) for doctoral projects and [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) for Norway. Filter by your chosen country and role type, check relevant university and lab career pages for openings missed by the boards, and verify each listing against the employer’s posting. |
 
 ### Find professors and prepare outreach
 
