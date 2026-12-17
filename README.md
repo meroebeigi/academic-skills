@@ -12,6 +12,8 @@ I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping
 
 ## Skills
 
+[Standalone skill index](skills/README.md)
+
 ### Discovery
 
 - Research programmes, eligibility, tuition, deadlines, and scholarships. Produces sourced Excel workbook. [Find master's programs](skills/discovery/find-masters-programs/SKILL.md)
@@ -26,6 +28,8 @@ I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping
 - Prepare personalized initial and follow-up drafts. Produces word document with drafts and source notes. [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md)
 
 ## Workflows
+
+[Workflow index](skills/workflows/README.md)
 
 Start with your existing CV or the [bundled LaTeX template](#latex-cv-template). Choose the workflow based on whether you want to contact professors or apply to advertised positions.
 
@@ -162,6 +166,8 @@ These are instructions for an agent, not standalone executable applications. Dis
 Keep claims grounded in evidence. Distinguish verified facts, inferred fit, and unknowns. No skill guarantees admission, funding, supervision, or hiring. Drafting does not authorize sending emails or submitting applications.
 
 ## Maintaining the collection
+
+Put workflow-specific Python or Java files in a `scripts/` folder beside that workflow’s `SKILL.md` so they travel with the installed skill. Use a top-level `scripts/` folder for shared tools that run from a repository checkout. Python is a practical choice for filtering and deduplicating postings, exporting Excel shortlists, and compiling LaTeX. Document the command, dependencies, and inputs in the workflow when adding a script.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for structure and review guidance. Skill names are stable invocation identifiers, even when the display title differs: `tailor-resume` is the academic CV skill.
 
