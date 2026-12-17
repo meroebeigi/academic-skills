@@ -91,7 +91,7 @@ Search university and lab sites and academic job boards for live openings. Compa
 
 ### Run the position workflow weekly
 
-In a private ChatGPT desktop app project or Codex chat, provide your master CV, target country, role level, research focus, and hard filters. Install the position workflow and CV tailoring skill, make the repository checkout available to the project, and install the [Python tracker requirements](demo/weekly-phd-vacancy-tracker/requirements.txt). Pick a private output folder that is available to every run.
+In a private ChatGPT desktop app project or Codex chat, provide your master CV, target country, role level, research focus, and hard filters. Install the position workflow and CV tailoring skill, make the repository checkout available to the project, and install the [Python tracker requirements](tools/weekly-phd-vacancy-tracker/requirements.txt). Pick a private output folder that is available to every run.
 
 ```mermaid
 flowchart LR
@@ -110,14 +110,14 @@ flowchart LR
 For a manual run, use this command from the repository root. Replace the three paths with files in your private output folder.
 
 ```sh
-python demo/weekly-phd-vacancy-tracker/tracker.py private/previous.xlsx private/current.xlsx --out private/weekly-report.xlsx
+python tools/weekly-phd-vacancy-tracker/tracker.py private/previous.xlsx private/current.xlsx --out private/weekly-report.xlsx
 ```
 
 Test the search and export once, then ask Codex in the same project chat to schedule the full workflow. Confirm the cadence in **Scheduled** and keep the desktop app running when the task needs local files. [OpenAI scheduled tasks guide](https://learn.chatgpt.com/docs/automations?surface=app)
 
 > Every Monday at 09:00 Europe/Copenhagen for eight weeks, run $find-positions-and-tailor-cv in this project. Use my master CV and search for funded coastal ecology PhDs in Denmark. Export all verified matches to a dated Excel snapshot in [private output folder] using the Python tracker schema. On the first successful run, establish a baseline. On later runs, compare against the last successful snapshot with the bundled Python tracker. Keep the prior baseline if the search or export is incomplete. Report new and changed openings, review flags, eligibility, CV alignment, and gaps. Draft one tailored CV only for the strongest new match that meets every published mandatory criterion based on my CV. Preserve the master CV and all prior drafts. Stop after eight runs.
 
-[View the complete weekly run](demo/weekly-phd-vacancy-tracker/end-to-end/README.md) · [Try the tracker with fictional Excel files](demo/weekly-phd-vacancy-tracker/README.md) · [See both workflows in action](demo/README.md)
+[View the complete weekly run](demo/weekly-phd-results/README.md) · [Try the tracker with fictional Excel files](tools/weekly-phd-vacancy-tracker/README.md) · [See both workflows in action](demo/README.md)
 
 ### LaTeX CV template
 
@@ -159,7 +159,7 @@ skills/
 
 ## Python demo — Weekly PhD vacancy tracker
 
-Compare two weekly Excel exports with a Python command. The tracker merges duplicate listings, prefers employer records, shows deadline changes, and flags ambiguous data for review. The demo includes two fictional inputs, a generated Excel report, and automated tests. [Run the tracker and see before and after](demo/weekly-phd-vacancy-tracker/README.md)
+Compare two weekly Excel exports with a Python command. The tracker merges duplicate listings, prefers employer records, shows deadline changes, and flags ambiguous data for review. The tracker includes automated tests and fictional fixtures. The published demo contains the exports, report, and tailored CV. [Run the tracker](tools/weekly-phd-vacancy-tracker/README.md)
 
 ## Copy-ready prompts
 

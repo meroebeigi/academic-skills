@@ -1,6 +1,6 @@
 # End-to-end weekly PhD workflow demo
 
-This run uses [Alex Morgan's fictional master CV](../../alex-morgan-cv.pdf) and two weeks of fictional vacancies in Denmark and Sweden. The postings and institutions are demo data. The Excel exports, Python comparison, and LaTeX compilation were run for this example.
+This run uses [Alex Morgan's fictional master CV](../alex-morgan-cv.pdf) and two weeks of fictional vacancies in Denmark and Sweden. The postings and institutions are demo data. The Excel exports, Python comparison, and LaTeX compilation were run for this example.
 
 | Stage | What happened | Artifact |
 | --- | --- | --- |
@@ -24,10 +24,10 @@ The fictional `PHD-03` posting calls for an MSc in ecology or a related field, q
 
 ## Reproduce the comparison
 
-From the repository root, install the [tracker requirements](../requirements.txt) and run:
+From the repository root, install the [tracker requirements](../../tools/weekly-phd-vacancy-tracker/requirements.txt) and run:
 
 ```sh
-python demo/weekly-phd-vacancy-tracker/tracker.py demo/weekly-phd-vacancy-tracker/end-to-end/week-01-export.xlsx demo/weekly-phd-vacancy-tracker/end-to-end/week-02-export.xlsx --out weekly-comparison.xlsx
+python tools/weekly-phd-vacancy-tracker/tracker.py demo/weekly-phd-results/week-01-export.xlsx demo/weekly-phd-results/week-02-export.xlsx --out weekly-comparison.xlsx
 ```
 
-To rebuild the tailored CV, put its LaTeX source beside the [bundled class file](../../../skills/applications/tailor-resume/assets/cvhari.cls) and run `tectonic --untrusted alex-morgan-phd-03.tex` in that directory.
+To rebuild the tailored CV, put its LaTeX source beside the [bundled class file](../../skills/applications/tailor-resume/assets/cvhari.cls) and run `tectonic --untrusted alex-morgan-phd-03.tex` in that directory.
