@@ -29,6 +29,15 @@ I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping
 
 Start with your existing CV or the [bundled LaTeX template](#latex-cv-template). Choose the workflow based on whether you want to contact professors or apply to advertised positions.
 
+### Country scope and search sources
+
+These workflows are designed for **Scandinavia (Denmark, Norway, and Sweden)**. Name the country you want to search. Start with one country, and name each additional country if you want to expand the search. Other countries can be included by request. A worldwide search takes substantially more time and tokens, so narrow broad requests to a named country list first.
+
+| Search | Starting sources |
+| --- | --- |
+| Professors | Official university staff directories, department and lab pages, and research portals such as the [University of Copenhagen Research Portal](https://researchprofiles.ku.dk/en/persons/). Check original publications or project pages for research fit and institutional pages for appointments and professional email addresses. |
+| PhD and postdoc vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs), [Aarhus University vacancies](https://www.au.dk/om/stillinger/) in Denmark, [NTNU vacancies](https://www.ntnu.edu/vacancies) and institutional listings on [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) in Norway, and [Uppsala University vacancies](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies) in Sweden. Add relevant university and lab sites in the chosen country and verify each opening against the employer’s posting. |
+
 ### Find professors and prepare outreach
 
 Use a master CV and research brief to find professors and build a verified Excel shortlist. Select recipients, then review a personalized initial email and one conditional follow-up per professor. Use the follow-up only after sending the initial email and receiving no reply. [Professor outreach workflow](skills/workflows/academic-application-workflow/SKILL.md)
@@ -51,6 +60,14 @@ Search university and lab sites and academic job boards for live openings. Compa
 | CV tailoring | Which postings do you want to pursue? | A separate CV for each selected posting, with editable LaTeX and a PDF when compilation is available, subject to the employer’s format requirements. |
 
 > Use $find-positions-and-tailor-cv to find funded coastal ecology postdocs in Denmark and Sweden. Compare each posting with my attached CV, flag gaps, and tailor my CV for the positions I select.
+
+### Run the position workflow weekly
+
+1. Install the position workflow and the CV tailoring skill. In a private ChatGPT desktop app project or Codex chat, provide your master CV, search country, role level, research focus, and hard filters. Run the search once to check the sources and results.
+2. In that chat, ask Codex to schedule the workflow. Choose your local time zone and how long to run it. Confirm the schedule in **Scheduled** and review the first weekly run. Keep the computer on and the desktop app running if the task needs local files. [OpenAI scheduled tasks guide](https://learn.chatgpt.com/docs/automations?surface=app)
+3. Each week, review newly verified openings and material changes to previously reported ones. Select postings for tailoring, or authorize a rule in advance, such as drafting a CV for the strongest new eligible match each week. Review the drafts before applying.
+
+> Every Monday at 09:00 Europe/Copenhagen for the next eight weeks, run $find-positions-and-tailor-cv in this chat using my master CV. Search for funded PhD positions in Denmark in coastal ecology. Verify the official postings, deduplicate against the previous shortlist, and report new or materially changed openings with deadlines, eligibility, alignment, and skill gaps. Draft one tailored CV for the strongest new opening if all published mandatory criteria are supported by my CV. Keep my master CV and prior drafts in place. If no opening qualifies, report that. Stop after eight runs.
 
 ### Short demo with a fictional CV
 
