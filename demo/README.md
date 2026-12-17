@@ -1,19 +1,19 @@
-# Short demo with a fictional CV
+# Demo with a fictional CV
 
-Both workflows start with the same fictional CV excerpt. The sample results below illustrate what Codex returns. The professor and posting are fictional.
+Both workflows start with [Alex Morgan’s master CV (PDF)](alex-morgan-cv.pdf). Alex has an MSc in Marine Ecology and used R, QGIS, and field sampling to study seagrass recovery. The candidate, institutions, professor, posting, and source URLs are fictional examples.
 
-> **Alex Morgan** · MSc in Marine Ecology · Thesis on seagrass recovery after restoration · Used R for mixed-effects models and QGIS to map field sites · Collected sediment and vegetation samples · No documented experience with eDNA.
+## Find professors and prepare outreach
 
-#### Find professors and prepare outreach
+**Input:** Alex’s master CV, seagrass restoration as the research topic, Denmark as the target country, and a focused search. After reviewing the shortlist, Alex selects Dr. Robin Vale and asks whether the lab is accepting PhD students.
 
-- **Provide** the CV, a research interest in seagrass restoration, and target countries such as Denmark and Sweden. Choose a search scope.
-- **Review and select** professors from the Excel shortlist. A sample row might show **Dr. Robin Vale**, whose lab studies seagrass recovery after restoration, with a profile link, contact source, and a note connecting the lab’s work to Alex’s thesis.
-- **Receive** a Word document with a personalized initial email and one conditional follow-up per selected professor. For example, the initial email connects Alex’s field sampling to the lab’s restoration work and asks whether the lab is accepting PhD students. The follow-up briefly restates that question for use if the initial email goes unanswered. Provide your preferred signature and main question before drafting.
+- [Supervisor shortlist (Excel)](supervisor-shortlist.xlsx) shows the candidate row, research connection, sample profile and contact fields, and university coverage.
+- [Outreach drafts](outreach-drafts.md) show one personalized initial email and one conditional follow-up. The follow-up is for use only if the initial message was sent and received no reply.
 
-#### Find PhD or postdoc positions and tailor the CV
+## Find PhD positions and tailor the CV
 
-- **Provide** the same CV, a target such as funded PhD positions in Denmark or Sweden, and any start-date or location constraints.
-- **Review** an Excel shortlist. A sample **PhD in Coastal Habitat Recovery** posting requires an MSc and R and lists eDNA as preferred. Alex’s MSc, R, and thesis show direct alignment. QGIS is transferable to habitat mapping, and eDNA is a skill with no evidence in the CV. The assessment is **strong on the stated criteria**, with eDNA as a gap to discuss. Live results include the official link, deadline, and date checked.
-- **Select** a posting and receive a separate tailored CV that leads with the seagrass thesis, R modelling, and field sampling. Codex returns editable LaTeX and a PDF when compilation is available.
+**Input:** Alex’s master CV and a search for funded PhD positions in coastal ecology in Denmark. Alex selects the fictional *PhD in Coastal Habitat Recovery* from the shortlist.
+
+- [Position shortlist and fit assessment (Excel)](position-shortlist.xlsx) show the deadline, funding, eligibility, and comparison with Alex’s CV. The MSc and R experience directly match required criteria, QGIS is transferable, and the CV contains no evidence for preferred eDNA experience.
+- [CV tailored to the PhD posting (PDF)](tailored-alex-morgan-cv.pdf) leads with the seagrass thesis and brings R modelling and field sampling forward. Compare it with the master CV to see the change in emphasis.
 
 [Back to the workflow guide](../README.md#workflows)
