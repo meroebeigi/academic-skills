@@ -12,6 +12,17 @@ I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping
 - Telegram discussion group [@applydenmarkfinland](https://t.me/applydenmarkfinland)
 - Instagram [@applytoscandinavian](https://instagram.com/applytoscandinavian)
 
+## Portfolio — AI-assisted modernisation
+
+I built this project to turn a manual academic vacancy search into a repeatable workflow. It demonstrates skills relevant to the ReDI AI-assisted modernisation internship, from writing Python tooling to designing prompts, checking outputs, and documenting how people use the workflow.
+
+| Project evidence | What it demonstrates |
+| --- | --- |
+| [Python vacancy tracker](tools/weekly-phd-vacancy-tracker/README.md) | Converts inconsistent weekly Excel exports into a comparison report. It merges duplicate listings, detects deadline changes, and sends ambiguous records for human review. |
+| [Codex workflows and prompts](#copy-ready-prompts) | Define inputs, source verification, and review points. Codex verifies openings, uses the tracker output to assess candidate fit, and tailors a CV for selected roles. |
+| [GitHub Actions](.github/workflows/weekly-phd-tracker.yml) | Runs the Python tests and regenerates the demo report to verify that its worksheet names and cell values match the published example. |
+| [End-to-end demo](demo/weekly-phd-results/README.md) | Gives a new reviewer a worked example with fictional Excel exports, the comparison report, and the final tailored CV. |
+
 ## Skills
 
 [Standalone skill index](skills/README.md)
