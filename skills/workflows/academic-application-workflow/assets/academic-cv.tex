@@ -1,33 +1,67 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage[T1]{fontenc}
-\usepackage[margin=24mm]{geometry}
-\usepackage[hidelinks]{hyperref}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\documentclass[10pt,a4paper]{cvhari}
+\geometry{left=1.2cm,right=1.2cm,top=1.2cm,bottom=1.2cm}
+\usepackage[default]{lato}
 
+% Replace the placeholders with your own information.
+% Remove any entries or sections that do not apply.
 \begin{document}
-{\LARGE\bfseries Your Name}\par
-City, Country \quad \href{mailto:you@example.com}{you@example.com}
 
-\section*{Research Interests}
-List the questions, topics, or methods that define your research direction.
+\name{Your Name}
+\tagline{Academic Field or Professional Title}
+\personalinfo{%
+    \mailaddress{you@example.com}
+    \homepage{Portfolio}{https://example.com/}
+}
+\makecvheader
 
-\section*{Education}
-\textbf{Degree in Field}, University \hfill YYYY--YYYY\par
-Thesis: Title, if applicable.
+\cvsection{Professional Summary}
+Summarize your academic background, research interests, and relevant experience.
 
-\section*{Research Experience}
-\textbf{Role}, Laboratory or University \hfill YYYY--YYYY
+\cvsection{Professional Experience}
+\company{Organization}{Role}{City, Country}{YYYY -- YYYY}
 \begin{itemize}
-  \item Describe your contribution, methods, and a supported result.
+  \item Describe a contribution, the methods you used, and the outcome.
 \end{itemize}
 
-% Omit this section if you have no applicable outputs.
-\section*{Publications and Presentations}
-Author(s). Year. Title. Venue. DOI or URL if available.
+\cvsection{Selected Projects}
+\projectsimple{Project Title}{Methods or Tools}{YYYY}{Institution or Context}
+\begin{itemize}
+  \item Explain the goal, your role, and the result.
+\end{itemize}
 
-\section*{Research Methods and Skills}
-List demonstrated methods, tools, or languages relevant to your work.
+\cvsection{Core Skills}
+\skillset{Research Methods and Tools}{List demonstrated methods and tools.}
+\skillset{Languages}{List languages and proficiency levels, if relevant.}
 
-% Add applicable sections for teaching, awards, funding, or service.
+\cvsection{Research Experience}
+\company{University or Lab}{Research Role}{City, Country}{YYYY -- YYYY}
+\begin{itemize}
+  \item Describe the research question, your contribution, and any verified outputs.
+\end{itemize}
+
+\cvsection{Publications \& Manuscripts}
+\begin{itemize}
+  \item Author(s). Year. Title. Venue or manuscript status. DOI or URL, if available.
+\end{itemize}
+
+\cvsection{Education}
+\education{Degree in Field}{University}{City, Country}{YYYY -- YYYY}
+\begin{itemize}
+  \item Thesis or capstone title, if applicable.
+\end{itemize}
+
+\cvsection{Teaching \& Mentoring Experience}
+\company{Institution}{Teaching or Mentoring Role}{City, Country}{YYYY -- YYYY}
+\begin{itemize}
+  \item Describe the course, audience, or mentoring responsibilities.
+\end{itemize}
+
+\cvsection{Honors \& Awards}
+\begin{itemize}
+  \item Award name, awarding organization, and year.
+\end{itemize}
+
+\cvsection{References}
+References available upon request.
+
 \end{document}
