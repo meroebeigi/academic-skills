@@ -35,7 +35,9 @@ Use the employer’s vacancy ID on every copy of a posting. Records match on ins
 
 ## Use it in the weekly application workflow
 
-Save the first search result as a baseline using the input columns above. Export the next search to another workbook and run the tracker with both files. Correct any flagged rows, then send the New and Changed tabs to the [position-search and CV tailoring workflow](../../workflows/find-positions-and-tailor-cv/SKILL.md) with your master CV. Check the original postings before assessing eligibility or tailoring. Keep legacy exports and candidate data in a private folder.
+Codex exports the full set of verified matches to a dated workbook with a `Vacancies` worksheet. Keep the first successful export as the baseline. For later weeks, Codex runs the tracker against the previous successful snapshot, then uses the report to review new openings, changes, and records needing review. It checks official postings before recommending roles and passes the selected posting and master CV to the tailoring skill.
+
+Keep the snapshots, reports, and CV in a private folder that remains accessible across runs. See the [weekly setup and scheduling prompt](../../README.md#run-the-position-workflow-weekly) and the [workflow instructions](../../workflows/find-positions-and-tailor-cv/SKILL.md).
 
 ## What the tests cover
 
