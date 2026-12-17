@@ -24,7 +24,7 @@ This skill collection is shared by **Apply to Scandinavia**.
 
 ## Academic application workflow
 
-[Download the editable LaTeX CV template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/codex/academic-application-workflow/skills/workflows/academic-application-workflow/assets/academic-cv.tex) or [view the source](skills/workflows/academic-application-workflow/assets/academic-cv.tex). Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
+[Download the editable LaTeX CV template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/academic-application-workflow/skills/workflows/academic-application-workflow/assets/academic-cv.tex) or [view the source](skills/workflows/academic-application-workflow/assets/academic-cv.tex). Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
 
 ```powershell
 tectonic --untrusted academic-cv.tex
@@ -69,7 +69,7 @@ The workflow carries the **master CV** into discovery, outreach, and tailoring. 
 Clone the branch below to get the workflow, template, and companion skills together.
 
 ```sh
-git clone --branch codex/academic-application-workflow --single-branch https://github.com/meroebeigi/academic-skills.git
+git clone --branch academic-application-workflow --single-branch https://github.com/meroebeigi/academic-skills.git
 ```
 
 Copy each desired skill folder into your Codex skills directory, typically `~/.codex/skills/` (Windows: `%USERPROFILE%\.codex\skills\`). Copy the folder containing `SKILL.md`, not the enclosing category folder. If `CODEX_HOME` is configured, use its `skills` directory. Review existing versions before replacing them.
