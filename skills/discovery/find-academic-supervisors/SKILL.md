@@ -10,7 +10,7 @@ Turn a candidate CV, research area, and selected countries into an evidence-base
 ## Gather the search brief
 
 Use information already supplied. Ask together for missing essential inputs:
-- A named target country or explicitly selected countries. The collection focuses on Scandinavia (Denmark, Norway, and Sweden), and this skill supports other named countries on request. Start with one country by default. Ask the candidate to narrow regional or worldwide requests to a named country list before searching.
+- A named target country or explicitly selected countries. The collection focuses on Nordic countries of Denmark, Finland, Norway, and Sweden, and this skill supports other named countries on request. Start with one country by default. Ask the candidate to narrow regional or worldwide requests to a named country list before searching.
 - Research area, proposed topic, or research questions.
 - A readable CV or structured summary covering education, research, methods, skills, publications, and experience. Require this before starting research. If an attachment is unreadable, request readable text; do not invent qualifications.
 
