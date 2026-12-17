@@ -7,7 +7,8 @@
 
 ## Applications
 
-- [Tailor an academic CV](applications/tailor-resume/SKILL.md)
+- [Create and tailor an academic CV](applications/tailor-resume/SKILL.md), with an editable LaTeX template, class file, and PDF preview.
+- [Write an academic motivation letter](applications/write-motivation-letter/SKILL.md)
 
 ## Outreach
 

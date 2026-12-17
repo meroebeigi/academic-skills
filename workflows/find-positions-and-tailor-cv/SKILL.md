@@ -23,7 +23,7 @@ Assess how competitive the application appears from the available evidence with 
 
 Return an Excel shortlist with titles, institutions, countries, funding when stated, deadlines, date checked, official links, eligibility, alignment evidence, gaps, and the qualitative assessment. Add a criteria-to-evidence sheet when a row cannot explain the assessment clearly. If Excel export is unavailable, return the sourced results as a table and report the export status.
 
-Ask the applicant which postings to pursue unless they already selected them. For each selection, pass the master CV, official posting, and evidence assessment to `applications/tailor-resume`. Save a separate CV per role and preserve the master. Supply editable LaTeX and a compiled PDF where available, honoring the employer's required submission format. If the candidate starts without a master CV, use their verified notes to establish one and reuse the bundled LaTeX template if available. Keep gaps and fit assessments in the shortlist or review notes. Deliver the artifacts for applicant review.
+Ask the applicant which postings to pursue unless they already selected them. For each selection, pass the master CV, official posting, and evidence assessment to `applications/tailor-resume`. Save a separate CV per role and preserve the master. Supply editable LaTeX and a compiled PDF where available, honoring the employer's required submission format. If the candidate starts without a master CV, use the master CV instructions and bundled LaTeX template in `tailor-resume`. Keep gaps and fit assessments in the shortlist or review notes. Deliver the artifacts for applicant review.
 
 ## Weekly runs
 

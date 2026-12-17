@@ -21,7 +21,8 @@ I’m **Meroe Asgharbeigi**, the creator of Academic Skills. I’ve been helping
 
 ### Applications
 
-- Adapt every applicable CV section for master's, PhD, or postdoctoral applications. Produces complete tailored academic CV. [Tailor academic CV](skills/applications/tailor-resume/SKILL.md)
+- **Resume and academic CV.** Create a master CV from the bundled LaTeX template, then tailor a separate version to a specific opportunity. [CV skill](skills/applications/tailor-resume/SKILL.md) · [LaTeX template and PDF](#latex-cv-template)
+- **Motivation letter.** Draft a letter for a specific academic application using the applicant’s CV, goals, and the institution’s instructions. [Motivation letter skill](skills/applications/write-motivation-letter/SKILL.md)
 
 ### Outreach
 
@@ -116,7 +117,7 @@ Both workflows start with the same fictional CV excerpt. The sample results belo
 
 ### LaTeX CV template
 
-[Download the PDF template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/workflows/academic-application-workflow/assets/academic-cv.pdf) to preview the layout. To customize your CV, download the [editable LaTeX source](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/workflows/academic-application-workflow/assets/academic-cv.tex) and its [required LaTeX class](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/workflows/academic-application-workflow/assets/cvhari.cls). Save both files in the same folder as `academic-cv.tex` and `cvhari.cls`. Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
+[Download the PDF template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/applications/tailor-resume/assets/academic-cv.pdf) to preview the layout. To customize your CV, download the [editable LaTeX source](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/applications/tailor-resume/assets/academic-cv.tex) and its [required LaTeX class](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/applications/tailor-resume/assets/cvhari.cls). Save both files in the same folder as `academic-cv.tex` and `cvhari.cls`. Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
 
 ```powershell
 tectonic --untrusted academic-cv.tex
@@ -143,11 +144,13 @@ skills/
   find-masters-programs/SKILL.md
   find-academic-supervisors/SKILL.md
   tailor-resume/SKILL.md
+  tailor-resume/assets/academic-cv.tex
+  tailor-resume/assets/cvhari.cls
+  tailor-resume/assets/academic-cv.pdf
+  write-motivation-letter/SKILL.md
   draft-phd-supervisor-emails/SKILL.md
   find-positions-and-tailor-cv/SKILL.md
   academic-application-workflow/SKILL.md
-  academic-application-workflow/assets/academic-cv.tex
-  academic-application-workflow/assets/cvhari.cls
 ```
 
 ## Copy-ready prompts
@@ -185,11 +188,18 @@ Use $find-academic-supervisors with my attached CV. Find up to [number] potentia
 Verify current appointments on official pages and cite a relevant project or publication for each match. Include institutional email addresses when verifiable. Return a sourced Excel shortlist with research-fit evidence and university coverage.
 ```
 
-### Skill — Tailor an academic CV
+### Skill — Create and tailor an academic CV
 
 ```text
-Use $tailor-resume with my attached CV and this official posting: [URL or attached description]. Follow [page limit, language, and file format] if specified. Map mandatory and preferred criteria to evidence in my CV, then tailor the profile, research experience, education, and skills around the strongest supported matches.
+Use $tailor-resume with my attached CV or academic notes. If I provided notes, first create a master CV from the bundled LaTeX template. Then tailor a separate version to this official posting: [URL or attached description]. Follow [page limit, language, and file format] if specified. Map mandatory and preferred criteria to evidence in my CV, then tailor the profile, research experience, education, and skills around the strongest supported matches.
 Create a separate application-ready CV and keep my master CV intact. Flag material gaps in a separate note and preserve the original dates, credentials, and publication status.
+```
+
+### Skill — Write an academic motivation letter
+
+```text
+Use $write-motivation-letter with my attached CV and the official instructions at [link or attachment]. I’m applying to [programme or position]. My reasons for applying are [specific motivations], and my goal is [research or academic goal].
+Answer each required question within [word limit]. Connect my documented experience to specific features of the opportunity. Ask me about any missing motivation or goals. Return a complete letter for my review, with any questions or source notes outside the draft.
 ```
 
 ### Skill — Draft PhD supervisor emails
