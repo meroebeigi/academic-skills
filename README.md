@@ -33,7 +33,7 @@ This skill collection is shared by **Apply to Scandinavia**.
 
 The [academic application workflow skill](skills/workflows/academic-application-workflow/SKILL.md) connects CV creation, supervisor discovery, outreach, tailoring, and position searches.
 
-[Download the editable LaTeX CV template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/academic-cv.tex) and its [required LaTeX class](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/cvhari.cls). Save both files in the same folder as `academic-cv.tex` and `cvhari.cls`. Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
+[Download the PDF template](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/academic-cv.pdf) to preview the layout. To customize your CV, download the [editable LaTeX source](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/academic-cv.tex) and its [required LaTeX class](https://raw.githubusercontent.com/meroebeigi/academic-skills/refs/heads/main/skills/workflows/academic-application-workflow/assets/cvhari.cls). Save both files in the same folder as `academic-cv.tex` and `cvhari.cls`. Fill in your details, remove unused sample sections, and compile the file in the same folder with either command.
 
 ```powershell
 tectonic --untrusted academic-cv.tex
