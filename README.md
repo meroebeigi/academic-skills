@@ -4,7 +4,7 @@
 
 Codex workflows for finding academic opportunities, preparing supervisor outreach, and tailoring your CV. Designed for **Denmark, Finland, Norway, and Sweden**, with other named countries supported on request.
 
-[Workflows](#workflows) · [See the demo](demo/weekly-phd-results/README.md) · [Installation](#installation) · [Copy-ready prompts](#copy-ready-prompts)
+[Workflows](#workflows) · [All demos and tests](demo/README.md) · [Installation](#installation) · [Copy-ready prompts](#copy-ready-prompts)
 
 ## Workflows
 
@@ -185,7 +185,7 @@ I built this project for the kind of work the ReDI internship describes: turning
 | --- | --- |
 | [Python tracker](tools/weekly-phd-vacancy-tracker/README.md) | Normalizes and deduplicates Excel exports and surfaces ambiguous records for review. |
 | [Codex prompts](#copy-ready-prompts) | Specify inputs, verification rules, and handoffs between search, review, and tailoring. |
-| [GitHub Actions](.github/workflows/weekly-phd-tracker.yml) | Runs the tracker tests and compares a regenerated report against the published workbook. |
+| [GitHub Actions](.github/workflows/weekly-phd-tracker.yml) | Checks the five skills, both workflow examples and the regenerated tracker reports. |
 | [Worked example](demo/weekly-phd-results/README.md) | Shows a reviewer exactly what goes in and what comes out. |
 
 ## About the project

@@ -1,4 +1,26 @@
-# Demo with a fictional CV
+# Academic application examples
+
+The [sample briefs](application-briefs.md) provide the inputs for three exercises.
+
+| Exercise | Result | What to check |
+| --- | --- | --- |
+| Compare tuition with a budget | [Master’s programme workbook](masters-finland.xlsx) | Change B3 in Candidate Profile & Brief and check the shortfall in Programs AJ2. The fictional applicant is considering one real Helsinki programme. Recheck the linked sources before applying. |
+| Write a motivation letter | [Completed letter](motivation-letter.docx) | Compare POS-01 with the CV. The letter presents environmental DNA sampling as a training goal. |
+| Prepare supervisor emails | [Word drafts](outreach-drafts.docx) | Compare SUP-01 with the two messages and source notes. No email was sent. |
+
+## Run the offline tests
+
+From the repository root with Python 3.12, run
+
+```sh
+python -m pip install -r tools/weekly-phd-vacancy-tracker/requirements.txt "pypdf>=5,<7"
+python -m unittest discover -s tests -v
+python -m unittest discover -s tools/weekly-phd-vacancy-tracker -v
+```
+
+The tests inspect package metadata, compare the example files and run the tracker with fictional weekly exports. They require no API keys. For a live evaluation, run the sample briefs in a fresh Codex session and review the generated files against the checks above. The offline suite cannot assess new model responses or changes to admissions pages.
+
+## Alex Morgan’s fictional CV
 
 Both workflows start with [Alex Morgan’s master CV (PDF)](alex-morgan-cv.pdf). Alex has an MSc in Marine Ecology and used R, QGIS, and field sampling to study seagrass recovery. The candidate, institutions, professor, posting, and source URLs are fictional examples.
 
