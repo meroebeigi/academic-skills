@@ -1,4 +1,4 @@
-"""Offline checks for the five skills, two workflows and weekly CLI."""
+"""Offline checks for the six skills, two workflows and weekly CLI."""
 from pathlib import Path
 import subprocess
 import sys
@@ -28,7 +28,7 @@ def pdf(path):
 class AcademicTests(unittest.TestCase):
     def test_packages(self):
         names = {"tailor-resume", "write-motivation-letter", "find-academic-supervisors",
-                 "find-masters-programs", "draft-phd-supervisor-emails",
+                 "find-masters-programs", "find-phd-positions", "draft-phd-supervisor-emails",
                  "academic-application-workflow", "find-positions-and-tailor-cv"}
         files = list(ROOT.glob("skills/*/*/SKILL.md")) + list(ROOT.glob("workflows/*/SKILL.md"))
         self.assertEqual({f.parent.name for f in files}, names)
@@ -40,11 +40,18 @@ class AcademicTests(unittest.TestCase):
     def test_position_search_sources(self):
         workflow = (ROOT / "workflows/find-positions-and-tailor-cv/SKILL.md").read_text(
             encoding="utf-8")
+        skill_path = "skills/discovery/find-phd-positions/SKILL.md"
+        skill = (ROOT / skill_path).read_text(encoding="utf-8")
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        skill_index = (ROOT / "skills/README.md").read_text(encoding="utf-8")
+        self.assertIn("find-phd-positions", workflow)
+        self.assertIn(skill_path, workflow)
+        self.assertIn(skill_path, readme)
+        self.assertIn("discovery/find-phd-positions/SKILL.md", skill_index)
         for domain in ("euraxess.ec.europa.eu", "academicpositions.com", "findaphd.com",
                        "phdscanner.com", "phdportal.com", "jobbnorge.no"):
             with self.subTest(domain=domain):
-                self.assertIn(domain, workflow)
+                self.assertIn(domain, skill)
                 self.assertIn(domain, readme)
 
     def test_masters(self):

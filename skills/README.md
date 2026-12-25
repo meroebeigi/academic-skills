@@ -4,6 +4,7 @@
 
 - [Find master's programmes](discovery/find-masters-programs/SKILL.md)
 - [Find academic supervisors](discovery/find-academic-supervisors/SKILL.md)
+- [Find PhD and postdoc positions](discovery/find-phd-positions/SKILL.md)
 
 ## Applications
 

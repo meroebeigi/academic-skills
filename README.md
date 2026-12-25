@@ -40,7 +40,7 @@ Start with one country and name each additional country you want to include.
 | PhD programmes and admissions leads | [PhDportal](https://www.phdportal.com/) · official doctoral admissions pages |
 | Additional source for Norway | [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) |
 
-The position workflow searches all applicable sources for the selected countries and disciplines, records coverage limits, and confirms opportunities against official institution postings. Programme listings alone do not establish that a funded vacancy is available.
+The [position-discovery skill](skills/discovery/find-phd-positions/SKILL.md), also used by the position workflow, searches all applicable sources for the selected countries and disciplines, records coverage limits, and confirms opportunities against official institution postings. Programme listings alone do not establish that a funded vacancy is available.
 
 ### Run the position workflow weekly
 
@@ -52,7 +52,7 @@ flowchart LR
     D --> E["Codex tailors the CV for selected roles"]
 ```
 
-1. Install the two position-related skills and the [tracker requirements](tools/weekly-phd-vacancy-tracker/requirements.txt). In a private Codex project, provide your CV and search filters and choose a persistent output folder. Run once to establish a baseline.
+1. Install `find-phd-positions`, `find-positions-and-tailor-cv`, `tailor-resume` and the [tracker requirements](tools/weekly-phd-vacancy-tracker/requirements.txt). In a private Codex project, provide your CV and search filters and choose a persistent output folder. Run once to establish a baseline.
 2. Ask Codex to run weekly in the same project and confirm the schedule in **Scheduled**. Leave the computer and desktop app running for tasks that use local files. [OpenAI scheduled tasks guide](https://learn.chatgpt.com/docs/automations?surface=app)
 3. Review the report for new openings, changes, and records that need review. Select roles for tailoring, or authorize a selection rule in advance.
 
@@ -71,7 +71,7 @@ Every Monday at 09:00 Europe/Copenhagen for eight weeks, run $find-positions-and
 
 | Task | Standalone skills |
 | --- | --- |
-| Discovery | [Find master's programmes](skills/discovery/find-masters-programs/SKILL.md) · [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md) |
+| Discovery | [Find master's programmes](skills/discovery/find-masters-programs/SKILL.md) · [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md) · [Find PhD and postdoc positions](skills/discovery/find-phd-positions/SKILL.md) |
 | Applications | [Create and tailor an academic CV](skills/applications/tailor-resume/SKILL.md) · [Write a motivation letter](skills/applications/write-motivation-letter/SKILL.md) |
 | Outreach | [Draft PhD supervisor emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) |
 
@@ -146,6 +146,18 @@ Verify current appointments on official pages and cite a relevant project or pub
 
 </details>
 
+### Skill — Find PhD and postdoc positions
+
+<details>
+<summary>Show prompt</summary>
+
+```text
+Use $find-phd-positions to search for open [PhD or postdoc] positions in [country or named countries] on [research topics and methods]. My hard filters are [funding, location, start date, or other requirements].
+Search all applicable sources, verify the official institution postings, deduplicate results, and return a sourced Excel shortlist with funding, deadlines, eligibility requirements, and search coverage. If I attach my CV, also assess my research fit, eligibility, and skill gaps. Do not tailor my CV or contact anyone.
+```
+
+</details>
+
 ### Skill — Create and tailor an academic CV
 
 <details>
@@ -190,7 +202,7 @@ I built this project for the kind of work the ReDI internship describes: turning
 | --- | --- |
 | [Python tracker](tools/weekly-phd-vacancy-tracker/README.md) | Normalizes and deduplicates Excel exports and surfaces ambiguous records for review. |
 | [Codex prompts](#copy-ready-prompts) | Specify inputs, verification rules, and handoffs between search, review, and tailoring. |
-| [GitHub Actions](.github/workflows/weekly-phd-tracker.yml) | Checks the five skills, both workflow examples and the regenerated tracker reports. |
+| [GitHub Actions](.github/workflows/weekly-phd-tracker.yml) | Checks the six skills, both workflow examples and the regenerated tracker reports. |
 | [Worked example](demo/weekly-phd-results/README.md) | Shows a reviewer exactly what goes in and what comes out. |
 
 ## About the project
