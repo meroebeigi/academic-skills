@@ -11,7 +11,15 @@ Ask together for missing essentials. Obtain a readable CV or evidence-based prof
 
 ## Find and verify openings
 
-Start with [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) and [Academic Positions](https://academicpositions.com/find-jobs) for both role types. Add [FindAPhD](https://www.findaphd.com/PhDs/) for doctoral searches and [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) when Norway is in scope. Filter by selected country and role level, then check relevant university and lab careers pages for openings missed by the boards. Record the sources searched and any coverage limits. Use the original institution's posting to check that applications are open, identify the deadline and time zone where stated, and verify application requirements and funding. Deduplicate by official URL or vacancy ID. Record the date checked. Mark rolling deadlines and unspecified details accordingly. List leads without a current official source separately. If browsing is unavailable, state what could be assessed from supplied posting text and which openings need verification.
+Search the following sources for the selected countries and research topics:
+
+- **PhD and postdoc vacancies:** [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) and [Academic Positions](https://academicpositions.com/find-jobs).
+- **PhD projects and vacancies:** [FindAPhD](https://www.findaphd.com/PhDs/) and [PhDScanner](https://www.phdscanner.com/).
+- **PhD programmes and admissions leads:** [PhDportal](https://www.phdportal.com/). Treat programme listings as discovery leads, not proof of an advertised vacancy or funding; include them in the verified vacancy shortlist only if an official institution posting confirms a current opening that meets the search brief.
+- **Norway:** additionally search [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) when Norway is in scope.
+- **Direct sources:** check relevant university, research institute, and lab careers or doctoral admissions pages for openings missed by the boards.
+
+Search every applicable source with country, role level, discipline, and research-method filters or keywords. If a board's internal search is inaccessible, try a site-restricted web search (for example, `site:phdscanner.com PhD Denmark electrolysis`) when available. Record each source searched, the scope, and any access or coverage limits; distinguish confirmed zero matches from incomplete searches. Use the original institution's posting to check that applications are open, identify the deadline and time zone where stated, and verify application requirements and funding. Deduplicate by official URL or vacancy ID. Record the date checked. Mark rolling deadlines and unspecified details accordingly. List leads without a current official source separately. If browsing is unavailable, state what could be assessed from supplied posting text and which openings need verification.
 
 ## Assess fit and chances
 

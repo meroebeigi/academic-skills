@@ -37,6 +37,16 @@ class AcademicTests(unittest.TestCase):
             self.assertIn("name: " + f.parent.name, meta)
             self.assertIn("description:", meta)
 
+    def test_position_search_sources(self):
+        workflow = (ROOT / "workflows/find-positions-and-tailor-cv/SKILL.md").read_text(
+            encoding="utf-8")
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for domain in ("euraxess.ec.europa.eu", "academicpositions.com", "findaphd.com",
+                       "phdscanner.com", "phdportal.com", "jobbnorge.no"):
+            with self.subTest(domain=domain):
+                self.assertIn(domain, workflow)
+                self.assertIn(domain, readme)
+
     def test_masters(self):
         w = load_workbook(DEMO / "masters-finland.xlsx", data_only=True)
         self.assertEqual(w.sheetnames, ["Programs", "University Coverage", "Candidate Profile & Brief"])

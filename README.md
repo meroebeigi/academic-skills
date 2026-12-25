@@ -35,7 +35,12 @@ Start with one country and name each additional country you want to include.
 | Search | Starting sources |
 | --- | --- |
 | Professors | Official university directories and lab pages for affiliations and contact details, plus publications or project pages for research fit. [University of Copenhagen Research Portal](https://researchprofiles.ku.dk/en/persons/) |
-| PhD and postdoc openings | Country-filtered job boards and relevant university career pages. Confirm each opening against the employer’s posting. [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) · [Academic Positions](https://academicpositions.com/find-jobs) · [FindAPhD](https://www.findaphd.com/PhDs/) · [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) |
+| PhD and postdoc vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs/search) · [Academic Positions](https://academicpositions.com/find-jobs) · relevant university and research institute career pages |
+| PhD projects and vacancies | [FindAPhD](https://www.findaphd.com/PhDs/) · [PhDScanner](https://www.phdscanner.com/) |
+| PhD programmes and admissions leads | [PhDportal](https://www.phdportal.com/) · official doctoral admissions pages |
+| Additional source for Norway | [Jobbnorge](https://www.jobbnorge.no/en/available-jobs) |
+
+The position workflow searches all applicable sources for the selected countries and disciplines, records coverage limits, and confirms opportunities against official institution postings. Programme listings alone do not establish that a funded vacancy is available.
 
 ### Run the position workflow weekly
 
