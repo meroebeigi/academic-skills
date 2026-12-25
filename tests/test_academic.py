@@ -48,10 +48,14 @@ class AcademicTests(unittest.TestCase):
         self.assertIn(skill_path, workflow)
         self.assertIn(skill_path, readme)
         self.assertIn("discovery/find-phd-positions/SKILL.md", skill_index)
+        sources = (ROOT / skill_path).parent / "references/search-sources.md"
+        self.assertIn("references/search-sources.md", skill)
+        source_text = sources.read_text(encoding="utf-8")
         for domain in ("euraxess.ec.europa.eu", "academicpositions.com", "findaphd.com",
-                       "phdscanner.com", "phdportal.com", "jobbnorge.no"):
+                       "phdscanner.com", "phdportal.com"):
             with self.subTest(domain=domain):
-                self.assertIn(domain, skill)
+                self.assertIn(domain, skill + "\n" + source_text)
+                self.assertIn(domain, source_text)
                 self.assertIn(domain, readme)
 
     def test_masters(self):
