@@ -32,5 +32,8 @@ jobs:
       - name: Check all six skills and both workflow examples
         working-directory: .
         run: python -m unittest discover -s tests -v
+      - name: Run PhD scoring tests
+        working-directory: .
+        run: python -m unittest discover -s skills/discovery/find-phd-positions/tests -v
       - name: Run tests and verify the published report
         run: python -m unittest -v
