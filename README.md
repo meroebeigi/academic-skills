@@ -4,7 +4,7 @@
 
 An AI-assisted academic application toolkit being specialized for the five Nordic countries: **Denmark, Sweden, Norway, Finland, and Iceland**. It supports research into master's programmes, PhD positions, academic supervisors and postdoctoral research appointments.
 
-This is the regional edition, developed from the general [`main` branch](https://github.com/meroebeigi/academic-skills/tree/main). It preserves the same skill names, folder structure, workflows and Python tools while Nordic-specific search sources, institutional rules and application requirements are adapted incrementally. Until a skill's regional adaptation is completed, explicitly select one or more of the five Nordic countries when running it.
+This is the regional edition, developed from the general [`main` branch](https://github.com/meroebeigi/academic-skills/tree/main). It preserves the same skill names, folder structure, workflows and Python tools while Nordic-specific search sources, institutional rules and application requirements are adapted incrementally. All four discovery skills and workflows now search all five Nordic countries by default. When an applicant specifies fewer countries, only the requested Nordic subset is searched. Country-specific source and application-rule adaptations remain in development.
 
 The project grew out of [Apply to Scandinavia](https://t.me/applytoscandinavian), where applicants frequently repeat the same research, verification, and application-preparation tasks. Academic Skills turns these tasks into reusable, evidence-based instructions for Codex, with human review at important decisions.
 
@@ -30,8 +30,8 @@ Each standalone skill performs one clearly defined academic task. Workflows conn
 | --- | --- | --- |
 | [Find master's programmes](skills/discovery/find-masters-programs/SKILL.md) | Finds relevant full-time, on-campus programmes; assesses published admission requirements, fees, deadlines, and scholarships; exports a sourced Excel workbook. | Available |
 | [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Identifies active researchers with evidence-based research fit and verified professional contact details; exports an Excel shortlist. | Available |
-| [Find PhD positions](skills/discovery/find-phd-positions/SKILL.md) | Finds advertised, active PhD projects in selected European countries; optionally evaluates a candidate's eligibility and fit; defines Excel and CSV reporting. | Available |
-| [Find postdoc positions](skills/discovery/find-postdoc-positions/SKILL.md) | Finds verified postdoctoral and primarily research-focused PhD-required appointments in explicitly named countries worldwide; optionally evaluates eligibility and research fit. | Available |
+| [Find PhD positions](skills/discovery/find-phd-positions/SKILL.md) | Finds advertised, active PhD projects across the five Nordic countries (all five by default, or a selected subset); optionally evaluates a candidate's eligibility and fit; defines Excel and CSV reporting. | Available |
+| [Find postdoc positions](skills/discovery/find-postdoc-positions/SKILL.md) | Finds verified postdoctoral and primarily research-focused PhD-required appointments across the five Nordic countries (all five by default, or a selected subset); optionally evaluates eligibility and research fit. | Available |
 
 All four discovery skills support search-only mode; the candidate's personal eligibility and fit are assessed only with supplied evidence. Each skill retains its own search depth and eligibility policy. PhD and postdoctoral discovery are intentionally separate. PhD recruitment focuses on educational eligibility, research preparation, and doctoral potential; postdoctoral recruitment requires a different assessment of doctoral status, research outputs, expertise, and role-specific responsibilities.
 
@@ -52,7 +52,7 @@ See the [standalone skill index](skills/README.md) for all currently available s
 
 ## Search sources
 
-The intended regional scope is Denmark, Sweden, Norway, Finland and Iceland. The inherited search sources below remain available during the initial branch setup. We will adapt each discovery skill to use appropriate official national and institutional sources for the selected Nordic countries, while preserving the original evidence and verification requirements. Consult the individual skill instructions for the current implementation status.
+The regional search scope is Denmark, Sweden, Norway, Finland and Iceland. All five are included by default; users may narrow the search to any subset. Use the general main branch for countries outside this region. The inherited search sources below remain available during the initial branch setup. We will adapt each discovery skill to use appropriate official national and institutional sources for the selected Nordic countries, while preserving the original evidence and verification requirements. Consult the individual skill instructions for the current implementation status.
 
 | Research task | Starting sources |
 | --- | --- |
@@ -108,25 +108,25 @@ When no official or applicant limit applies, motivation-letter body lengths defa
 ### Find master's programmes
 
 ```text
-Use $find-masters-programs with my CV and transcript. Search [countries] for full-time, on-campus master's programmes in [fields] for [intake]. My language results are [test, scores, date or no test], my tuition budget is [amount/currency or no limit], and my ranking priorities are [priorities]. Verify official requirements, deadlines, fees and scholarships. Return a sourced Excel workbook and explain coverage limitations.
+Use $find-masters-programs with my CV and transcript. Search all five Nordic countries (or my selected subset: [countries]) for full-time, on-campus master's programmes in [fields] for [intake]. My language results are [test, scores, date or no test], my tuition budget is [amount/currency or no limit], and my ranking priorities are [priorities]. Verify official requirements, deadlines, fees and scholarships. Return a sourced Excel workbook and explain coverage limitations.
 ```
 
 ### Find academic supervisors
 
 ```text
-Use $find-academic-supervisors with my CV. Find up to [number] potential PhD supervisors in [countries] whose research aligns with [topics and methods]. Use [comprehensive or focused] research. Verify active appointments and relevant publications or projects. Return a sourced Excel shortlist with professional contact information where verified.
+Use $find-academic-supervisors with my CV. Find up to [number] potential PhD supervisors across all five Nordic countries (or my selected subset: [countries]) whose research aligns with [topics and methods]. Use [comprehensive or focused] research. Verify active appointments and relevant publications or projects. Return a sourced Excel shortlist with professional contact information where verified.
 ```
 
 ### Find PhD positions
 
 ```text
-Use $find-phd-positions to search for advertised, active PhD projects in [European countries] on [research topics and methods]. My hard filters are [funding, location, start date, other requirements]. Use [stopping point or default]. Verify the official vacancy pages, deadlines, funding and requirements. Deduplicate results and report search coverage. If I supply my CV, assess eligibility, fit and evidence coverage separately. Deliver the relevant Excel and CSV outputs without contacting anyone or tailoring my CV.
+Use $find-phd-positions to search for advertised, active PhD projects across all five Nordic countries (or my selected subset: [countries]) on [research topics and methods]. My hard filters are [funding, location, start date, other requirements]. Use [stopping point or default]. Verify the official vacancy pages, deadlines, funding and requirements. Deduplicate results and report search coverage. If I supply my CV, assess eligibility, fit and evidence coverage separately. Deliver the relevant Excel and CSV outputs without contacting anyone or tailoring my CV.
 ```
 
 ### Find postdoc positions
 
 ```text
-Use $find-postdoc-positions to search for postdoctoral and primarily research-focused PhD-required appointments in [named countries] on [research topics and methods]. My filters and target are [filters/target or default]. Verify official appointment requirements, application status, deadlines and funding. Return sourced Excel/CSV results and coverage. If I supply my CV, assess eligibility and fit with separate evidence coverage. Do not contact anyone.
+Use $find-postdoc-positions to search for postdoctoral and primarily research-focused PhD-required appointments across all five Nordic countries (or my selected subset: [countries]) on [research topics and methods]. My filters and target are [filters/target or default]. Verify official appointment requirements, application status, deadlines and funding. Return sourced Excel/CSV results and coverage. If I supply my CV, assess eligibility and fit with separate evidence coverage. Do not contact anyone.
 ```
 
 ### Create and tailor an academic CV

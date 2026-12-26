@@ -1,11 +1,13 @@
 # Supervisor search brief, sources and coverage
 
-Search-only requires named countries, research topic and the goal (PhD supervision, collaboration, or both). A CV is optional for discovery, but personalized assessment requires sufficient candidate evidence. Do not treat lack of a CV as reason to stop a search-only request. Preserve comprehensive/focused search and institution verification in both modes.
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger.
+
+Search-only requires the research topic and the goal (PhD supervision, collaboration, or both). A CV is optional for discovery, but personalized assessment requires sufficient candidate evidence. Do not treat lack of a CV as reason to stop a search-only request. Preserve comprehensive/focused search and institution verification in both modes.
 
 ## Gather the search brief
 
 Use information already supplied. Ask together for missing essential inputs:
-- A named target country or explicitly selected countries. The collection focuses on Nordic countries of Denmark, Finland, Norway, and Sweden, and this skill supports other named countries on request. Start with one country by default. Ask the candidate to narrow regional or worldwide requests to a named country list before searching.
+- Effective Nordic country list: default to all five, or honor the applicant's explicitly selected subset.
 - Research area, proposed topic, or research questions.
 - In candidate assessment mode only, a readable CV or structured summary covering education, research, methods, skills, publications, and experience. If an attachment is unreadable, request readable text or offer search-only; do not invent qualifications.
 

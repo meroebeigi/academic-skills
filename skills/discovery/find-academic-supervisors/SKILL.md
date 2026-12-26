@@ -1,13 +1,15 @@
 ---
 name: find-academic-supervisors
-description: Find potential PhD supervisors or academic collaborators by research topic and selected countries, with optional candidate CV assessment. Offer comprehensive or focused research, verify active appointments and relevant research evidence, and deliver an Excel shortlist with institution coverage.
+description: Find potential PhD supervisors or academic collaborators by research topic in Denmark, Sweden, Norway, Finland, and Iceland (all five by default, or a selected subset), with optional candidate CV assessment. Offer comprehensive or focused research, verify active appointments and relevant research evidence, and deliver an Excel shortlist with institution coverage.
 ---
 
 # Find academic supervisors
 
 ## 1. Set the search brief and modes
 
-Reuse supplied information. Require named countries and confirmed topic/research questions; clarify PhD supervision, collaboration or both only when unclear. Offer comprehensive or focused search, default comprehensive; default shortlist is up to 50 researchers per country, not a discovery cap.
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger.
+
+Reuse supplied information. Require confirmed topic/research questions; clarify PhD supervision, collaboration or both only when unclear. Offer comprehensive or focused search, default comprehensive; default shortlist is up to 50 researchers per country, not a discovery cap.
 
 - **Search only:** CV optional; verify active appointment, research topic relevance, and public opportunity information. Do not assess personal fit or applicant eligibility.
 - **Candidate assessment:** require a readable CV or structured academic profile covering education, research, methods, skills, publications and experience. Explain evidence-based fit and preparation gaps; no personal conclusions unsupported by evidence.

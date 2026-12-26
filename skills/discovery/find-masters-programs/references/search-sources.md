@@ -2,12 +2,14 @@
 
 ## Mode and privacy
 
-Search-only requires named countries, confirmed fields and relevant search constraints; CV, transcript, GPA, personal identity, citizenship/fee status, and personal language evidence are not prerequisites. Ask for intake, teaching languages, budget or applicant category only as search filters when relevant. Do not assign personalized eligibility, scholarship eligibility, or candidate fit. Where citizenship/fee category is unknown, record published applicable categories rather than guessing; keep a single row per program. Rank by requested field relevance, timing or published criteria, not personal fit. Candidate assessment requires the evidence below.
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger.
+
+Search-only requires confirmed fields and relevant search constraints; CV, transcript, GPA, personal identity, citizenship/fee status, and personal language evidence are not prerequisites. Ask for intake, teaching languages, budget or applicant category only as search filters when relevant. Do not assign personalized eligibility, scholarship eligibility, or candidate fit. Where citizenship/fee category is unknown, record published applicable categories rather than guessing; keep a single row per program. Rank by requested field relevance, timing or published criteria, not personal fit. Candidate assessment requires the evidence below.
 
 ## Gather the brief
 
 Use information already supplied and ask for missing essentials before assessing programs (candidate assessment mode only for the personal evidence items below):
-- Selected countries.
+- Effective Nordic country list: all five by default, or the user's explicit subset.
 - Readable CV or structured experience summary.
 - Degree details: exact qualification, subject, awarding institution and country, completion status, and expected or actual graduation date.
 - Transcript or course list sufficient to inspect subjects, credits where available, and relevant prerequisite grades.
