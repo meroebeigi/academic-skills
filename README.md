@@ -2,11 +2,11 @@
 
 [![Weekly PhD tracker](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml/badge.svg?branch=main)](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml)
 
-An AI-assisted academic application toolkit for discovering opportunities, assessing candidate fit, and preparing application materials. Built for applicants seeking master's programmes, PhD positions, supervisors and, in a future dedicated skill, postdoctoral opportunities.
+An AI-assisted academic application toolkit for discovering opportunities, assessing candidate fit, and preparing application materials. Built for applicants seeking master's programmes, PhD positions, academic supervisors and postdoctoral research appointments.
 
 The project grew out of [Apply to Scandinavia](https://t.me/applytoscandinavian), where applicants frequently repeat the same research, verification, and application-preparation tasks. Academic Skills turns these tasks into reusable, evidence-based instructions for Codex, with human review at important decisions.
 
-[Skills](#skills) · [Search sources](#search-sources) · [Installation](#installation) · [Examples](#examples-and-demos) · [Development roadmap](#development-roadmap)
+[Skills](#skills) · [Search sources](#search-sources) · [Installation](#installation) · [Examples](#examples-and-demos) · [Development and validation](#development-status-and-validation)
 
 ## How the project works
 
@@ -28,10 +28,10 @@ Each standalone skill performs one clearly defined academic task. Workflows conn
 | --- | --- | --- |
 | [Find master's programmes](skills/discovery/find-masters-programs/SKILL.md) | Finds relevant full-time, on-campus programmes; assesses published admission requirements, fees, deadlines, and scholarships; exports a sourced Excel workbook. | Available |
 | [Find academic supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Identifies active researchers with evidence-based research fit and verified professional contact details; exports an Excel shortlist. | Available |
-| [Find PhD positions](skills/discovery/find-phd-positions/SKILL.md) | Finds advertised, active PhD projects in selected European countries; optionally evaluates a candidate's eligibility and fit; defines Excel and CSV reporting. | Available; being improved |
-| Find postdoc positions | Will discover verified postdoctoral vacancies and assess doctoral qualifications, research contributions, methodological fit, independence, and appointment-specific eligibility. | Planned separate skill |
+| [Find PhD positions](skills/discovery/find-phd-positions/SKILL.md) | Finds advertised, active PhD projects in selected European countries; optionally evaluates a candidate's eligibility and fit; defines Excel and CSV reporting. | Available |
+| [Find postdoc positions](skills/discovery/find-postdoc-positions/SKILL.md) | Finds verified postdoctoral and primarily research-focused PhD-required appointments in explicitly named countries worldwide; optionally evaluates eligibility and research fit. | Available |
 
-PhD and postdoctoral discovery are intentionally separate. PhD recruitment focuses on educational eligibility, research preparation, and doctoral potential; postdoctoral recruitment requires a different assessment of doctoral status, research outputs, expertise, and role-specific responsibilities.
+All four discovery skills support search-only mode; the candidate's personal eligibility and fit are assessed only with supplied evidence. Each skill retains its own search depth and eligibility policy. PhD and postdoctoral discovery are intentionally separate. PhD recruitment focuses on educational eligibility, research preparation, and doctoral potential; postdoctoral recruitment requires a different assessment of doctoral status, research outputs, expertise, and role-specific responsibilities.
 
 ### Applications
 
@@ -58,11 +58,11 @@ The project was designed initially around Denmark, Finland, Norway, and Sweden. 
 | Academic supervisors | Institutional faculty directories, official research group pages, research portals, and original publications or projects. |
 | PhD vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs/search), [Academic Positions](https://academicpositions.com/find-jobs), [FindAPhD](https://www.findaphd.com/PhDs/), [PhDScanner](https://www.phdscanner.com/), [Nature Careers](https://www.nature.com/naturecareers/), [jobs.ac.uk](https://www.jobs.ac.uk/), [AcademicTransfer](https://www.academictransfer.com/), and relevant official institutional vacancy pages. |
 | PhD programme leads | [PhDportal](https://www.phdportal.com/) and official doctoral programme pages. Programme listings alone do not count as verified vacancies. |
-| Postdoctoral vacancies | The dedicated postdoc source list will be defined in the planned postdoc discovery skill. |
+| Postdoctoral vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs/search), [Academic Positions](https://academicpositions.com/find-jobs), [Nature Careers](https://www.nature.com/naturecareers/), [jobs.ac.uk](https://www.jobs.ac.uk/), [AcademicTransfer](https://www.academictransfer.com/) and relevant official employer pages; consult the [postdoc source guide](skills/discovery/find-postdoc-positions/references/search-sources.md) for geography-specific applicability. |
 
 Use aggregators for discovery, then verify vacancies, requirements, funding, deadlines, and appointments against their official authoritative sources. Record inaccessible sources and coverage limits. Do not equate an inaccessible source with zero opportunities.
 
-See the PhD skill's [approved search sources](skills/discovery/find-phd-positions/references/search-sources.md), [scoring methodology](skills/discovery/find-phd-positions/references/scoring-methodology.md), and [output schema](skills/discovery/find-phd-positions/references/output-schema.md) for its current rules.
+See the postdoc skill's [scoring methodology](skills/discovery/find-postdoc-positions/references/scoring-methodology.md) and [output schema](skills/discovery/find-postdoc-positions/references/output-schema.md). See the PhD skill's [approved search sources](skills/discovery/find-phd-positions/references/search-sources.md), [scoring methodology](skills/discovery/find-phd-positions/references/scoring-methodology.md), and [output schema](skills/discovery/find-phd-positions/references/output-schema.md) for its current rules.
 
 ## Evidence and privacy principles
 
@@ -115,6 +115,12 @@ Use $find-academic-supervisors with my CV. Find up to [number] potential PhD sup
 Use $find-phd-positions to search for advertised, active PhD projects in [European countries] on [research topics and methods]. My hard filters are [funding, location, start date, other requirements]. Use [stopping point or default]. Verify the official vacancy pages, deadlines, funding and requirements. Deduplicate results and report search coverage. If I supply my CV, assess eligibility, fit and evidence coverage separately. Deliver the relevant Excel and CSV outputs without contacting anyone or tailoring my CV.
 ```
 
+### Find postdoc positions
+
+```text
+Use $find-postdoc-positions to search for postdoctoral and primarily research-focused PhD-required appointments in [named countries] on [research topics and methods]. My filters and target are [filters/target or default]. Verify official appointment requirements, application status, deadlines and funding. Return sourced Excel/CSV results and coverage. If I supply my CV, assess eligibility and fit with separate evidence coverage. Do not contact anyone.
+```
+
 ### Create and tailor an academic CV
 
 ```text
@@ -135,38 +141,31 @@ Use $draft-phd-supervisor-emails with my CV and supervisor shortlist. Draft for 
 
 ## Workflows
 
-Workflows combine standalone skills. They are maintained separately from individual skills and will be aligned with the revised discovery contracts after those skills are finalized.
+The four independent workflows connect validated standalone skills with private structured handoffs. Discovery can start without a CV; preparing documents requires relevant applicant evidence and explicit selection of opportunities or recipients.
 
 | Workflow | Current use |
 | --- | --- |
-| [Find professors and prepare outreach](workflows/academic-application-workflow/SKILL.md) | Create or reuse a master CV, find potential PhD supervisors, select recipients, and draft outreach for applicant review. |
-| [Find positions and tailor the CV](workflows/find-positions-and-tailor-cv/SKILL.md) | Find and assess PhD vacancies, then tailor a separate CV for applicant-selected positions. The existing workflow description also mentions postdocs; postdoc discovery should not be used until its separate skill and workflow integration are implemented. |
+| [Master's programmes and application documents](workflows/find-masters-and-prepare-application/SKILL.md) | Discover and verify programmes, then prepare a separate academic CV and motivation letter for applicant-selected programmes. |
+| [Academic supervisors and outreach drafts](workflows/academic-application-workflow/SKILL.md) | Discover researchers, then prepare initial and appropriate conditional follow-up drafts for selected recipients. |
+| [PhD vacancies and application documents](workflows/find-positions-and-tailor-cv/SKILL.md) | Verify advertised doctoral vacancies, assess fit if evidence is supplied, and prepare tailored CVs and motivation letters for selected roles. |
+| [Postdoc vacancies and application documents](workflows/find-postdocs-and-prepare-application/SKILL.md) | Verify research appointments, assess doctoral qualifications and fit if evidence is supplied, and prepare CVs and cover letters for selected roles. |
 
-See the [workflow index](workflows/README.md).
+See the [workflow index](workflows/README.md) and [private stage gates and handoff contract](workflows/HANDOFF.md). They preserve the original master CV, and no workflow sends messages or submits applications.
 
-### Run the position workflow weekly
+### Python toolkit and repeated discovery
 
-The existing [weekly PhD vacancy tracker](tools/weekly-phd-vacancy-tracker/README.md) is a local Python tool that compares two Excel snapshots. It does not discover vacancies itself and does not require network access or an API key to compare supplied files.
-
-At present, the weekly workflow uses its documented `Vacancies` input contract. The standalone PhD skill's newer report schema will be aligned with this contract in the workflow and automation development phases; do not assume any exported workbook is automatically tracker-compatible.
-
-```mermaid
-flowchart LR
-    A[Discover and verify PhD vacancies] --> B[Export tracker-compatible snapshot]
-    B --> C[Compare with prior successful snapshot]
-    C --> D[Review new and changed records]
-    D --> E[Applicant selects roles]
-    E --> F[Tailor separate CVs]
-```
-
-Run the existing tracker manually from its folder:
+Use the [academic discovery toolkit](tools/academic-discovery/README.md) for all four discovery types. AI-assisted research verifies source evidence; Python validates supplied JSON, normalizes duplicates, calculates documented PhD/postdoc scores, exports Excel/CSV, and compares snapshots. It does not scrape websites or independently verify evidence.
 
 ```sh
-python -m pip install -r requirements.txt
-python tracker.py fixtures/previous-week.xlsx fixtures/current-week.xlsx --out weekly-report.xlsx
+python -m pip install -r tools/academic-discovery/requirements.txt
+python tools/academic-discovery/discovery.py validate tools/academic-discovery/fixtures/phd.json
+python tools/academic-discovery/discovery.py normalize tools/academic-discovery/fixtures/phd.json --out /tmp/normalized-phd.json
+python tools/academic-discovery/discovery.py export /tmp/normalized-phd.json --out /tmp/phd.xlsx
 ```
 
-For recurring runs, keep previous successful snapshots, reports, applicant evidence, and master CV in a private persistent folder. See the [tracker instructions](tools/weekly-phd-vacancy-tracker/README.md) and [worked example](demo/weekly-phd-results/README.md).
+For recurring searches, keep the same confirmed brief, dated outputs, applicant notes and last successful snapshot in a private persistent directory. Use the toolkit's compare command and preserve the last successful baseline if a run is incomplete; absence from the new search does not establish closure. Schedule only when requested. See the [toolkit documentation](tools/academic-discovery/README.md) for schema, compare and score commands.
+
+The [original weekly PhD Excel tracker](tools/weekly-phd-vacancy-tracker/README.md) remains available for its documented `Vacancies` workbook contract and existing demonstrations. It is not the same input schema as the new JSON tracker.
 
 ## Examples and demos
 
@@ -180,16 +179,23 @@ The [demo folder](demo/README.md) contains worked examples of programme discover
 - [Tailored academic CV](demo/tailored-alex-morgan-cv.pdf)
 - [Weekly vacancy tracking demonstration](demo/weekly-phd-results/README.md)
 
-## Development roadmap
+## Development status and validation
 
-| Phase | Focus |
-| --- | --- |
-| 1 — Standalone skills (current) | Refine the independent skill contracts; improve PhD discovery; design a separate postdoc discovery skill; review the other discovery, application, and outreach skills. |
-| 2 — Workflows | Connect validated skills with compatible input/output contracts, consistent handoffs, and explicit applicant review steps. |
-| 3 — Python automation | Implement or refine deterministic scoring, schema validation, deduplication, record persistence, export generation, and weekly change tracking. |
-| 4 — Testing and CI | Expand unit, integration, and regression tests, verify example outputs, and update GitHub Actions to match the finalized architecture. |
+- Seven standalone skills, with modular instructions, detailed evidence and output references.
+- Four independent workflows with private selection, application document and review gates.
+- Shared deterministic Python toolkit for validation, scoring, normalization, exports and comparisons across four discovery types; legacy PhD tracker preserved.
+- Offline fixtures are explicitly fictional. The [dated live smoke test notes](demo/live-smoke-2026-12-26.md) demonstrate limited public-source verification and are not current opportunity lists or personal recommendations.
 
-Existing workflow and tracker code remain in the repository. Planned functionality is not presented as implemented, and later changes will be validated against each skill's finalized requirements.
+Run the offline checks from the repository root:
+
+```sh
+python -m pip install -r tools/weekly-phd-vacancy-tracker/requirements.txt "pypdf>=5,<7"
+python -m unittest discover -s tests -v
+python -m unittest discover -s skills/discovery/find-phd-positions/tests -v
+python skills/discovery/find-postdoc-positions/scripts/test_score_candidates.py
+(cd tools/academic-discovery && python -m unittest discover -s tests -v)
+(cd tools/weekly-phd-vacancy-tracker && python -m unittest -v)
+```
 
 ## Repository structure
 
@@ -208,7 +214,7 @@ academic-skills/
 
 Each skill has a `SKILL.md` with a clear name and description. Keep core instructions focused, use `references/` for detailed criteria and schemas, `assets/` for reusable templates, and `scripts/` for deterministic, tested operations when needed.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing the collection. Run the existing tests according to their documented requirements; changes to workflows, Python automation, and CI will be tackled in their respective phases.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing the collection. Run the documented tests and inspect references, output usability and partial-run behavior before publishing changes.
 
 ## About the project
 

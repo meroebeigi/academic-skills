@@ -1,4 +1,4 @@
-name: Weekly PhD tracker
+name: Academic skills and discovery tests
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   test:
-    name: Test tracker and verify demo workbook
+    name: Test skills, discovery tools and legacy tracker
     runs-on: ubuntu-latest
     timeout-minutes: 10
     defaults:
@@ -29,11 +29,17 @@ jobs:
           cache-dependency-path: tools/weekly-phd-vacancy-tracker/requirements.txt
       - name: Install tracker dependencies
         run: python -m pip install -r requirements.txt "pypdf>=5,<7"
-      - name: Check all six skills and both workflow examples
+      - name: Check seven skills and four workflow examples
         working-directory: .
         run: python -m unittest discover -s tests -v
       - name: Run PhD scoring tests
         working-directory: .
         run: python -m unittest discover -s skills/discovery/find-phd-positions/tests -v
+      - name: Run postdoc scoring tests
+        working-directory: .
+        run: python skills/discovery/find-postdoc-positions/scripts/test_score_candidates.py
+      - name: Run all-discovery toolkit tests
+        working-directory: tools/academic-discovery
+        run: python -m unittest discover -s tests -v
       - name: Run tests and verify the published report
         run: python -m unittest -v

@@ -2,10 +2,12 @@
 
 ## Discovery
 
+All four discovery skills support search-only mode; personalized fit and eligibility assessment requires the appropriate candidate evidence.
+
 - [Find master's programmes](discovery/find-masters-programs/SKILL.md)
 - [Find academic supervisors](discovery/find-academic-supervisors/SKILL.md)
 - [Find PhD positions](discovery/find-phd-positions/SKILL.md)
-- Find postdoc positions — planned as a separate discovery skill.
+- [Find postdoc positions](discovery/find-postdoc-positions/SKILL.md)
 
 ## Applications
 
