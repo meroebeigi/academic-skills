@@ -1,8 +1,10 @@
-# Academic Skills
+# Nordic Academic Skills
 
-[![Weekly PhD tracker](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml/badge.svg?branch=main)](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml)
+[![Main branch checks](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml/badge.svg?branch=main)](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml)
 
-An AI-assisted academic application toolkit for discovering opportunities, assessing candidate fit, and preparing application materials. Built for applicants seeking master's programmes, PhD positions, academic supervisors and postdoctoral research appointments.
+An AI-assisted academic application toolkit being specialized for the five Nordic countries: **Denmark, Sweden, Norway, Finland, and Iceland**. It supports research into master's programmes, PhD positions, academic supervisors and postdoctoral research appointments.
+
+This is the regional edition, developed from the general [`main` branch](https://github.com/meroebeigi/academic-skills/tree/main). It preserves the same skill names, folder structure, workflows and Python tools while Nordic-specific search sources, institutional rules and application requirements are adapted incrementally. Until a skill's regional adaptation is completed, explicitly select one or more of the five Nordic countries when running it.
 
 The project grew out of [Apply to Scandinavia](https://t.me/applytoscandinavian), where applicants frequently repeat the same research, verification, and application-preparation tasks. Academic Skills turns these tasks into reusable, evidence-based instructions for Codex, with human review at important decisions.
 
@@ -50,7 +52,7 @@ See the [standalone skill index](skills/README.md) for all currently available s
 
 ## Search sources
 
-The project was designed initially around Denmark, Finland, Norway, and Sweden. Individual skills define their own geographic scope. The PhD finder currently supports selected European countries; other discovery skills support the named countries specified in their instructions.
+The intended regional scope is Denmark, Sweden, Norway, Finland and Iceland. The inherited search sources below remain available during the initial branch setup. We will adapt each discovery skill to use appropriate official national and institutional sources for the selected Nordic countries, while preserving the original evidence and verification requirements. Consult the individual skill instructions for the current implementation status.
 
 | Research task | Starting sources |
 | --- | --- |
@@ -80,7 +82,7 @@ See the postdoc skill's [scoring methodology](skills/discovery/find-postdoc-posi
 Clone the repository:
 
 ```sh
-git clone https://github.com/meroebeigi/academic-skills.git
+git clone --branch nordic-academic-skills --single-branch https://github.com/meroebeigi/academic-skills.git
 ```
 
 Copy the folder of each skill you want to use, including its `SKILL.md` and bundled resources, to your Codex skills directory. The usual locations are `~/.codex/skills/` on macOS and Linux and `%USERPROFILE%\.codex\skills\` on Windows. Use `CODEX_HOME/skills` if you configured a different home directory.
