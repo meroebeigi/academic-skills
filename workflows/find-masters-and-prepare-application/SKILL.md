@@ -1,0 +1,14 @@
+---
+name: find-masters-and-prepare-application
+description: Find master's programmes or verify selected programmes, assess eligibility with supplied applicant evidence, then prepare a tailored academic CV and motivation letter for applicant-selected programmes.
+---
+
+# Master's programme discovery and application preparation
+
+Follow the [private handoff and review gates](../HANDOFF.md) when a repository checkout is available; otherwise use the embedded steps. Load installed companion skills by name if repository paths are unavailable. Load the installed companion skills or their linked repository copies. Do not transmit candidate materials to web search services.
+
+1. **Discover or verify.** Obtain countries, fields, intake, full-time/on-campus requirements, hard filters and ranking priorities. Use [find-masters-programs](../../skills/discovery/find-masters-programs/SKILL.md) with its comprehensive university inventory and target of 50 verified relevant programmes total (return fewer with reason). Use search-only without a CV, or obtain degree, transcript/course and grading/language evidence for personal assessment. If programmes are supplied, verify them directly. Deliver the dated workbook and coverage records.
+2. **Select.** Ask which programme IDs the applicant wants to pursue. Preserve verified official links, intake, deadlines, fees, scholarship and admission evidence. Check current status and any mandatory requirement before preparing drafts.
+3. **Prepare evidence.** Reuse the master CV or use [tailor-resume](../../skills/applications/tailor-resume/SKILL.md) to create it. Collect official application requirements, applicant motivations, programme-specific goals, and any relevant supporting evidence. If essential facts are missing, flag them rather than inventing eligibility or experiences.
+4. **Create documents.** Use the CV skill to create a separate tailored academic CV for each selected programme, then [write-motivation-letter](../../skills/applications/write-motivation-letter/SKILL.md) for the programme-specific letter/statement if applicable. Honor requested formats and university word limits; preserve editable source and rendered output when possible.
+5. **Review and resume.** Return the per-programme documents, requirements checklist, unresolved gaps and source notes separately. Preserve the master CV. No application submission. If a repeated search is requested, use the shared handoff snapshot procedure.

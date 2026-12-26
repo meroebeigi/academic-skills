@@ -1,4 +1,4 @@
-"""Offline checks for the six skills, two workflows and weekly CLI."""
+"""Offline checks for seven skills, four workflows and the legacy weekly CLI."""
 from pathlib import Path
 import subprocess
 import sys
@@ -29,7 +29,8 @@ class AcademicTests(unittest.TestCase):
     def test_packages(self):
         names = {"tailor-resume", "write-motivation-letter", "find-academic-supervisors",
                  "find-masters-programs", "find-phd-positions", "find-postdoc-positions", "draft-phd-supervisor-emails",
-                 "academic-application-workflow", "find-positions-and-tailor-cv"}
+                 "academic-application-workflow", "find-positions-and-tailor-cv",
+                 "find-masters-and-prepare-application", "find-postdocs-and-prepare-application"}
         files = list(ROOT.glob("skills/*/*/SKILL.md")) + list(ROOT.glob("workflows/*/SKILL.md"))
         self.assertEqual({f.parent.name for f in files}, names)
         for f in files:
