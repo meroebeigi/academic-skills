@@ -5,7 +5,7 @@ description: Draft personalized initial emails and one unanswered-email follow-u
 
 # Draft PhD supervisor emails
 
-Create professional, natural English email drafts for potential PhD supervisors. Ground personalization in the candidate's actual experience and each professor's verified research. Deliver a Word document, with one section per professor and a clear record of skipped entries.
+Create professional, natural English drafts for potential PhD supervisors, grounded in candidate evidence and verified current research. Deliver a Word document with every professor accounted for. Drafts only; never send, schedule, contact or submit.
 
 ## Gather inputs
 
@@ -43,77 +43,12 @@ Skip the draft if the professor's work cannot be verified, no defensible researc
 
 If browsing is unavailable, preserve the list and report verification as blocked; do not present unverified drafts as complete. Account for each row, including blocked or skipped entries.
 
-## Initial email structure
+## Select researchers and draft
 
-Write in English by default. Use a professional, natural voice: polite, direct, and individualized, without exaggerated praise, stiff boilerplate, or claims of having read or admired work beyond the evidence provided.
+When handed a discovery shortlist by an application workflow, require applicant selection before drafting. For a standalone request to draft for a supplied list, that list is the applicant's target selection unless a narrower subset is requested. Preserve selected researcher IDs and original row references; accept official URLs, verified affiliations and research evidence from the handoff but independently re-verify.
 
-For each professor, provide one concise tailored subject line. Do not force a fixed subject template.
+Read [email drafting modes](references/initial-and-follow-up.md). Apply the requested mode: three short paragraphs and 100–150 words for initial drafts; 50–80 words for a single eligible follow-up. Follow-up drafts are conditional if no sent history is established. Distinguish the applicant's chosen request and signature from verified candidate facts. Do not infer consent to send from an initial draft or a follow-up package.
 
-Use the verified professional title and surname in the greeting where possible, for example Dear Professor Smith or Dear Dr Smith.
+## Deliver and hand off
 
-Write exactly three short body paragraphs, totaling **100–150 words**, excluding the subject, greeting, and signature:
-
-1. **Introduction and purpose:** introduce the candidate's current degree or position and institution in one sentence when supported by the supplied information, briefly establishing research background and why they are contacting this professor. Do not treat a completed degree as current enrollment. If current status is absent, introduce the supported educational or research background instead.
-2. **Specific research connection:** mention the professor's research area and one verified publication or project. Connect it to one relevant candidate experience, prioritizing research experience or publications over generic skill lists. Include a brief, tentative research direction grounded in the candidate's interests and the professor's work, such as I would be interested in exploring.... Describe this as a possible direction, not an established collaboration, approved proposal, or claimed novelty.
-3. **Request and close:** ask the main question chosen by the candidate, then offer a soft, conditional meeting request and a brief thank-you. A suitable tone is If you see a potential fit, I would welcome a brief online conversation. Do not imply a meeting has been agreed.
-
-Use an exact publication title when short. For long titles, use an accurate short description without presenting it as the full quoted title. Do not distort findings or imply the candidate used a method that appears only in the professor's work.
-
-Keep the body readable within the word limit. Include one meaningful experience and one research connection rather than compressing the whole CV into a list. Rephrase when over length; do not sacrifice accuracy to include more facts.
-
-Add the candidate's preferred signature outside the body. Keep source URLs, research notes, and verification flags outside the email text so the draft can be copied directly.
-
-## Conditional follow-up drafts
-
-When the candidate requests an initial outreach package with a follow-up, draft one conditional follow-up alongside each verified initial draft. Base it on the planned email, keep the same subject with a single Re: prefix, and omit any claim about when it was sent. Label it outside the draft as usable only after the initial email was sent and received no reply. Apply the 50–80-word body limit below. For an existing thread, use the sent-history checks below.
-
-## Follow-ups after no reply
-
-Support only one follow-up per professor, and only for an unanswered initial email. Do not draft responses to professors' replies under this workflow.
-
-Require the original email, its subject, and the date sent, associated with the correct professor. The same original-email context cannot be assumed for all rows. If reply or follow-up history is unclear, ask whether the professor has replied or a follow-up has already been sent. Skip professors who have replied or already received a follow-up, recording the reason. Previously generated drafts are not proof of sending; distinguish draft status from sent history.
-
-Retain the original subject and prefix Re: once, without duplicating an existing Re:. Draft as a reply in the original thread; do not invent a new subject.
-
-Write a **50–80-word body**, excluding subject, greeting, and signature:
-- Briefly refer to the original email, accurately using its date where helpful.
-- Restate its main question succinctly.
-- Close politely using the preferred signature.
-
-Keep the follow-up consistent with the original request. Do not introduce a new research pitch, meeting obligation, or pressure. Provide no waiting-period recommendations, send-date advice, or Hold until labels.
-
-Verify current affiliation and research context using the same standards as for initial emails. Use the original message to establish conversation history, not as proof that its factual claims are correct. If it contains unsupported statements, do not repeat them; note material issues outside the draft.
-
-## Word deliverable
-
-Use the available document-authoring skill and tools to create a .docx file. Read and follow their rendering and visual-verification workflow when creating the document. Use spreadsheet tools when needed to read CSV or Excel inputs; the final deliverable remains Word.
-
-Save the finished document in the task outputs directory with a descriptive filename identifying initial emails or follow-ups and the creation date. Do not claim delivery if export fails.
-
-Start with a compact summary of the candidate profile used, chosen main request, drafting mode, date checked, input row count, unique researchers, drafts produced, skipped entries, and material limitations. Exclude unnecessary CV personal details.
-
-Give each professor a clearly labelled section containing:
-- Original row reference(s) or researcher ID.
-- Professor name and institution.
-- Verified professional email, or a clear missing/unverified-address flag, plus official profile/contact link.
-- One subject line.
-- Greeting, copy-ready email body, and preferred signature.
-- Source notes outside the draft: verified research area, publication/project title and year, direct supporting links, email and affiliation sources, date checked, and any limitations. Distinguish the proposed research idea from verified facts.
-
-Include skipped or blocked entries in a compact review section with names, row references, and reasons; do not silently drop them. Record deduplicated rows so every input entry is accounted for.
-
-Use readable headings, restrained formatting, and sufficient spacing. Keep metadata and notes visually separate from the email text. Avoid wide tables for email bodies. Keep each email together where practical without creating excessive blank pages.
-
-## Quality checks and completion
-
-Before delivery:
-- Confirm every unique professor has a draft or an explicit skipped/blocked status, and duplicates are accounted for.
-- Check the candidate facts, identity, affiliation, research connection, greeting, subject, signature, and selected request against their sources.
-- Confirm initial bodies have three paragraphs and 100–150 words, and follow-up bodies have 50–80 words. Count body words only, consistently using whitespace-separated words.
-- Ensure follow-ups use the matching subject and are either clearly conditional or supported by verified conversation history. Exclude anyone who has replied or already received a follow-up.
-- Check that each research idea is tentative, every source note supports the associated claim, and missing addresses are flagged.
-- Reopen and render the saved Word document, inspect page images, and fix clipping, awkward breaks, or unreadable layout through the document workflow.
-
-For large lists or interrupted sessions, save a structured checkpoint with row statuses, verified facts and sources, drafts, and the next unprocessed researcher. Deliver a clearly labelled partial Word document if needed, noting remaining rows. Do not claim all rows are complete while work remains.
-
-Finish with a brief chat summary stating draft and skipped/blocked counts and a download link. Drafting does not authorize sending messages, scheduling follow-ups, contacting professors, submitting applications, or uploading documents.
+Read [Word deliverable and quality assurance](references/word-output-qa.md) before generating, rendering and reviewing the .docx. Keep sources and verification notes separate from copy-ready emails. The handoff includes researcher IDs, original row references, draft or skipped/blocked status, verified recipient/address limitations, output path, and applicant review status. Keep private candidate data and outreach files out of public repositories.

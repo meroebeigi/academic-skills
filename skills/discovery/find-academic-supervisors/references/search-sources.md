@@ -1,0 +1,53 @@
+# Supervisor search brief, sources and coverage
+
+Search-only requires named countries, research topic and the goal (PhD supervision, collaboration, or both). A CV is optional for discovery, but personalized assessment requires sufficient candidate evidence. Do not treat lack of a CV as reason to stop a search-only request. Preserve comprehensive/focused search and institution verification in both modes.
+
+## Gather the search brief
+
+Use information already supplied. Ask together for missing essential inputs:
+- A named target country or explicitly selected countries. The collection focuses on Nordic countries of Denmark, Finland, Norway, and Sweden, and this skill supports other named countries on request. Start with one country by default. Ask the candidate to narrow regional or worldwide requests to a named country list before searching.
+- Research area, proposed topic, or research questions.
+- In candidate assessment mode only, a readable CV or structured summary covering education, research, methods, skills, publications, and experience. If an attachment is unreadable, request readable text or offer search-only; do not invent qualifications.
+
+Clarify PhD supervision, collaboration, or both only when the goal is unclear.
+
+Ask the candidate to choose:
+- **Comprehensive:** inventory and search every university in each target country before finalizing the shortlist.
+- **Focused:** prioritize relevant institutions and departments; stop only after the requested number of qualifying matches is found and all initially identified relevant departments have been checked.
+
+If the candidate has no preference, default to comprehensive. Do not silently select a mode without offering the choice. Ask for the desired shortlist size, with a default of up to 50 researchers per country. Honor a different requested size. The limit applies to the final shortlist, not discovery or institution coverage. Return fewer if evidence does not justify the requested number.
+
+Ask once about practical constraints such as intended start date, study language, location restrictions, institution preferences, and remote collaboration. Proceed if there are no preferences. Record which constraints are hard requirements. Rank by research fit and report funding separately; do not make funding a default ranking criterion. Respect any explicit hard funding requirement.
+
+When assessing a candidate, extract a concise CV profile distinguishing demonstrated experience from aspirations. Do not infer personal attributes such as age, nationality, ethnicity, or health. Do not send the CV or identifying details to external services or search engines; use topic and method keywords for discovery.
+
+
+## Establish coverage
+
+Use live web research. If unavailable, report that verification is blocked; do not present recalled researchers as verified results.
+
+For comprehensive searches, build a country-wide university inventory from current ministry, accreditation, national university association, or equivalent authoritative directories. Include public, private, specialist, and technical universities without prestige filtering. Where no complete official directory exists, reconcile credible directories and explain coverage limitations.
+
+For focused searches, identify and record the initial set of relevant institutions and departments before evaluating individual researchers. Record why they were selected. Do not redefine this initial set simply to stop early. Newly discovered relevant units can be added, with the expansion recorded. If the requested number is not found after checking the initial set, expand the search; if reasonable discovery sources are exhausted, return fewer and explain the limitation.
+
+Include relevant research institutes outside universities, clearly labelled. For PhD searches, verify any university partnership or degree-awarding arrangement needed for supervision; if unconfirmed, flag it without implying independent degree-awarding authority. List institute coverage separately from university totals.
+
+Keep an institution ledger with stable institution IDs. Deduplicate alternate names, renamed institutions, and campuses belonging to the same university while retaining distinct institutions. Record joint and branch arrangements explicitly and explain the counting basis where ambiguous.
+
+
+## Search institutions
+
+Use research-topic synonyms, related concepts, local-language equivalents where useful, and methods specified in the brief or from the supplied CV. Consider unexpected departments and interdisciplinary centres.
+
+Count a university as searched only after:
+1. Searching its official website using topic synonyms.
+2. Inspecting relevant departments or centres.
+3. Checking accessible faculty or laboratory directories.
+
+Record the units searched, terms used, and supporting URLs. If required resources are inaccessible and cannot be adequately checked through official alternatives, mark coverage incomplete rather than silently complete. A no-match result describes the search outcome; it is not proof that no relevant researcher exists.
+
+Use these coverage statuses: Not started; In progress; Searched with matches; Searched with no verified match; Incomplete/inaccessible. In focused mode, mark inventoried institutions outside the selected scope as Outside focused scope rather than searched.
+
+In comprehensive mode, search every inventoried university before finalizing ranking, even if the requested number has already been found. Complete the identified relevant research-institute checks as well. In focused mode, apply the agreed stopping rule and disclose the narrower coverage.
+
+Use aggregators for discovery only. Verify substantive claims using original institutional, laboratory, publisher, publication, or repository sources.
