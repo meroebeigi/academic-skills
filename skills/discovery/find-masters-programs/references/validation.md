@@ -8,7 +8,7 @@ Reopen the saved workbook through available workbook tooling, inspect populated 
 - In candidate assessment, academic and language labels match supplied evidence and official rules; grade conversions are official. Search-only rows use Not assessed for personal assessment.
 - Tuition and deadlines use the right applicant category and intake/year; historical values are visibly separate.
 - Scholarship claims have official sources and candidate-specific eligibility notes only in assessment mode, and published conditions in search-only mode.
-- All universities are accounted for, coverage totals reconcile, and partial status or any shortfall below 50 is explicit.
+- All inventoried institutions are accounted for; Not applicable outcomes have evidence and all applicable institutions are searched before a complete outcome, coverage totals reconcile, and partial status or any shortfall below 50 is explicit.
 - The three sheets, links, dates, filters, and text layout are usable. No sample or invented programs appear.
 
 Keep the final chat response to a brief completion or partial-progress summary and the Excel download link. Do not reproduce program recommendations or a top-five list in chat. Research does not authorize contacting universities, submitting applications, paying fees, or uploading candidate documents.

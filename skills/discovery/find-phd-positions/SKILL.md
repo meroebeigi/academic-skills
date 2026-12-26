@@ -22,7 +22,7 @@ Do not switch from search only to candidate assessment without the applicant sup
 
 Read [search sources and verification rules](references/search-sources.md) before searching.
 
-Use live web research. Search approved discovery platforms and official vacancy pages of relevant universities, research institutes, hospitals and industry partners. Build and maintain an institution/source ledger across the selected countries. Search direct research topics, related disciplines and transferable methods. Use English queries and English-language reporting.
+Use live web research. Search approved discovery platforms and official vacancy pages of relevant universities, research institutes, hospitals and industry partners. Seed and maintain an institution/source ledger across the selected countries using the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories. Verify relevant degree-awarding arrangements where necessary. Search direct research topics, related disciplines and transferable methods. Use English queries and English-language reporting.
 
 Include only distinct, advertised doctoral projects or PhD researcher vacancies with verified active application status. Exclude generic doctoral admissions, postdocs, unrelated calls and expired or closed vacancies. If a listing cannot be verified on an official current vacancy page, retain it as an unverified lead, not a counted result. When a deadline is published, preserve its date and time zone; rolling vacancies need explicit current evidence of accepting applications.
 

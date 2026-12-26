@@ -12,7 +12,7 @@ Use all applicable sources for the agreed countries and field, and search offici
 | jobs.ac.uk | https://www.jobs.ac.uk/ | Postdoctoral and academic research appointments, especially UK |
 | AcademicTransfer | https://www.academictransfer.com/ | Research vacancies, especially Netherlands |
 
-Also consult official universities, national research institutes/laboratories, academic hospitals, museums, government or industry research organizations, and funder pages with specific advertised appointments. Use authoritative institutional directories to build an inventory. Record other applicable credible country-specific sources used; these are not mandatory.
+Also consult official universities, national research institutes/laboratories, academic hospitals, museums, government or industry research organizations, and funder pages with specific advertised appointments. Seed the institution ledger with [the named Nordic institution inventory](nordic-institutions.md) for all selected countries; reconcile with current official directories, add relevant non-HEI research employers separately and record category and role eligibility. An employer need not award doctorates to host a qualifying research appointment. Record other applicable credible country-specific sources used; these are not mandatory.
 
 ## Search process
 1. Confirm the effective Nordic country list (all five unless the user selects fewer), research field, hard restrictions and target (50 total unless changed). Search every selected country rather than prioritizing a single country without instruction.

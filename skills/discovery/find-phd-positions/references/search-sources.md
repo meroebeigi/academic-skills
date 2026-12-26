@@ -19,7 +19,7 @@ Search all applicable sources for the selected countries and research scope. Use
 | jobs.ac.uk | https://www.jobs.ac.uk/ | Relevant doctoral vacancies and research studentships |
 | AcademicTransfer | https://www.academictransfer.com/ | Relevant academic vacancies |
 
-Also search official vacancy portals and doctoral project pages of degree-awarding universities, research institutes, university hospitals and industrial PhD partners. Use credible institutional directories to build the search ledger. Country-specific job boards are not required.
+Also search official vacancy portals and doctoral project pages of degree-awarding universities, research institutes, university hospitals and industrial PhD partners. Seed the search ledger with [the named Nordic institution inventory](nordic-institutions.md) for all selected countries and reconcile with current official directories; record the candidate institutions' categories and verified doctoral role or partnership eligibility. Prioritize relevant hosts, keep non-HEI employers separate and mark Not reached, Incomplete/inaccessible or Not applicable (with evidence) where appropriate. Country-specific job boards are not required.
 
 ## Search procedure
 

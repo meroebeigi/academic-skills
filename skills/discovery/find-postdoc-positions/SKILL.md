@@ -20,7 +20,7 @@ Record the agreed scope and mode. Never silently relax hard filters or broaden t
 
 ## 2. Discover, verify and deduplicate
 
-Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Build institution/source ledgers and search relevant topics, related disciplines and techniques.
+Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Seed institution/source ledgers from the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories; search relevant topics, related disciplines and techniques. Include research-focused non-university employers separately.
 
 Count only distinct, relevant, currently open official vacancies:
 - Explicitly named postdoctoral fellow, researcher or associate appointments; verify doctoral qualification rules and primarily research-oriented duties.
