@@ -1,21 +1,53 @@
 ---
 name: find-phd-positions
-description: Discover verified active advertised PhD projects in selected European countries, optionally assess candidate fit, and export Excel and CSV reports.
+description: Find verified, currently advertised PhD projects and doctoral researcher vacancies in selected European countries; optionally evaluate a candidate's eligibility and evidence-based fit; deliver sourced Excel and CSV reports. Use for PhD vacancy discovery, funded or self-funded advertised doctoral projects, and repeat searches, not generic doctoral admissions, postdoctoral jobs, CV tailoring, or outreach.
 ---
+
 # Find PhD positions
 
-## Search brief
-Ask for selected European countries, research interests, hard filters and stopping point (default target 50 verified relevant projects if available). Search multiple selected countries together. CV, transcripts, publications and supporting documents are optional. Extract both bachelor and master backgrounds, methods, research contributions and transferable skills; confirm proposed research fields with the candidate. Never send personal documents or identifiers to external search services. Without candidate evidence, search only and omit personalized scores.
+## 1. Establish the search brief
 
-## Discovery and verification
-Read [approved search sources](references/search-sources.md).
-Search in English using [EURAXESS](https://euraxess.ec.europa.eu/jobs/search), [Academic Positions](https://academicpositions.com/find-jobs), [FindAPhD](https://www.findaphd.com/PhDs/), [PhDScanner](https://www.phdscanner.com/), [PhDportal](https://www.phdportal.com/) (leads only), [Nature Careers](https://www.nature.com/naturecareers/), [jobs.ac.uk](https://www.jobs.ac.uk/), and [AcademicTransfer](https://www.academictransfer.com/) where applicable, plus official pages of doctoral-degree-awarding universities, research institutes, hospitals and industrial PhD partners. Build an institution inventory for selected countries; record every institution and source searched or not reached. Country-specific boards are not required. Search direct, interdisciplinary and transferable-skill projects. Include advertised PhD projects only, not postdocs or generic admission calls. Respect the user stopping point; never pad results. Verify official posting, current open status, deadline and timezone where published; rolling calls require explicit evidence of accepting applications. Remove expired/closed positions entirely. Keep unresolved leads separately. Deduplicate using institution-scoped vacancy ID, canonical URL and normalized title/institution (review ambiguous collisions). Record official sources and verification date; recheck before delivery. Report inaccessible sources separately from zero matches.
+Reuse the information already supplied. Ask together for missing essentials:
+- Named European countries; search all selected countries in one run.
+- Research fields, topics and methods, either supplied by the candidate or proposed from their background and confirmed before searching.
+- Hard filters (such as funding, location, start date, project type or language), and the requested stopping point. Default to a target of 50 distinct verified relevant vacancies across the selected countries, not 50 per country.
 
-## Assessment
-Use [scoring methodology](references/scoring-methodology.md). AI maps actual requirements to documented direct or transferable evidence, confirmed gaps or unknowns. Python computes weighted scores and evidence coverage separately. No GPA points; record explicit mandatory GPA requirements. Independently check degree, discipline, equivalency, ECTS, language tests and exemptions, nationality, residency, mobility and visa-related requirements. Confirmed mandatory failures go in Ineligible Positions, never recommendations. Unknown eligibility must be flagged. Withhold definitive scores when evidence is insufficient; report provisional assessments separately. Exclude definitive scores below 60 from workbook. Scores are not admission probabilities.
+Offer two modes:
+- **Search only:** a CV is optional; verify and report vacancies without personal eligibility decisions or match scores.
+- **Candidate assessment:** use a readable CV or structured academic profile, plus any supplied transcript, publications, thesis or supporting evidence. Extract bachelor and master qualifications, degree status, coursework where relevant, research contributions, methods and transferable skills. Ask only for essential missing information; leave unresolved evidence unknown. Do not send personal documents or identifiers to external search services.
 
-## Funding and requirements
-Record funding coverage and mechanism separately; include self-funded and unknown funding. Extract official gross salary, scholarship, tuition, benefits, duration in original currency; never estimate. Extract start date, location, document checklist, official application link and deadline. Include verified supervisor names, institutional emails and research group links where published.
+Record the agreed search scope and whether candidate assessment is requested. Do not silently relax filters to reach the target.
 
-## Deliver
-Use structured JSON intermediate records and Python for deterministic validation, scoring and exports. Follow [output schema](references/output-schema.md). Produce English Excel and one CSV per relevant data sheet, named PhD_Opportunities_CandidateName_YYYY-MM-DD.xlsx (use Anonymous if no name). Sort by definitive match descending then deadline ascending; without scores use deadline. Flag deadlines within 3, 7, 14 and 30 days independently of score. Compare prior reports if supplied: new, unchanged, updated, no-longer-verified (not necessarily closed). Preserve editable application status, submission date and notes. Include coverage and limitations, even if fewer than 50 results. Never fabricate data. If browsing/export unavailable, disclose and provide verified partial results only. Stop after discovery; do not contact supervisors, tailor CVs or submit applications.
+## 2. Discover, verify and deduplicate
+
+Read [search sources and verification rules](references/search-sources.md) before searching.
+
+Use live web research. Search approved discovery platforms and official vacancy pages of relevant universities, research institutes, hospitals and industry partners. Build and maintain an institution/source ledger across the selected countries. Search direct research topics, related disciplines and transferable methods. Use English queries and English-language reporting.
+
+Include only distinct, advertised doctoral projects or PhD researcher vacancies with verified active application status. Exclude generic doctoral admissions, postdocs, unrelated calls and expired or closed vacancies. If a listing cannot be verified on an official current vacancy page, retain it as an unverified lead, not a counted result. When a deadline is published, preserve its date and time zone; rolling vacancies need explicit current evidence of accepting applications.
+
+Deduplicate by institution-scoped official vacancy ID, then canonical official URL, then normalized title and institution; review uncertain collisions. Count verified relevant vacancies against the agreed stopping point. A target-driven search need not cover every institution, but report exactly what was searched, not reached, inaccessible or incomplete. Return fewer when justified; never manufacture new entries.
+
+## 3. Assess eligibility and fit only when requested
+
+Read [assessment and scoring methodology](references/scoring-methodology.md). Check explicit mandatory requirements separately from match scoring. Compare official requirements against candidate evidence, distinguishing direct alignment, transferable experience, confirmed gaps and unknowns.
+
+Use the existing deterministic scoring helper, [score_candidates.py](scripts/score_candidates.py), when available. It calculates weighted fit and evidence coverage from AI-assessed evidence; it does not invent qualifications or decide eligibility. Preserve the agreed weights, minimum coverage and threshold. Do not treat GPA as a score component; check any explicitly mandatory GPA rule independently.
+
+Do not recommend a candidate who demonstrably fails a mandatory criterion. Flag unresolved mandatory criteria, withhold definitive fit scores below the minimum evidence coverage, and keep provisional assessments distinguishable from definitive qualifying scores. Exclude definitive scores below 60 from the workbook's reported matches; retain the reason in the private working record.
+
+## 4. Extract application and funding details
+
+Record the official application URL, deadline, start date, duration, location, required documents, relevant eligibility rules, funding coverage and funding mechanism. Distinguish salary, stipend, scholarship, studentship, self-funded study and unknown/unconfirmed funding. Preserve original published figures, currency and payment basis; distinguish gross from net and tuition from living-cost support. Do not estimate missing amounts.
+
+Extract published supervisors, research groups and institutional emails when verifiable. Do not guess email patterns or infer supervision from unrelated staff profiles. Recheck time-sensitive claims before delivery.
+
+## 5. Maintain working records and deliver
+
+Follow [reporting and output schema](references/output-schema.md). Maintain structured JSON intermediate records with stable vacancy keys, claim-specific sources, verification dates, eligibility evidence, and search coverage. Save checkpoints after meaningful batches. Use available deterministic Python and spreadsheet tools for calculations, validation and exports; do not claim a bundled exporter exists if unavailable.
+
+Produce the English Excel workbook and one CSV per relevant data sheet, following the schema. Sort definitive matches by descending fit then earliest deadline; without a candidate assessment, sort by deadline. Flag deadlines within 3, 7, 14 and 30 days independently of fit. If a previous report is supplied, use stable keys to identify new, unchanged, updated and no-longer-verified vacancies; preserve prior application status, submission dates and notes.
+
+Before delivery, recheck official links, open status, deadlines, duplicate decisions, funding claims, score/coverage calculations, eligibility flags, coverage totals and workbook usability. If browsing or export is blocked, report the limitation and deliver verified partial results if possible. Do not call incomplete coverage comprehensive.
+
+Stop after discovery and assessment. Do not draft emails, tailor a CV, contact supervisors, upload candidate documents externally or submit applications.
