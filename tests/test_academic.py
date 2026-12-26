@@ -28,7 +28,7 @@ def pdf(path):
 class AcademicTests(unittest.TestCase):
     def test_packages(self):
         names = {"tailor-resume", "write-motivation-letter", "find-academic-supervisors",
-                 "find-masters-programs", "find-phd-positions", "draft-phd-supervisor-emails",
+                 "find-masters-programs", "find-phd-positions", "find-postdoc-positions", "draft-phd-supervisor-emails",
                  "academic-application-workflow", "find-positions-and-tailor-cv"}
         files = list(ROOT.glob("skills/*/*/SKILL.md")) + list(ROOT.glob("workflows/*/SKILL.md"))
         self.assertEqual({f.parent.name for f in files}, names)

@@ -22,7 +22,7 @@ Also search official vacancy portals and doctoral project pages of degree-awardi
 1. Confirm the named European countries, research fields and hard filters. Search all selected countries together; do not prioritize a single country without the candidate's instruction.
 2. Build queries using research topics, related terminology, interdisciplinary applications and transferable methods. Combine them with doctoral vacancy terms such as PhD, doctoral researcher, doctoral candidate, research studentship or doctoral fellowship.
 3. Search applicable discovery platforms and institution websites. Record the sources and institutions searched, queries, date checked and outcome. Attribute each vacancy to its official host or project partner.
-4. Verify original postings, apply inclusion and hard-filter rules, resolve duplicate records and count distinct verified relevant vacancies. Stop at the agreed target (default 50), unless fewer can be verified; report the shortfall and remaining coverage. Never add unrelated or unverified listings to reach the target.
+4. Verify original postings, apply inclusion and hard-filter rules, resolve duplicate records and count distinct verified relevant vacancies before candidate scoring. Report separately the number of eligible definitive matches; do not extend the agreed search target merely because fewer candidates fit unless requested. Stop at the agreed total target across all selected countries (default 50), unless fewer can be verified; report the shortfall and remaining coverage. Never add unrelated or unverified listings to reach the target.
 5. Recheck all included vacancies before final delivery, especially deadlines and open status.
 
 ## Inclusion and official verification

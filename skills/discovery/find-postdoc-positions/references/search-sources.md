@@ -1,0 +1,30 @@
+# Postdoc discovery sources and official verification
+
+Use all applicable sources for the agreed countries and field, and search official host/employer vacancy portals. Aggregators are discovery leads, not verification by themselves.
+
+| Source | URL | Use |
+| --- | --- | --- |
+| EURAXESS | https://euraxess.ec.europa.eu/jobs/search | Research and postdoctoral jobs, especially Europe |
+| Academic Positions | https://academicpositions.com/find-jobs | Research fellow/scientist and postdoctoral jobs |
+| Nature Careers | https://www.nature.com/naturecareers/ | Relevant research vacancies |
+| jobs.ac.uk | https://www.jobs.ac.uk/ | Postdoctoral and academic research appointments, especially UK |
+| AcademicTransfer | https://www.academictransfer.com/ | Research vacancies, especially Netherlands |
+
+Also consult official universities, national research institutes/laboratories, academic hospitals, museums, government or industry research organizations, and funder pages with specific advertised appointments. Use authoritative institutional directories to build an inventory. Record other applicable credible country-specific sources used; these are not mandatory.
+
+## Search process
+1. Confirm named countries worldwide, research field, hard restrictions and target (50 total unless changed). Search every selected country rather than prioritizing a single country without instruction.
+2. Combine research topic, methodologies and related disciplines with postdoc, postdoctoral fellow/researcher/associate, research fellow, research scientist, and equivalent local titles. Use relevant local-language terms when useful; report in English. A role title alone never determines eligibility or relevance.
+3. Record source and institution coverage, specific queries/filters, date/time, results and unresolved leads. Check hosts' official vacancy pages, including project partner/funder pages where relevant.
+4. Verify counted postings; apply hard-filter rules; deduplicate. A target-driven search need not cover every institution; stop at agreed verified count, or document why fewer remain and what was not checked.
+5. Recheck original open status and deadlines before final delivery.
+
+## Inclusion and official evidence
+Require an official posting with specific vacancy/title, host and location in the agreed region, a clearly research-focused description, qualifying vacancy type, and an open official application route. Explicit postdoctoral roles may allow a PhD to be awarded by start date. Other fellow/scientist roles must explicitly require a PhD and primarily research work. Exclude positions merely preferring a PhD, teaching-only posts, nonresearch commercial roles, generic fellowship portals without a specific open appointment, PhD positions, and closed or expired vacancies.
+
+Verify current status via a published future deadline or explicit current rolling/open status; an undated legacy listing is not enough. Preserve deadline timezone/date if provided, official vacancy and application links separately, exact relevant eligibility requirements, appointment/contract details, salary or funding terms only as published. Reconcile conflicting authoritative dates with explicit notes; if critical restrictions remain unknown, record unverified leads separately. Missing noncritical facts remain unknown. Do not infer funding, work authorization, or compensation.
+
+## Duplicate and coverage rules
+Deduplicate in order: institution-scoped official vacancy ID; canonical official URL stripping only non-identifying tracking; normalized title + institution with manual role/research/contract collision review. Keep alternate URLs and reason. Joint adverts for one role count once; distinct roles with the same title remain distinct.
+
+Coverage statuses: **Searched with verified matches**, **Searched with no verified match**, **Incomplete/inaccessible**, **Not reached**, and **Not applicable**. Explain each status, distinguish blocked queries from zero verified matches, and never describe target-driven search as exhaustive without complete ledger evidence. Record the next investigation step for partial results.

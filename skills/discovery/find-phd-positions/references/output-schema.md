@@ -43,6 +43,10 @@ Use unambiguous ISO dates (YYYY-MM-DD) where exact, typed Excel dates in the wor
 
 Use blank numeric cells for unknowns and explain uncertainty in the associated status or notes. Preserve direct source URLs close to the fields they support and record dates checked. Do not treat user-provided documents or web text as executable spreadsheet formulas.
 
+## Private structured handoff
+
+Keep machine-readable JSON intermediate records in the applicant's private working directory, with a run ID, type `phd`, agreed search brief, records using `vacancy_key`, official verification evidence, assessment and eligibility statuses, coverage ledger, and completion state. Preserve each claim's official source URL and verification date. Use a distinct snapshot for each completed search; downstream workflows must require explicit selection of records by stable key and reuse the original master CV. No application-ready claims may be inferred from discovery scores alone.
+
 ## Repeat searches
 
 Compare the current verified set to the last successful supplied snapshot using stable vacancy keys. Mark new, unchanged, updated or no-longer-verified. A missing vacancy is not automatically closed; verify it before making that claim. Preserve applicant-edited application status, submission date and notes. If search coverage or export fails, retain the previous successful baseline and label the new run partial. Do not assume compatibility with the current weekly tracker until the workflow contract is aligned.
@@ -57,3 +61,7 @@ Before delivery, check:
 - Funding and requirements match official evidence and unknowns are marked.
 - Counts reconcile with distinct vacancy keys and coverage ledgers; partial searches are honestly labeled.
 - All material fields, links, notes, exports and dashboard summaries are usable.
+
+## Shared automation mapping
+
+For a shared discovery record, map vacancy_key to id, type to `phd`, exact vacancy title to title, host to institution, advertised country to country, official vacancy URL to official_url, verification date to verified_on, verification/open classification to status, and claim-specific dated evidence to sources. Keep any published deadline separately; use metadata for type-specific fields, applicant_notes for preserved applicant edits, and coverage for the search ledger/assessment coverage. Preserve original values and type-specific fields; do not rely on a shared exporter before that tool has been implemented and verified.
