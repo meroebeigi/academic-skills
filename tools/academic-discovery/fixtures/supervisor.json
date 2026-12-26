@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "type": "supervisor",
+  "verified_on": "2026-01-01",
+  "complete": true,
+  "scope": {
+    "fixture": true,
+    "country": [
+      "Example country (fictional)"
+    ],
+    "topic": "Fictional topic"
+  },
+  "records": [
+    {
+      "id": "example-university:supervisor:01",
+      "type": "supervisor",
+      "title": "Fictional supervisor record",
+      "institution": "Example University (fictional)",
+      "country": "Example country (fictional)",
+      "official_url": "https://example.invalid/supervisor/01",
+      "verified_on": "2026-01-01",
+      "status": "fixture-not-verified",
+      "sources": [
+        {
+          "url": "https://example.invalid/supervisor/01",
+          "note": "fictional test fixture, not evidence"
+        }
+      ],
+      "deadline": "unknown",
+      "metadata": {
+        "fixture": true
+      },
+      "applicant_notes": "fictional note",
+      "coverage": {
+        "fixture": true
+      }
+    }
+  ],
+  "fixture_notice": "FICTIONAL OFFLINE TEST DATA. Not current verified opportunities or people."
+}

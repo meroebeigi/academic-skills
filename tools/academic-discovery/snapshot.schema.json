@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Academic Discovery Snapshot",
+  "type": "object",
+  "required": ["schema_version", "type", "verified_on", "complete", "scope", "records"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "type": {"enum": ["phd", "postdoc", "masters", "supervisor"]},
+    "verified_on": {"type": "string", "format": "date"},
+    "complete": {"type": "boolean"},
+    "scope": {"type": "object", "minProperties": 1},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}}
+  },
+  "$defs": {
+    "url": {"type": "string", "pattern": "^https?://[^\\s]+$"},
+    "record": {
+      "type": "object",
+      "required": ["id", "type", "title", "institution", "country", "official_url", "verified_on", "status", "sources"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "type": {"enum": ["phd", "postdoc", "masters", "supervisor"]},
+        "title": {"type": "string", "minLength": 1},
+        "institution": {"type": "string", "minLength": 1},
+        "country": {"type": "string", "minLength": 1},
+        "official_url": {"$ref": "#/$defs/url"},
+        "verified_on": {"type": "string", "format": "date"},
+        "status": {"type": "string", "minLength": 1},
+        "sources": {
+          "type": "array", "minItems": 1,
+          "items": {"oneOf": [
+            {"$ref": "#/$defs/url"},
+            {"type": "object", "required": ["url"], "properties": {
+              "url": {"$ref": "#/$defs/url"},
+              "verified_on": {"type": ["string", "null"], "format": "date"}
+            }}
+          ]}
+        },
+        "deadline": {"oneOf": [{"type": "null"}, {"enum": ["rolling", "unknown"]}, {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}]},
+        "metadata": {"type": ["object", "null"]},
+        "coverage": {"type": ["object", "null"]}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
