@@ -37,8 +37,8 @@ All four discovery skills support search-only mode; the candidate's personal eli
 
 | Skill | What it does |
 | --- | --- |
-| [Create and tailor an academic CV](skills/applications/tailor-resume/SKILL.md) | Creates a master academic CV or tailors a separate version to a master's, PhD, postdoc, or research application. |
-| [Write an academic motivation letter](skills/applications/write-motivation-letter/SKILL.md) | Drafts a letter that connects verified applicant experience, personal motivation, and official application requirements. |
+| [Create and tailor an academic CV](skills/applications/tailor-resume/SKILL.md) | Creates a master academic CV or tailors a separate version for a master's, PhD, postdoc, or research application; defaults to editable Word and PDF. |
+| [Write an academic motivation letter](skills/applications/write-motivation-letter/SKILL.md) | Collects genuine applicant motivation and drafts a target-specific letter or statement using verified experience and official requirements. |
 
 ### Outreach
 
@@ -89,11 +89,17 @@ Install only the skills relevant to your task. If you also install a workflow, i
 
 Use `$skill-name` in Codex and provide the requested materials privately. The skill describes the required inputs, outputs, and verification steps.
 
-### LaTeX CV template
+### Academic CV formats
 
-The CV skill includes a reusable academic CV template. Save the source and class file together, replace placeholders with verified applicant information, and compile with `tectonic --untrusted academic-cv.tex` or `pdflatex -halt-on-error academic-cv.tex` when available.
+The default CV deliverables are editable Word (.docx) and PDF unless the applicant or institution specifies another format.
+
+#### LaTeX CV template
+
+The CV skill also includes a reusable LaTeX academic CV template for applicants who request it. Save the source and class file together, replace placeholders with verified applicant information, and compile with `tectonic --untrusted academic-cv.tex` or `pdflatex -halt-on-error academic-cv.tex` when available.
 
 [PDF preview](skills/applications/tailor-resume/assets/academic-cv.pdf) · [Editable LaTeX](skills/applications/tailor-resume/assets/academic-cv.tex) · [Required class file](skills/applications/tailor-resume/assets/cvhari.cls)
+
+When no official or applicant limit applies, motivation-letter body lengths default to 500–750 words for master's, 400–600 for PhD, and 500–700 for postdoc/research appointments. The skill asks for genuine applicant motivation before writing a finished letter.
 
 ## Copy-ready prompts
 

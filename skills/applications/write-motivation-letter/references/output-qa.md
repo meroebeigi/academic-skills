@@ -3,9 +3,9 @@
 ## Format and review
 
 - Follow the official questions, genre, language, word/character/page limits, file format, templates and submission-specific constraints. If counts are ambiguous, distinguish body-only and whole-document counts; use the institution's rule where stated.
-- Provide the complete letter, not merely a suggested outline or edits. Separate the ready-to-copy letter from source notes, missing evidence and review questions. Avoid unresolved placeholders in the application-ready draft; ask for truly essential details instead.
+- Provide the complete letter, not merely a suggested outline or edits. Separate the ready-to-copy letter from source notes, missing evidence and review questions. Avoid unresolved placeholders in the application-ready draft; ask for truly essential details instead. In particular, collect genuine applicant motivation before writing a finished letter. If unavailable, label any outline or partial draft honestly.
 - Save distinct versions for distinct targets using descriptive names, e.g. LastName_MotivationLetter_Programme_Institution_YYYY-MM-DD or LastName_CoverLetter_Postdoc_Institution_YYYY-MM-DD. Keep original input files immutable.
-- Use available document-authoring workflows for requested formats. Reopen the output and inspect rendered pages for font size, clipping, margins, page breaks, spelling and readability; verify word/character counts as applicable. If file generation is blocked, deliver clean copyable text and state the actual limitation.
+- Use available document-authoring workflows for requested formats. Reopen the output and inspect rendered pages for font size, clipping, margins, page breaks, spelling and readability; verify word/character counts as applicable. If there is no institutional counting rule, count body words separately from salutation, subject/address and closing/signature; apply 500–750 for master's, 400–600 for PhD, and 500–700 for postdoc/research appointment unless the applicant requests another length. If file generation is blocked, deliver clean copyable text and state the actual limitation.
 
 ## Final checks
 
@@ -19,3 +19,15 @@
 ## Cross-skill handoff
 
 Return target ID if supplied, official source, file paths or copyable text, source/evidence notes, limits checked, known/unknown eligibility constraints, and review status. The applicant approves final wording before any use. Do not infer submission or contact from document creation. Keep all personal materials out of public version control and do not send or submit anything.
+
+
+## Final review workflow
+
+1. **Prompt audit:** identify each required question, constraint, and criterion and the paragraph/answer that addresses it. Fix missing required information or ask for evidence.
+2. **Authenticity audit:** verify motivations, first-person intentions, personal experiences and claimed preferences against the applicant's answers. Remove any inserted personal story, unsupported praise or invented long-standing interest.
+3. **Evidence audit:** check research role, methods, authorship, publication state, degree timing, measurable results and individual contributions against materials; distinguish learning intentions and proposals from demonstrated achievements.
+4. **Target audit:** verify the exact institution, programme/project or role, official research themes and any named professor/group. Check for cross-target leakage in a multi-letter batch.
+5. **Coherence audit:** ensure each paragraph has a purpose, transitions follow the applicant's narrative, and the letter explains why rather than listing CV content. Read aloud for stiffness; remove repetitive openings, generic superlatives, unnecessary qualifiers and filler.
+6. **Cross-document and format audit:** if the corresponding CV is supplied, check degree/role dates, metrics, skills, publications and research direction for contradictions. Check the actual word/character/page count, required formatting and rendered file(s).
+
+Return the copy-ready letter separately from a concise review note with target, official source, actual count and applicable limit, key evidence used, material uncertainties and review status. Use **Ready for applicant review** only for a complete draft grounded in applicant motivation and supplied facts; otherwise use **Review required: unresolved evidence or format constraints**. A draft is not deemed approved or submitted.

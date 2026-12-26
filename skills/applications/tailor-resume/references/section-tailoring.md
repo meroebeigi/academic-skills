@@ -60,7 +60,7 @@ For the most important selection criteria, record internally:
 
 | Posting criterion | Source evidence | Evidence strength | CV placement | Remaining gap |
 | --- | --- | --- | --- | --- |
-| Requirement or preferred qualification | Specific entry, project, or output | Direct, transferable, interest only, or absent | Appropriate section | Clarification needed, if any |
+| Requirement or preferred qualification | Specific entry, project, or output | Direct, transferable, interest only, confirmed gap, or unknown | Appropriate section | Clarification needed, if any |
 
 Use this mapping to check coverage, not to manufacture a numerical match score. If the user requests a comparison, provide a concise evidence-based match table and explain unverified criteria. Do not describe a keyword count as a probability of admission, interview, or selection. No separate job-description-analyzer skill is required; perform the analysis within this workflow.
 
@@ -80,3 +80,20 @@ Clarify vague bullets only to the extent the source supports the added specifici
 - Applying to a teaching-and-research postdoc: balance supported research outputs with actual teaching, mentoring, and course contributions. Do not equate informal assistance with course responsibility or formal supervision.
 - Applying with limited research experience: use coursework projects, a thesis, laboratory classes, or independent work when documented, labeling each accurately. Do not present course assignments as funded or professional research.
 - Applying before degree completion: make expected completion timing visible when supplied and distinguish submission, defense, award, and graduation dates. Identify eligibility uncertainty separately if the posting requires completion by a specified date.
+
+
+## Practical writing patterns
+
+Choose the pattern that matches the actual evidence; the bracketed terms below are drafting guides, not content to insert into a finished CV.
+
+- Research contribution: [investigated research question] using [documented method or tool]; [analysed or validated] [supported result or output].
+- Technical method: [developed/used/implemented] [actual method] for [supported research purpose]; [specific validation or analysis] where documented.
+- Project contribution: [individual responsibility] within [project context]; [method or action] and [verified deliverable or outcome].
+- Transferable foundation: name the actual method and its application in the source field; describe its relevance to the new field without claiming direct target-domain experience.
+- Teaching or mentoring: [actual audience/course or mentee group] and [supported responsibilities or output]; do not imply formal supervision from informal assistance.
+
+Prefer a precise action verb that reflects the evidence. Distinguish led, developed, implemented, supported, contributed to, analysed, validated and assisted; these are not interchangeable. Use one main contribution per bullet and avoid overloading it with unrelated tools. A result can be a supported finding, implementation, experiment, dataset, report, publication or qualitative improvement; not every contribution needs a number.
+
+When numeric results are supplied, preserve units, experimental/model conditions, comparison baseline, scope and uncertainty. Only derive a metric if the necessary inputs are provided and the calculation is valid; retain its derivation in the separate review notes. Do not silently round, generalize a single result to an overall claim, or attribute a team achievement to the applicant individually.
+
+Before finalizing, read any supplied cover letter or statement for consistency of dates, degree status, role, publication status, research direction and metrics. Keep the CV concise and evidence-led; let the letter explain motivation rather than repeating an identical narrative.
