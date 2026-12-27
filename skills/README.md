@@ -2,6 +2,8 @@
 
 ## Discovery
 
+Each discovery skill bundles a named [Nordic institution inventory](discovery/find-phd-positions/references/nordic-institutions.md) covering the five countries, including recognized specialist and applied higher education institutions. Reconcile with official directories at search time; do not infer degree-awarding powers and keep all four copies synchronized when updating the list. See the [official website and vacancy portal directory](discovery/find-phd-positions/references/nordic-institution-portals.md) and [CSV](discovery/find-phd-positions/references/nordic-institution-portals.csv); record unresolved or inaccessible routes rather than inventing links.
+
 All four discovery skills support search-only mode; personalized fit and eligibility assessment requires the appropriate candidate evidence.
 
 - [Find master's programmes](discovery/find-masters-programs/SKILL.md)

@@ -1,11 +1,13 @@
 # Supervisor search brief, sources and coverage
 
-Search-only requires named countries, research topic and the goal (PhD supervision, collaboration, or both). A CV is optional for discovery, but personalized assessment requires sufficient candidate evidence. Do not treat lack of a CV as reason to stop a search-only request. Preserve comprehensive/focused search and institution verification in both modes.
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger.
+
+Search-only requires the research topic and the goal (PhD supervision, collaboration, or both). A CV is optional for discovery, but personalized assessment requires sufficient candidate evidence. Do not treat lack of a CV as reason to stop a search-only request. Preserve comprehensive/focused search and institution verification in both modes.
 
 ## Gather the search brief
 
 Use information already supplied. Ask together for missing essential inputs:
-- A named target country or explicitly selected countries. The collection focuses on Nordic countries of Denmark, Finland, Norway, and Sweden, and this skill supports other named countries on request. Start with one country by default. Ask the candidate to narrow regional or worldwide requests to a named country list before searching.
+- Effective Nordic country list: default to all five, or honor the applicant's explicitly selected subset.
 - Research area, proposed topic, or research questions.
 - In candidate assessment mode only, a readable CV or structured summary covering education, research, methods, skills, publications, and experience. If an attachment is unreadable, request readable text or offer search-only; do not invent qualifications.
 
@@ -26,7 +28,9 @@ When assessing a candidate, extract a concise CV profile distinguishing demonstr
 
 Use live web research. If unavailable, report that verification is blocked; do not present recalled researchers as verified results.
 
-For comprehensive searches, build a country-wide university inventory from current ministry, accreditation, national university association, or equivalent authoritative directories. Include public, private, specialist, and technical universities without prestige filtering. Where no complete official directory exists, reconcile credible directories and explain coverage limitations.
+For comprehensive searches, start from [the named Nordic institution inventory](nordic-institutions.md) and reconcile it with current ministry, accreditation, national university association, or equivalent authoritative directories. Include universities, university colleges, universities of applied sciences and specialist degree providers without prestige filtering. Record every institution, its category and applicable supervision or collaboration route; include any newly recognized providers. Where no complete official directory exists, reconcile credible directories and explain coverage limitations.
+
+Consult [official institution websites and vacancy portals](nordic-institution-portals.md) and its [structured CSV](nordic-institution-portals.csv). Use the official websites to reach institutional researcher/faculty directories and research group pages; use employment pages for relevant advertised opportunities only.
 
 For focused searches, identify and record the initial set of relevant institutions and departments before evaluating individual researchers. Record why they were selected. Do not redefine this initial set simply to stop early. Newly discovered relevant units can be added, with the expansion recorded. If the requested number is not found after checking the initial set, expand the search; if reasonable discovery sources are exhausted, return fewer and explain the limitation.
 
@@ -46,8 +50,8 @@ Count a university as searched only after:
 
 Record the units searched, terms used, and supporting URLs. If required resources are inaccessible and cannot be adequately checked through official alternatives, mark coverage incomplete rather than silently complete. A no-match result describes the search outcome; it is not proof that no relevant researcher exists.
 
-Use these coverage statuses: Not started; In progress; Searched with matches; Searched with no verified match; Incomplete/inaccessible. In focused mode, mark inventoried institutions outside the selected scope as Outside focused scope rather than searched.
+Use these coverage statuses: Not started; In progress; Searched with matches; Searched with no verified match; Incomplete/inaccessible; Not applicable (verified reason and source). In focused mode, mark inventoried institutions outside the selected scope as Outside focused scope rather than searched.
 
-In comprehensive mode, search every inventoried university before finalizing ranking, even if the requested number has already been found. Complete the identified relevant research-institute checks as well. In focused mode, apply the agreed stopping rule and disclose the narrower coverage.
+In comprehensive mode, account for every inventoried institution and search all applicable institutions before finalizing ranking, even if the requested number has already been found. Complete the identified relevant research-institute checks as well. In focused mode, apply the agreed stopping rule and disclose the narrower coverage.
 
 Use aggregators for discovery only. Verify substantive claims using original institutional, laboratory, publisher, publication, or repository sources.

@@ -1,6 +1,6 @@
 ---
 name: find-phd-positions
-description: Find verified, currently advertised PhD projects and doctoral researcher vacancies in selected European countries; optionally evaluate a candidate's eligibility and evidence-based fit; deliver sourced Excel and CSV reports. Use for PhD vacancy discovery, funded or self-funded advertised doctoral projects, and repeat searches, not generic doctoral admissions, postdoctoral jobs, CV tailoring, or outreach.
+description: Find verified, currently advertised PhD projects and doctoral researcher vacancies in Denmark, Sweden, Norway, Finland, and Iceland (all five by default, or a selected subset); optionally evaluate a candidate's eligibility and evidence-based fit; deliver sourced Excel and CSV reports. Use for PhD vacancy discovery, funded or self-funded advertised doctoral projects, and repeat searches, not generic doctoral admissions, postdoctoral jobs, CV tailoring, or outreach.
 ---
 
 # Find PhD positions
@@ -8,12 +8,12 @@ description: Find verified, currently advertised PhD projects and doctoral resea
 ## 1. Establish the search brief
 
 Reuse the information already supplied. Ask together for missing essentials:
-- Named European countries; search all selected countries in one run.
+- The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger. Search the effective country list together in one run.
 - Research fields, topics and methods, either supplied by the candidate or proposed from their background and confirmed before searching.
 - Hard filters (such as funding, location, start date, project type or language), and the requested stopping point. Default to a target of 50 distinct verified relevant vacancies across the selected countries, not 50 per country.
 
 Offer two modes:
-- **Search only:** require field/topic, named European countries and explicit hard filters; a CV, transcript, GPA or language result is not required; verify and report vacancies without personal eligibility decisions or match scores.
+- **Search only:** require field/topic and any explicit hard filters; use the default or selected Nordic country scope; a CV, transcript, GPA or language result is not required; verify and report vacancies without personal eligibility decisions or match scores.
 - **Candidate assessment:** use a readable CV or structured academic profile, plus any supplied transcript, publications, thesis or supporting evidence. Extract bachelor and master qualifications, degree status, coursework where relevant, research contributions, methods and transferable skills. Ask only for essential missing information; leave unresolved evidence unknown. Do not send personal documents or identifiers to external search services.
 
 Do not switch from search only to candidate assessment without the applicant supplying evidence and requesting assessment. Record the agreed search scope and whether candidate assessment is requested. Do not silently relax filters to reach the target.
@@ -22,7 +22,9 @@ Do not switch from search only to candidate assessment without the applicant sup
 
 Read [search sources and verification rules](references/search-sources.md) before searching.
 
-Use live web research. Search approved discovery platforms and official vacancy pages of relevant universities, research institutes, hospitals and industry partners. Build and maintain an institution/source ledger across the selected countries. Search direct research topics, related disciplines and transferable methods. Use English queries and English-language reporting.
+Use live web research. Search approved discovery platforms and official vacancy pages of relevant universities, research institutes, hospitals and industry partners. Seed and maintain an institution/source ledger across the selected countries using the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories. Verify relevant degree-awarding arrangements where necessary. Search direct research topics, related disciplines and transferable methods. Use English queries and relevant local-language vacancy terms where needed; report in English.
+
+Read the bundled [official institution and vacancy portal directory](references/nordic-institution-portals.md) before live discovery. Use confirmed employer-specific routes, resolve redirects and missing routes via official sites, and verify every counted vacancy on its current official advertisement.
 
 Include only distinct, advertised doctoral projects or PhD researcher vacancies with verified active application status. Exclude generic doctoral admissions, postdocs, unrelated calls and expired or closed vacancies. If a listing cannot be verified on an official current vacancy page, retain it as an unverified lead, not a counted result. When a deadline is published, preserve its date and time zone; rolling vacancies need explicit current evidence of accepting applications.
 

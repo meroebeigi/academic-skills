@@ -1,22 +1,26 @@
 ---
 name: find-masters-programs
-description: Find verified full-time, on-campus master's programs across selected countries in search-only mode or assess eligibility using a candidate CV, transcript, GPA, and language results. Check official requirements, deadlines, tuition and official scholarships, and deliver a sourced Excel workbook with university coverage.
+description: Find verified full-time, on-campus master's programs across Denmark, Sweden, Norway, Finland, and Iceland (all five by default, or a selected subset) in search-only mode or assess eligibility using a candidate CV, transcript, GPA, and language results. Check official requirements, deadlines, tuition and official scholarships, and deliver a sourced Excel workbook with university coverage.
 ---
 
 # Find master's programs
 
 ## 1. Establish the mode and brief
 
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger.
+
 Offer two modes, reusing information already supplied:
 
-- **Search only:** named countries and confirmed fields are required; candidate CV, transcript, GPA, language results and private identity details are optional. Ask for intake, programme language, budget and fee category only as relevant search preferences. Verify official requirements and published fee categories but don't assess personal eligibility or rank by personal fit.
+- **Search only:** confirmed fields and an effective Nordic country scope are required; candidate CV, transcript, GPA, language results and private identity details are optional. Ask for intake, programme language, budget and fee category only as relevant search preferences. Verify official requirements and published fee categories but don't assess personal eligibility or rank by personal fit.
 - **Candidate assessment:** collect appropriate candidate evidence, including degree, transcript/prerequisite evidence, GPA and grading scale, language evidence, target intake and applicable fee category. Ask only for essential missing information; explicitly mark unresolved evidence. Confirm fields supplied by candidate or proposed based on CV.
 
 Read [brief, search sources and coverage](references/search-sources.md) before discovery. Do not upload candidate documents or identifiable details to external services.
 
-## 2. Search every recognized university
+## 2. Search the named Nordic institution inventory
 
-Use live web research and official recognized institution directories. Build and maintain a university ledger; search every recognized university in the named countries, including public, private, technical and specialist institutions. Use confirmed fields, related subjects, multilingual synonyms, and verify programme identity, master's level, full-time/on-campus delivery, and relevance to fields. Search all inventoried institutions before calling coverage complete, even after finding the target of 50 programmes total. Include all distinct verified relevant programmes; preserve shortfall and any partial coverage honestly. Aggregators are discovery leads only.
+Use live web research. Start from the named [Nordic institution inventory](references/nordic-institutions.md) and reconcile it with current official directories. Build a coverage ledger for every recognized institution in the effective countries, including universities, university colleges, universities of applied sciences and specialist degree providers. Search each applicable institution; document and verify a Not applicable outcome for any institution that cannot offer the requested degree level or field. Use confirmed fields, related subjects, multilingual synonyms, and verify programme identity, master's level, full-time/on-campus delivery, and relevance to fields. Account for all inventoried institutions before calling coverage complete, even after finding the target of 50 programmes total. Include all distinct verified relevant programmes; preserve shortfall and any partial coverage honestly. Aggregators are discovery leads only.
+
+Read the bundled [official institution website directory](references/nordic-institution-portals.md) for official domains; find the official programme catalogue and authorized admissions links rather than interpreting employment listings as study opportunities.
 
 Deduplicate programme identities, intakes/tracks, and joint or separately awarded degrees according to the linked discovery reference. Do not count discontinued programmes. Retain relevant programmes with passed deadlines, budget flags or unmet requirements and distinguish relevance, eligibility, and application availability.
 

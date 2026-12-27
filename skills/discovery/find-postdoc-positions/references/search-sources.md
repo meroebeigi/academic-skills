@@ -1,5 +1,7 @@
 # Postdoc discovery sources and official verification
 
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger. In target-driven searches, investigate every country in the effective scope before considering the agreed total target met; preserve inaccessible and incomplete coverage details.
+
 Use all applicable sources for the agreed countries and field, and search official host/employer vacancy portals. Aggregators are discovery leads, not verification by themselves.
 
 | Source | URL | Use |
@@ -10,10 +12,12 @@ Use all applicable sources for the agreed countries and field, and search offici
 | jobs.ac.uk | https://www.jobs.ac.uk/ | Postdoctoral and academic research appointments, especially UK |
 | AcademicTransfer | https://www.academictransfer.com/ | Research vacancies, especially Netherlands |
 
-Also consult official universities, national research institutes/laboratories, academic hospitals, museums, government or industry research organizations, and funder pages with specific advertised appointments. Use authoritative institutional directories to build an inventory. Record other applicable credible country-specific sources used; these are not mandatory.
+Also consult official universities, national research institutes/laboratories, academic hospitals, museums, government or industry research organizations, and funder pages with specific advertised appointments. Seed the institution ledger with [the named Nordic institution inventory](nordic-institutions.md) for all selected countries; reconcile with current official directories, add relevant non-HEI research employers separately and record category and role eligibility. An employer need not award doctorates to host a qualifying research appointment. Record other applicable credible country-specific sources used; these are not mandatory.
+
+Consult [official institution websites and vacancy portals](nordic-institution-portals.md) and its [structured CSV](nordic-institution-portals.csv). Use the vacancy routes before searching solely via aggregators. Follow institution-linked ATS or shared public recruitment to the specific employer and verify the original active role. If no stable route is confirmed, search the official domain with local-language terms and document unresolved or inaccessible coverage, not absence of vacancies.
 
 ## Search process
-1. Confirm named countries worldwide, research field, hard restrictions and target (50 total unless changed). Search every selected country rather than prioritizing a single country without instruction.
+1. Confirm the effective Nordic country list (all five unless the user selects fewer), research field, hard restrictions and target (50 total unless changed). Search every selected country rather than prioritizing a single country without instruction.
 2. Combine research topic, methodologies and related disciplines with postdoc, postdoctoral fellow/researcher/associate, research fellow, research scientist, and equivalent local titles. Use relevant local-language terms when useful; report in English. A role title alone never determines eligibility or relevance.
 3. Record source and institution coverage, specific queries/filters, date/time, results and unresolved leads. Check hosts' official vacancy pages, including project partner/funder pages where relevant.
 4. Verify counted postings; apply hard-filter rules; deduplicate. A target-driven search need not cover every institution; stop at agreed verified count, or document why fewer remain and what was not checked.

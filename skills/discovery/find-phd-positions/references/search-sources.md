@@ -1,5 +1,9 @@
 # PhD search sources and verification
 
+## Nordic country scope
+
+The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger. In target-driven searches, investigate every country in the effective scope before considering the agreed total target met; record any inaccessible or incomplete source coverage.
+
 ## Approved discovery sources
 
 Search all applicable sources for the selected countries and research scope. Use the actual search interface or domain queries where direct browsing is unavailable. These are discovery sources, not substitutes for the original vacancy.
@@ -15,11 +19,13 @@ Search all applicable sources for the selected countries and research scope. Use
 | jobs.ac.uk | https://www.jobs.ac.uk/ | Relevant doctoral vacancies and research studentships |
 | AcademicTransfer | https://www.academictransfer.com/ | Relevant academic vacancies |
 
-Also search official vacancy portals and doctoral project pages of degree-awarding universities, research institutes, university hospitals and industrial PhD partners. Use credible institutional directories to build the search ledger. Country-specific job boards are not required.
+Also search official vacancy portals and doctoral project pages of degree-awarding universities, research institutes, university hospitals and industrial PhD partners. Seed the search ledger with [the named Nordic institution inventory](nordic-institutions.md) for all selected countries and reconcile with current official directories; record the candidate institutions' categories and verified doctoral role or partnership eligibility. Prioritize relevant hosts, keep non-HEI employers separate and mark Not reached, Incomplete/inaccessible or Not applicable (with evidence) where appropriate. Country-specific job boards are not required.
+
+Consult [official institution websites and vacancy portals](nordic-institution-portals.md) and its [structured CSV](nordic-institution-portals.csv). Use the vacancy routes before searching solely via aggregators. Follow institution-linked ATS or shared public recruitment to the specific employer and verify the original active role. If no stable route is confirmed, search the official domain with local-language terms and document unresolved or inaccessible coverage, not absence of vacancies.
 
 ## Search procedure
 
-1. Confirm the named European countries, research fields and hard filters. Search all selected countries together; do not prioritize a single country without the candidate's instruction.
+1. Confirm the effective Nordic country list, research fields and hard filters (reuse all five as the default without requiring a country selection). Search all selected countries together; do not prioritize a single country without the candidate's instruction.
 2. Build queries using research topics, related terminology, interdisciplinary applications and transferable methods. Combine them with doctoral vacancy terms such as PhD, doctoral researcher, doctoral candidate, research studentship or doctoral fellowship.
 3. Search applicable discovery platforms and institution websites. Record the sources and institutions searched, queries, date checked and outcome. Attribute each vacancy to its official host or project partner.
 4. Verify original postings, apply inclusion and hard-filter rules, resolve duplicate records and count distinct verified relevant vacancies before candidate scoring. Report separately the number of eligible definitive matches; do not extend the agreed search target merely because fewer candidates fit unless requested. Stop at the agreed total target across all selected countries (default 50), unless fewer can be verified; report the shortfall and remaining coverage. Never add unrelated or unverified listings to reach the target.

@@ -1,6 +1,6 @@
 ---
 name: find-postdoc-positions
-description: Find current verified postdoctoral vacancies and primarily research-focused research fellow or research scientist appointments explicitly requiring a PhD in named countries worldwide. Optionally assess candidate eligibility and documented fit; deliver sourced Excel and CSV reports. Do not use for PhD student recruitment, general jobs, CV tailoring, outreach or submission.
+description: Find current verified postdoctoral vacancies and primarily research-focused research fellow or research scientist appointments explicitly requiring a PhD in Denmark, Sweden, Norway, Finland, and Iceland (all five by default, or a selected subset). Optionally assess candidate eligibility and documented fit; deliver sourced Excel and CSV reports. Do not use for PhD student recruitment, general jobs, CV tailoring, outreach or submission.
 ---
 
 # Find postdoc positions
@@ -8,7 +8,7 @@ description: Find current verified postdoctoral vacancies and primarily research
 ## 1. Establish the search brief
 
 Reuse the information already supplied. Ask together for missing essentials:
-- Explicitly named countries worldwide; search all selected countries within one run. Narrow broad geographic requests to a named country list.
+- The Nordic edition supports Denmark, Sweden, Norway, Finland, and Iceland. Search all five by default; if the user selects one or more of these countries, use exactly that subset. Do not silently add or remove countries, and route requests outside this region to the general `main` edition. Record the effective country list in the search brief and coverage ledger. Search the effective country list together within one run.
 - Confirmed research fields, topics and technical methods.
 - Hard filters (such as contract/funding, location, start date, appointment type, language or explicit visa sponsorship) and stopping point. Default to 50 distinct verified relevant vacancies total across the selected countries, not 50 per country.
 
@@ -20,7 +20,9 @@ Record the agreed scope and mode. Never silently relax hard filters or broaden t
 
 ## 2. Discover, verify and deduplicate
 
-Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Build institution/source ledgers and search relevant topics, related disciplines and techniques.
+Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Seed institution/source ledgers from the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories; search relevant topics, related disciplines and techniques. Include research-focused non-university employers separately.
+
+Read the bundled [official institution and vacancy portal directory](references/nordic-institution-portals.md) before live discovery. Use confirmed employer-specific routes, resolve redirects and missing routes via official sites, and verify every counted vacancy on its current official advertisement.
 
 Count only distinct, relevant, currently open official vacancies:
 - Explicitly named postdoctoral fellow, researcher or associate appointments; verify doctoral qualification rules and primarily research-oriented duties.
