@@ -21,6 +21,8 @@ Search all applicable sources for the selected countries and research scope. Use
 
 Also search official vacancy portals and doctoral project pages of degree-awarding universities, research institutes, university hospitals and industrial PhD partners. Seed the search ledger with [the named Nordic institution inventory](nordic-institutions.md) for all selected countries and reconcile with current official directories; record the candidate institutions' categories and verified doctoral role or partnership eligibility. Prioritize relevant hosts, keep non-HEI employers separate and mark Not reached, Incomplete/inaccessible or Not applicable (with evidence) where appropriate. Country-specific job boards are not required.
 
+Consult [official institution websites and vacancy portals](nordic-institution-portals.md) and its [structured CSV](nordic-institution-portals.csv). Use the vacancy routes before searching solely via aggregators. Follow institution-linked ATS or shared public recruitment to the specific employer and verify the original active role. If no stable route is confirmed, search the official domain with local-language terms and document unresolved or inaccessible coverage, not absence of vacancies.
+
 ## Search procedure
 
 1. Confirm the effective Nordic country list, research fields and hard filters (reuse all five as the default without requiring a country selection). Search all selected countries together; do not prioritize a single country without the candidate's instruction.

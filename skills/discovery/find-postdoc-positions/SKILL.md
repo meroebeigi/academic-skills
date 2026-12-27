@@ -22,6 +22,8 @@ Record the agreed scope and mode. Never silently relax hard filters or broaden t
 
 Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Seed institution/source ledgers from the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories; search relevant topics, related disciplines and techniques. Include research-focused non-university employers separately.
 
+Read the bundled [official institution and vacancy portal directory](references/nordic-institution-portals.md) before live discovery. Use confirmed employer-specific routes, resolve redirects and missing routes via official sites, and verify every counted vacancy on its current official advertisement.
+
 Count only distinct, relevant, currently open official vacancies:
 - Explicitly named postdoctoral fellow, researcher or associate appointments; verify doctoral qualification rules and primarily research-oriented duties.
 - Other research fellow/scientist roles only when the official advertisement explicitly requires a PhD (or completed doctorate by a stated appointment date) and research is the primary purpose.

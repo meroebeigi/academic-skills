@@ -20,6 +20,8 @@ Read [brief, search sources and coverage](references/search-sources.md) before d
 
 Use live web research. Start from the named [Nordic institution inventory](references/nordic-institutions.md) and reconcile it with current official directories. Build a coverage ledger for every recognized institution in the effective countries, including universities, university colleges, universities of applied sciences and specialist degree providers. Search each applicable institution; document and verify a Not applicable outcome for any institution that cannot offer the requested degree level or field. Use confirmed fields, related subjects, multilingual synonyms, and verify programme identity, master's level, full-time/on-campus delivery, and relevance to fields. Account for all inventoried institutions before calling coverage complete, even after finding the target of 50 programmes total. Include all distinct verified relevant programmes; preserve shortfall and any partial coverage honestly. Aggregators are discovery leads only.
 
+Read the bundled [official institution website directory](references/nordic-institution-portals.md) for official domains; find the official programme catalogue and authorized admissions links rather than interpreting employment listings as study opportunities.
+
 Deduplicate programme identities, intakes/tracks, and joint or separately awarded degrees according to the linked discovery reference. Do not count discontinued programmes. Retain relevant programmes with passed deadlines, budget flags or unmet requirements and distinguish relevance, eligibility, and application availability.
 
 ## 3. Verify requirements, costs and funding

@@ -6,15 +6,15 @@ This is the named starting inventory for discovery, not a list of current vacanc
 
 ## Search and coverage rules
 
-1. Select the country sections for the effective scope. Seed the institution ledger from the names here; reconcile against each country's current official directory. For each institution, record country, current official name, directory and institution URL, category, relevant degree/role eligibility, search outcome and date. Find the official institutional site from the linked national directory; do not guess URLs.
+1. Select the country sections for the effective scope. Seed the institution ledger from the names here; reconcile against each country's current official directory. For each institution, record country, current official name, directory and institution URL, category, relevant degree/role eligibility, search outcome and date. Use the bundled [official website and vacancy portal directory](nordic-institution-portals.md) (also available as [CSV](nordic-institution-portals.csv)) and reconcile against the current national directory; do not guess URLs. A missing portal is unresolved, not evidence of no vacancies.
 2. Master's and comprehensive supervisor searches cover every inventoried relevant institution, not only famous universities. Check the programme catalogue or faculty/research directory and relevant units; use a documented not-applicable status for providers confirmed not to offer the requested level, field, or supervision route. Do not label unverified institutions as not applicable. Focused supervisor searches honor the agreed focused scope. Distinguish research-only collaborators from eligible PhD supervisors.
 3. PhD/postdoc searches use this inventory to seed and prioritize the institution ledger by topic and role eligibility across every selected country. They remain target-driven; verify the official active vacancy and all existing inclusion rules. Record not reached and incomplete/inaccessible institutions instead of claiming exhaustiveness after reaching the target. For PhD, confirm the doctoral awarding institution or documented partner; for postdoc, a research-focused employer need not itself award doctorates.
 4. Include additional relevant research institutes, academic hospitals, laboratories, industry partners and funders where the skill allows them. Track non-HEI employers separately. Do not count joint degrees/vacancies twice; use existing deduplication rules. Do not silently include countries or territories outside the selected scope.
-5. Each discovery skill bundles an identical copy of this inventory for independent installation. When maintaining the repository, update all four copies together; keep their contents identical.
+5. Each discovery skill bundles an identical copy of this inventory for independent installation. When maintaining the repository, update all four inventory copies and their linked portal directory/CSV together; keep their contents identical.
 
 ## Denmark
 
-The Danish directories distinguish professional bachelor's and short-cycle provision from research-based degrees. Do not treat business academies or maritime colleges as independent master's or doctoral providers. EK is the current combined business academy; treat its predecessor names as aliases, not separate current institutions. Arts and maritime training providers without a relevant recognized degree are not eligible as degree providers; do not infer degree status from duration alone. The Danish realm's Greenland and Faroe Islands have distinct higher-education systems and are not an automatic extension of this five-country edition.
+The Danish directories distinguish professional bachelor's and short-cycle provision from research-based degrees. Do not treat business academies or maritime colleges as independent master's or doctoral providers. EK is the current combined business academy; treat its predecessor names as aliases, not separate current institutions. EASV and Smart Academy now use Syddansk Erhvervsakademi (SEA); the [institution confirms](https://www.s-e-a.dk/nyheder/smart-academy-easv-bliver-til-sea) this is a name change, not a merger of legal entities. Arts and maritime training providers without a relevant recognized degree are not eligible as degree providers; do not infer degree status from duration alone. The Danish realm's Greenland and Faroe Islands have distinct higher-education systems and are not an automatic extension of this five-country edition.
 
 Official directory and verification sources:
 - [UFS recognized institutions (includes historical entries; reconcile current status)](https://ufsn.dk/english/education/the-higher-education-system/hei-list/)
@@ -68,7 +68,7 @@ Official directory and verification sources:
 - Business Academy Aarhus
 - Business Academy MidWest (Erhvervsakademi MidtVest)
 - Dania Academy
-- EA Business Academy SouthWest
+- Syddansk Erhvervsakademi (SEA; former EA Business Academy SouthWest/EASV)
 - EK Business Academy Copenhagen
 - IBA International Business Academy
 - Zealand Institute of Business and Technology
@@ -160,7 +160,7 @@ Official directory and verification sources:
 
 ## Norway
 
-NOKUT's January 2026 overview reports 49 institutions while its English named directory lists 48 entries (11 + 9 + 15 + 13). Do not invent the missing name or call national coverage complete based on this snapshot alone; check the current Norwegian-language accreditation/degree records and document any remaining discrepancy. Individual programme accreditation may be below degree level.
+Kristiania uses [Kristiania University of Applied Sciences](https://www.kristiania.no/en/news/kristiania-university-of-applied-sciences-our-new-english-name/) in English; treat the previous name as an alias. EDDA was formerly NSKI Høyskole. NOKUT's January 2026 overview reports 49 institutions while its English named directory lists 48 entries (11 + 9 + 15 + 13). Do not invent the missing name or call national coverage complete based on this snapshot alone; check the current Norwegian-language accreditation/degree records and document any remaining discrepancy. Individual programme accreditation may be below degree level.
 
 Official directory and verification sources:
 - [NOKUT institution directory](https://www.nokut.no/en/higher-education/higher-education-institutions/)
@@ -197,7 +197,7 @@ Official directory and verification sources:
 - Ansgar University College
 - Bergen School of Architecture
 - Fjellhaug International University College
-- Kristiania University College
+- Kristiania University of Applied Sciences (formerly Kristiania University College)
 - Lovisenberg Diaconal University College
 - NLA University College
 - Norwegian Defence University College
