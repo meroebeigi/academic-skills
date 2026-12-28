@@ -1,18 +1,16 @@
 # Nordic Academic Skills
 
-[![Main branch checks](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml/badge.svg?branch=main)](https://github.com/meroebeigi/academic-skills/actions/workflows/weekly-phd-tracker.yml)
-
 An AI-assisted academic application toolkit being specialized for the five Nordic countries: **Denmark, Sweden, Norway, Finland, and Iceland**. It supports research into master's programmes, PhD positions, academic supervisors and postdoctoral research appointments.
 
-This is the regional edition, developed from the general [`main` branch](https://github.com/meroebeigi/academic-skills/tree/main). It preserves the same skill names, folder structure, workflows and Python tools while Nordic-specific search sources, institutional rules and application requirements are adapted incrementally. All four discovery skills and workflows now search all five Nordic countries by default. When an applicant specifies fewer countries, only the requested Nordic subset is searched. Country-specific source and application-rule adaptations remain in development.
+This is the regional edition, developed from the general [`main` branch](https://github.com/meroebeigi/academic-skills/tree/main). It preserves the same skill names, folder structure and workflows while Nordic-specific search sources, institutional rules and application requirements are adapted incrementally. All four discovery skills and workflows now search all five Nordic countries by default. When an applicant specifies fewer countries, only the requested Nordic subset is searched. Country-specific source and application-rule adaptations remain in development.
 
 The project grew out of [Apply to Scandinavia](https://t.me/applytoscandinavian), where applicants frequently repeat the same research, verification, and application-preparation tasks. Academic Skills turns these tasks into reusable, evidence-based instructions for Codex, with human review at important decisions.
 
-[Skills](#skills) · [Search sources](#search-sources) · [Installation](#installation) · [Examples](#examples-and-demos) · [Development and validation](#development-status-and-validation)
+[Skills](#skills) · [Search sources](#search-sources) · [Installation](#installation) · [Example prompts](#copy-ready-prompts) · [Development and validation](#development-status-and-validation)
 
 ## How the project works
 
-Each standalone skill performs one clearly defined academic task. Workflows connect those skills when an applicant wants to complete multiple steps. Python tools handle deterministic operations such as comparing records, validating scores, and organizing exports where implemented.
+Each standalone skill performs one clearly defined academic task. Workflows connect those skills when an applicant wants to complete multiple steps. This repository contains portable instructions and reference assets, not an executable agent, bundled Python tools or a scheduler. Agent implementation, scripts, automated tests and demos are maintained separately.
 
 1. Define the applicant's target, evidence, and constraints.
 2. Search or assess using current, authoritative sources.
@@ -91,7 +89,7 @@ git clone --branch nordic-academic-skills --single-branch https://github.com/mer
 
 Copy the folder of each skill you want to use, including its `SKILL.md` and bundled resources, to your Codex skills directory. The usual locations are `~/.codex/skills/` on macOS and Linux and `%USERPROFILE%\.codex\skills\` on Windows. Use `CODEX_HOME/skills` if you configured a different home directory.
 
-Install only the skills relevant to your task. If you also install a workflow, install its companion skills. The individual skills can be used without the Python weekly tracker.
+Install only the skills relevant to your task. If you also install a workflow, install its companion skills. The individual skills and workflows do not require a separate Python repository; use the available host AI and file-processing tools.
 
 Use `$skill-name` in Codex and provide the requested materials privately. The skill describes the required inputs, outputs, and verification steps.
 
@@ -164,50 +162,16 @@ The four independent workflows connect validated standalone skills with private 
 
 See the [workflow index](workflows/README.md) and [private stage gates and handoff contract](workflows/HANDOFF.md). They preserve the original master CV, and no workflow sends messages or submits applications.
 
-### Python toolkit and repeated discovery
+### Repeated discovery
 
-Use the [academic discovery toolkit](tools/academic-discovery/README.md) for all four discovery types. AI-assisted research verifies source evidence; Python validates supplied JSON, normalizes duplicates, calculates documented PhD/postdoc scores, exports Excel/CSV, and compares snapshots. It does not scrape websites or independently verify evidence.
-
-```sh
-python -m pip install -r tools/academic-discovery/requirements.txt
-python tools/academic-discovery/discovery.py validate tools/academic-discovery/fixtures/phd.json
-python tools/academic-discovery/discovery.py normalize tools/academic-discovery/fixtures/phd.json --out /tmp/normalized-phd.json
-python tools/academic-discovery/discovery.py export /tmp/normalized-phd.json --out /tmp/phd.xlsx
-```
-
-For recurring searches, keep the same confirmed brief, dated outputs, applicant notes and last successful snapshot in a private persistent directory. Use the toolkit's compare command and preserve the last successful baseline if a run is incomplete; absence from the new search does not establish closure. Schedule only when requested. See the [toolkit documentation](tools/academic-discovery/README.md) for schema, compare and score commands.
-
-The [original weekly PhD Excel tracker](tools/weekly-phd-vacancy-tracker/README.md) remains available for its documented `Vacancies` workbook contract and existing demonstrations. It is not the same input schema as the new JSON tracker.
-
-## Examples and demos
-
-The [demo folder](demo/README.md) contains worked examples of programme discovery, supervisor shortlisting, outreach drafts, CV tailoring, motivation letters, and the weekly tracker. Demonstration applicant data and vacancy fixtures are fictional and are not current verified opportunities.
-
-- [Master's programme workbook](demo/masters-finland.xlsx)
-- [Supervisor shortlist](demo/supervisor-shortlist.xlsx)
-- [Supervisor outreach drafts](demo/outreach-drafts.docx)
-- [Academic position shortlist](demo/position-shortlist.xlsx)
-- [Motivation letter](demo/motivation-letter.docx)
-- [Tailored academic CV](demo/tailored-alex-morgan-cv.pdf)
-- [Weekly vacancy tracking demonstration](demo/weekly-phd-results/README.md)
+When requested, keep the same confirmed brief, dated outputs, applicant notes and last successful search snapshot in private persistent storage. Compare records using stable IDs and original source evidence. Preserve the last successful baseline if a run is incomplete; absence from the new search does not establish closure. Schedule only when requested and supported by the host agent. See [the workflow handoff](workflows/HANDOFF.md).
 
 ## Development status and validation
 
-- Seven standalone skills, with modular instructions, detailed evidence and output references.
+- Seven standalone skills, with modular instructions, evidence and output references.
 - Four independent workflows with private selection, application document and review gates.
-- Shared deterministic Python toolkit for validation, scoring, normalization, exports and comparisons across four discovery types; legacy PhD tracker preserved.
-- Offline fixtures are explicitly fictional. The [dated live smoke test notes](demo/live-smoke-2026-12-26.md) demonstrate limited public-source verification and are not current opportunity lists or personal recommendations.
-
-Run the offline checks from the repository root:
-
-```sh
-python -m pip install -r tools/weekly-phd-vacancy-tracker/requirements.txt "pypdf>=5,<7"
-python -m unittest discover -s tests -v
-python -m unittest discover -s skills/discovery/find-phd-positions/tests -v
-python skills/discovery/find-postdoc-positions/scripts/test_score_candidates.py
-(cd tools/academic-discovery && python -m unittest discover -s tests -v)
-(cd tools/weekly-phd-vacancy-tracker && python -m unittest -v)
-```
+- Skill-specific scoring rules and data contracts remain in Markdown references; the separate agent development repository contains the Python implementations, automated tests and worked demonstrations.
+- Verify instructions, references and output quality using supplied evidence; distinguish live public-source research from any illustrative example.
 
 ## Repository structure
 
@@ -217,16 +181,12 @@ academic-skills/
 │   ├── discovery/
 │   ├── applications/
 │   └── outreach/
-├── workflows/   # Multi-skill processes
-├── tools/       # Shared Python tools
-├── tests/       # Offline validation
-├── demo/        # Example inputs and deliverables
-└── .github/     # Existing GitHub Actions
+└── workflows/   # Multi-skill processes
 ```
 
-Each skill has a `SKILL.md` with a clear name and description. Keep core instructions focused, use `references/` for detailed criteria and schemas, `assets/` for reusable templates, and `scripts/` for deterministic, tested operations when needed.
+Each skill has a `SKILL.md` with a clear name and description. Keep core instructions focused, use `references/` for detailed criteria and schemas, `assets/` for reusable templates.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing the collection. Run the documented tests and inspect references, output usability and partial-run behavior before publishing changes.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing the collection. Inspect relative references, output usability, scoring rules and partial-run behavior before publishing changes.
 
 ## About the project
 

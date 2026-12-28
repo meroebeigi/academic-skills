@@ -34,7 +34,7 @@ Deduplicate by institution-scoped official vacancy ID, then canonical official U
 
 Read [assessment and scoring methodology](references/scoring-methodology.md). Check explicit mandatory requirements separately from match scoring. Compare official requirements against candidate evidence, distinguishing direct alignment, transferable experience, confirmed gaps and unknowns.
 
-Use the existing deterministic scoring helper, [score_candidates.py](scripts/score_candidates.py), when available. It calculates weighted fit and evidence coverage from AI-assessed evidence; it does not invent qualifications or decide eligibility. Preserve the agreed weights, minimum coverage and threshold. Do not treat GPA as a score component; check any explicitly mandatory GPA rule independently.
+Calculate weighted fit and evidence coverage from AI-assessed evidence using the formula in [scoring methodology](references/scoring-methodology.md). Use deterministic calculation tools when available; the standalone skill requires no bundled Python script. Calculation does not invent qualifications or decide eligibility. Preserve the agreed weights, minimum coverage and threshold. Do not treat GPA as a score component; check any explicitly mandatory GPA rule independently.
 
 Do not recommend a candidate who demonstrably fails a mandatory criterion. Flag unresolved mandatory criteria, withhold definitive fit scores below the minimum evidence coverage, and keep provisional assessments distinguishable from definitive qualifying scores. Exclude definitive scores below 60 from the workbook's reported matches; retain the reason in the private working record.
 

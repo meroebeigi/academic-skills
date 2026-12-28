@@ -36,7 +36,7 @@ Use institution-scoped vacancy ID, canonical official URL, then normalized title
 
 Read [assessment and scoring methodology](references/scoring-methodology.md). Check mandatory requirements independently, including doctoral award timing, mobility and years-since-PhD limits, citizenship/funding restrictions and role-specific requirements only where officially required. Keep unknown evidence distinct from confirmed failure. Do not assume a work authorization or mobility exemption.
 
-Use the bundled [score_candidates.py](scripts/score_candidates.py) to calculate the evidence-based weighted score: research alignment 30%, technical methods 25%, research outputs and independence 25%, doctoral background 10%, other role requirements 10%. Minimum fit is 60; minimum evidence coverage for a definitive score is 80. The script does not judge candidate eligibility. Separate provisional assessments and eligibility-unconfirmed from definitive qualifying eligible recommendations. Never recommend when a mandatory rule is demonstrably unmet.
+Calculate the evidence-based weighted score using [scoring methodology](references/scoring-methodology.md) and available calculation tools: research alignment 30%, technical methods 25%, research outputs and independence 25%, doctoral background 10%, other role requirements 10%. Minimum fit is 60; minimum evidence coverage for a definitive score is 80. The calculation does not judge candidate eligibility; no bundled script is required. Separate provisional assessments and eligibility-unconfirmed from definitive qualifying eligible recommendations. Never recommend when a mandatory rule is demonstrably unmet.
 
 ## 4. Extract employment, funding and application details
 

@@ -8,4 +8,4 @@ For changes, review realistic inputs, missing-evidence cases, expected output, a
 
 Update the README catalog when adding, removing, or renaming a skill. Keep personal documents, credentials, generated application artifacts, and private contact lists out of commits.
 
-For the shared discovery toolkit, keep the normalized snapshot schema and CLI backward compatible where practical. Validate duplicate conflicts and partial-run baseline protection. Run the documented offline suite and distinguish dated live public-source smoke tests from fictional regression fixtures.
+Keep scoring rubrics, evidence rules, examples in instructions, and handoff contracts portable. Implementation code, automated tests and full demonstrations belong in the separate private agent development repository; coordinate changes deliberately when they affect both editions.

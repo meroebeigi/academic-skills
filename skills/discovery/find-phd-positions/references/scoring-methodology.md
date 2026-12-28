@@ -44,7 +44,7 @@ Record why each value was chosen; do not guess missing qualifications or use abs
 
 ## Deterministic calculation
 
-The category weights total 100. Use the existing scoring helper when available.
+The category weights total 100. Apply the formula below and cross-check calculations with a calculator or other available deterministic tool when possible.
 
 - Evidence coverage = sum of weights for categories with known alignment values.
 - Weighted alignment = sum of category weight × alignment for known categories.
