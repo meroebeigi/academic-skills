@@ -10,10 +10,6 @@ private/
 *.xlsx
 *.csv
 *.zip
-__pycache__/
 .DS_Store
 Thumbs.db
-!demo/masters-finland.xlsx
-!demo/motivation-letter.docx
-!demo/outreach-drafts.docx
 *.inspect.ndjson
