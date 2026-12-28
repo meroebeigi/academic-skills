@@ -22,7 +22,7 @@ Read [evidence intake and academic targeting](references/evidence-and-targeting.
 
 For tailoring, confirm the official target, institution, role or programme level, and the actual application instructions. Retrieve the official page when a link is supplied; if inaccessible, request its text and disclose the verification limitation. Do not infer laboratory activities, methods, supervisor interests, eligibility or funding from memory.
 
-Extract mandatory requirements, preferred qualifications, research themes, methods, expected outputs, and submission constraints. Map important criteria to direct evidence, transferable preparation, applicant-stated future interests, confirmed gaps, or unknowns. Keep eligibility separate from writing quality and do not invent a numerical fit score.
+Before target-specific rewriting, apply [application assistance rules](references/application-assistance.md); if drafting is restricted, switch to permitted support and identify required declarations. Extract mandatory requirements, preferred qualifications, research themes, methods, expected outputs, and submission constraints. Map important criteria to direct evidence, transferable preparation, applicant-stated future interests, confirmed gaps, or unknowns. Keep eligibility separate from writing quality and do not invent a numerical fit score.
 
 Adapt emphasis to the opportunity:
 - **Master's:** degree foundation, relevant modules and coursework, thesis or capstone, projects, methods exposure and learning readiness.

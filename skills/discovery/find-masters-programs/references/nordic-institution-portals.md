@@ -1,6 +1,6 @@
 # Nordic official institution websites and vacancy portals
 
-Research snapshot: 2026-12-27. This companion to [the named Nordic institution inventory](nordic-institutions.md) records 183 institution entries. The institution website is an official domain or institution-specific landing page identified from a national directory or institutional content; a root domain may be normalized from a confirmed institutional page. A row is not a guarantee of current vacancies, degree-awarding authority, or site uptime. Search-result evidence and official navigation were checked; this is not an exhaustive live HTTP test of all links or each vacancy.
+Research snapshot: 2026-12-27; two archive routes updated 2026-12-28. This companion to [the named Nordic institution inventory](nordic-institutions.md) records 183 institution entries. The institution website is an official domain or institution-specific landing page identified from a national directory or institutional content; a root domain may be normalized from a confirmed institutional page. A row is not a guarantee of current vacancies, degree-awarding authority, or site uptime. Search-result evidence and official navigation were checked; this is not an exhaustive live HTTP test of all links or each vacancy.
 
 The [structured CSV](nordic-institution-portals.csv) contains the same rows plus institution category, official directory source, route evidence URL, search query, aliases, and check date. Both reference files must remain synchronized across the four standalone skills.
 
@@ -12,12 +12,14 @@ The [structured CSV](nordic-institution-portals.csv) contains the same rows plus
 | `employer_portal` | Employer recruitment portal | 23 |
 | `careers` | Official careers entry | 21 |
 | `shared_employer_careers` | Shared employer recruitment | 4 |
-| `unresolved` | No stable portal verified | 18 |
+| `news_archive` | Official news archive including job adverts | 2 |
+| `unresolved` | No stable portal verified | 16 |
 
 - `listing`: identified institution-domain page explicitly listing staff vacancies or linking to the current list.
 - `employer_portal`: branded recruitment site, institution-linked employer ATS, or employer-specific recruitment-platform filter. Preserve employer and validator parameters; confirm employer identity and authoritative posting in each search.
 - `careers`: official careers/employment entry point; follow its current staff-vacancy link or named employer system. This is not a claim that the page itself lists jobs.
 - `shared_employer_careers`: an official parent/system recruitment page; filter to the named unit and distinguish the actual employing or degree-awarding institution.
+- `news_archive`: official archived employer announcements that include dated job advertisements; check each original advertisement and application status, not merely the archive entry.
 - `unresolved`: official site identified, but no stable public vacancy portal verified. Blank vacancy URL is deliberate. Search the official domain, staff/HR pages and recent institutional news with the fallback query; use appropriate employer platforms as discovery leads. Record the route as unresolved/incomplete if still inaccessible or unconfirmed, not zero vacancies.
 
 ## How to use this directory
@@ -127,9 +129,9 @@ These supplementary links are not substitutes for original authoritative vacancy
 | Stockholm University of the Arts | [www.skh.se](https://www.skh.se) | [Open route](https://web103.reachmee.com/ext/I012/2963/main?lang=UK&site=18&validator=10e90b2f3083bcc0e275c58c26d25c91) | `employer_portal` | Linked from official SKH careers page. Preserve validator; older ATS links may still be indexed. |
 | ALT – Akademi för Ledarskap och Teologi (former Örebro School of Theology) | [altutbildning.se](https://altutbildning.se) | — | `unresolved` | Search own news and employer notices; supporting church vacancy notices may be leads only. |
 | Brunnsvik Folk High School (recognized higher education diploma in music; verify current scope) | [brunnsvik.se](https://brunnsvik.se) | — | `unresolved` | Use official-domain search; stable portal unconfirmed. |
-| Erica Foundation | [ericastiftelsen.se](https://ericastiftelsen.se) | — | `unresolved` | Use official-domain search; stable portal unconfirmed. |
+| Erica Foundation | [ericastiftelsen.se](https://ericastiftelsen.se) | [News/job archive](https://ericastiftelsen.se/nyhetskategori/jobb/) | `news_archive` | Official job news category includes dated historical postings; verify any actual open role. |
 | Evidens AB | [www.evidens4u.se](https://www.evidens4u.se) | — | `unresolved` | UHR links this domain; no stable public vacancy page verified. |
-| Gammelkroppa School of Forestry | [gammelkroppa.se](https://gammelkroppa.se) | — | `unresolved` | Use official-domain search; stable portal unconfirmed. |
+| Gammelkroppa School of Forestry | [gammelkroppa.se](https://gammelkroppa.se) | [News/job archive](https://gammelkroppa.se/nyheter/) | `news_archive` | Official news archive explicitly includes vacancies; archived ads are not necessarily open. |
 | Johannelund School of Theology (Johannelund Theological Seminary) | [www.johannelund.nu](https://www.johannelund.nu) | [Open route](https://www.johannelund.nu/lediga-tjanster/) | `listing` |  |
 | Marie Cederschiöld University | [www.mchs.se](https://www.mchs.se) | [Open route](https://mchs.varbi.com/en/) | `employer_portal` | Employer-branded listing; institutional careers navigation. |
 | Newman Institute | [newman.se](https://newman.se) | [Open route](https://newman.se/om-oss/lediga-tjanster-2/) | `listing` |  |

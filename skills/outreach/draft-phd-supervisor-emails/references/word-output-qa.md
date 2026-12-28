@@ -33,3 +33,12 @@ Before delivery:
 For large lists or interrupted sessions, save a structured checkpoint with row statuses, verified facts and sources, drafts, and the next unprocessed researcher. Deliver a clearly labelled partial Word document if needed, noting remaining rows. Do not claim all rows are complete while work remains.
 
 Finish with a brief chat summary stating draft and skipped/blocked counts and a download link. Drafting does not authorize sending messages, scheduling follow-ups, contacting professors, submitting applications, or uploading documents.
+
+## Acceptance scenarios (illustrative)
+
+- Duplicate researcher rows: produce one draft with all original row references.
+- Verified professor but no verified address: draft and flag missing address, never guess.
+- Retired or unverified appointment; no specific research connection: skip and give the reason.
+- Professor replied or already received follow-up: no unanswered-email follow-up.
+- No sent history: mark the prospective follow-up conditional; never contact or schedule.
+- Missing main inquiry/signature: request essential information; do not fabricate it.

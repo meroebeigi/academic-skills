@@ -20,7 +20,7 @@ Record the agreed scope and mode. Never silently relax hard filters or broaden t
 
 ## 2. Discover, verify and deduplicate
 
-Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Seed institution/source ledgers from the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories; search relevant topics, related disciplines and techniques. Include research-focused non-university employers separately.
+Read [search sources and verification rules](references/search-sources.md). Use live web research through applicable discovery platforms and official vacancy pages covering all selected countries. Seed institution/source ledgers from the named [Nordic institution inventory](references/nordic-institutions.md) and current official directories; search relevant topics, related disciplines and techniques in English and relevant local languages; report in English. Include research-focused non-university employers separately.
 
 Read the bundled [official institution and vacancy portal directory](references/nordic-institution-portals.md) before live discovery. Use confirmed employer-specific routes, resolve redirects and missing routes via official sites, and verify every counted vacancy on its current official advertisement.
 
@@ -30,7 +30,7 @@ Count only distinct, relevant, currently open official vacancies:
 
 Exclude PhD student positions, generic admissions, teaching-only jobs, professional/industrial roles without a primary research purpose, roles where a master's degree alone qualifies, unsolicited expression-of-interest listings without a specific open appointment, and expired vacancies. Do not treat general funding schemes as verified employment. Where evidence is incomplete, record unverified leads separately.
 
-Use institution-scoped vacancy ID, canonical official URL, then normalized title + institution with manual collision review. Apply the agreed total stopping target before candidate fit scoring. Return fewer when justified by the search ledger; never invent results.
+Use institution-scoped vacancy ID, canonical official URL, then normalized title + institution with manual collision review. Apply the agreed total stopping target before candidate fit scoring, unlike the PhD finder. Investigate every selected country and applicable approved platform, finish the current search batch, and report any remaining source coverage. Return fewer when justified by the search ledger; never invent results.
 
 ## 3. Assess eligibility and fit only when requested
 
@@ -50,6 +50,6 @@ Follow [reporting and output schema](references/output-schema.md). Record stable
 
 Deliver English Excel workbook and one CSV per relevant data sheet, sorted by verified eligible definitive fit and earliest deadline when assessed, otherwise by deadline. Flag deadlines within 3, 7, 14 and 30 days independently of fit. Preserve applicant-edited application status, submission dates and notes in repeat searches. Classify new, unchanged, updated and no-longer-verified records; verify closure before stating it and do not replace a successful baseline with partial results.
 
-Before delivery verify official application route and open status, eligibility, scoring, deduplication, compensation facts, coverage totals, workbook and CSV usability. Report blockers and offer explicitly partial verified results and a checkpoint when completion is unavailable.
+Read [validation and acceptance checks](references/validation.md). Before delivery verify official application route and open status, eligibility, scoring, deduplication, compensation facts, coverage totals, workbook and CSV usability. Report blockers and offer explicitly partial verified results and a checkpoint when completion is unavailable.
 
 Stop after discovery and assessment. Do not draft emails, tailor a CV, send outreach, upload candidate data externally or submit applications.

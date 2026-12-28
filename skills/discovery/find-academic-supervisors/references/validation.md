@@ -12,3 +12,12 @@ Before delivery, reopen the saved workbook through available workbook tooling an
 Keep the final chat response to a brief completion or partial-progress summary and the workbook download link. Do not reproduce the shortlist or top matches in chat.
 
 Exclude outreach drafting from this skill. Do not contact researchers, submit applications, or upload the CV. Do not promise admission, supervision, funding, or a response.
+
+## Acceptance scenarios (illustrative)
+
+- No CV: rank topic alignment only; do not imply personal fit or admission likelihood.
+- Comprehensive search reaches 50 researchers early: finish recognized university coverage before ranking; shortlist up to 50 per country.
+- Focused search: inspect all initially recorded relevant units; report limitations.
+- Researcher has two affiliations or repeated publication records: deduplicate by identity, retain verified affiliations and country mapping.
+- Emeritus or unverifiable active appointment: exclude; recent publications alone do not prove an active appointment.
+- Strong topical match with no evidence of funding/recruitment: retain unless hard filters exclude, explicitly mark both unknown.

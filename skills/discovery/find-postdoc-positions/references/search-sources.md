@@ -20,7 +20,7 @@ Consult [official institution websites and vacancy portals](nordic-institution-p
 1. Confirm the effective Nordic country list (all five unless the user selects fewer), research field, hard restrictions and target (50 total unless changed). Search every selected country rather than prioritizing a single country without instruction.
 2. Combine research topic, methodologies and related disciplines with postdoc, postdoctoral fellow/researcher/associate, research fellow, research scientist, and equivalent local titles. Use relevant local-language terms when useful; report in English. A role title alone never determines eligibility or relevance.
 3. Record source and institution coverage, specific queries/filters, date/time, results and unresolved leads. Check hosts' official vacancy pages, including project partner/funder pages where relevant.
-4. Verify counted postings; apply hard-filter rules; deduplicate. A target-driven search need not cover every institution; stop at agreed verified count, or document why fewer remain and what was not checked.
+4. Verify counted postings; apply hard-filter rules; deduplicate. A target-driven search need not cover every institution. Count verified relevant appointments before candidate scoring; after the target, finish the current batch, investigate every selected country and applicable approved platform, then report coverage and any shortfall.
 5. Recheck original open status and deadlines before final delivery.
 
 ## Inclusion and official evidence
@@ -32,3 +32,5 @@ Verify current status via a published future deadline or explicit current rollin
 Deduplicate in order: institution-scoped official vacancy ID; canonical official URL stripping only non-identifying tracking; normalized title + institution with manual role/research/contract collision review. Keep alternate URLs and reason. Joint adverts for one role count once; distinct roles with the same title remain distinct.
 
 Coverage statuses: **Searched with verified matches**, **Searched with no verified match**, **Incomplete/inaccessible**, **Not reached**, and **Not applicable**. Explain each status, distinguish blocked queries from zero verified matches, and never describe target-driven search as exhaustive without complete ledger evidence. Record the next investigation step for partial results.
+
+Consult [Nordic non-university research employers](nordic-research-institutes.md) and [funding sources](nordic-funding-sources.md) to expand topical coverage. Verify actual official vacancies, appointments or supervision/funding evidence; do not treat a general funding scheme as an open vacancy.

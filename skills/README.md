@@ -11,6 +11,10 @@ All four discovery skills support search-only mode; personalized fit and eligibi
 - [Find PhD positions](discovery/find-phd-positions/SKILL.md) — advertised projects, researcher vacancies and open doctoral cohort calls; target 50 verified relevant vacancies (search-only) or 50 eligible qualifying candidate matches (assessment).
 - [Find postdoc positions](discovery/find-postdoc-positions/SKILL.md)
 
+## PhD discovery contract
+
+The target is 50 verified relevant vacancies in search-only mode or 50 qualifying candidate matches in assessment mode (eligibility supported, fit ≥60%, evidence coverage ≥80%). Include funded and self-funded advertised PhD projects and doctoral cohort calls; unknown funding is allowed unless the applicant requires confirmed funding. Search selected countries and applicable sources in English and relevant local languages; return all qualifying results from the completed batch, even above target. The detailed Excel workbook and CSVs contain qualifying current matches only in assessment mode; excluded assessments are summarized by count/reason in coverage. See the [acceptance checks](discovery/find-phd-positions/references/validation.md).
+
 ## Applications
 
 - [Create and tailor an academic CV](applications/tailor-resume/SKILL.md), with an editable LaTeX template, class file, and PDF preview.
@@ -36,7 +40,7 @@ Use the skill's search-only mode if you do not want personal eligibility or fit 
 
 All four discovery skills use a named [Nordic higher education institution inventory](discovery/find-phd-positions/references/nordic-institutions.md), organized by country and institution category. It includes universities, university colleges, universities of applied sciences, specialist and professional providers, with official national directories for updates. Every skill carries an identical copy so it remains independently usable. Master’s and comprehensive supervisor searches account for every relevant institution; target-driven PhD/postdoc searches retain the agreed stopping rules and disclose unsearched institutions. Named inclusion does not establish degree authority, vacancy status or personal eligibility.
 
-The [official institution website and vacancy portal directory](discovery/find-phd-positions/references/nordic-institution-portals.md) provides 183 named website entry points, 165 identified recruitment routes, and 18 entries whose stable portal is unresolved. The matching [CSV](discovery/find-phd-positions/references/nordic-institution-portals.csv) supplies structured source, route type, date and fallback-query fields for future automation. It is an evidence-based routing snapshot, not an assertion that every link is accessible or a current vacancy exists; verify the original employer posting.
+The [official institution website and vacancy portal directory](discovery/find-phd-positions/references/nordic-institution-portals.md) provides 183 named website entry points, 167 identified recruitment routes (including two official news/job archives), and 16 entries whose stable portal is unresolved. The matching [CSV](discovery/find-phd-positions/references/nordic-institution-portals.csv) supplies structured source, route type, date and fallback-query fields for future automation. It is an evidence-based routing snapshot, not an assertion that every link is accessible or a current vacancy exists; verify the original employer posting.
 
 The regional search scope is Denmark, Sweden, Norway, Finland and Iceland. All five are included by default; users may narrow the search to any subset. Use the general main branch for countries outside this region. The inherited search sources below remain available during the initial branch setup. We will adapt each discovery skill to use appropriate official national and institutional sources for the selected Nordic countries, while preserving the original evidence and verification requirements. Consult the individual skill instructions for the current implementation status.
 
@@ -51,6 +55,8 @@ The regional search scope is Denmark, Sweden, Norway, Finland and Iceland. All f
 Use aggregators for discovery, then verify vacancies, requirements, funding, deadlines, and appointments against their official authoritative sources. Record inaccessible sources and coverage limits. Do not equate an inaccessible source with zero opportunities.
 
 See the postdoc skill's [scoring methodology](discovery/find-postdoc-positions/references/scoring-methodology.md) and [output schema](discovery/find-postdoc-positions/references/output-schema.md). See the PhD skill's [approved search sources](discovery/find-phd-positions/references/search-sources.md), [scoring methodology](discovery/find-phd-positions/references/scoring-methodology.md), and [output schema](discovery/find-phd-positions/references/output-schema.md) for its current rules.
+
+Additional Nordic references: [admissions and requirements](discovery/find-masters-programs/references/nordic-admission-portals.md), [funding routes](discovery/find-masters-programs/references/nordic-funding-sources.md), and [non-university research employers](discovery/find-phd-positions/references/nordic-research-institutes.md). These are starting routes, not exhaustive non-university directories or a live opportunity list.
 
 ## Evidence and privacy principles
 

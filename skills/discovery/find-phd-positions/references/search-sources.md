@@ -70,3 +70,5 @@ For each source and institution record one of:
 - **Not applicable:** source/institution does not cover selected countries, discipline or vacancy type; record evidence.
 
 Record discovered leads, unique verified relevant vacancies, duplicate discoveries, exclusion reasons, qualifying results and any next sources or institutional units. Deliver aggregate counts and coverage/source-level evidence only for nonqualifying or unverified records; retain their individual identifiers, URLs and assessment decisions in private working records. Do not count private rejected assessments as matches. Keep target attainment, actual geographic/platform investigation, limitations, and full/exhaustive institutional coverage separate in the summary.
+
+Consult [Nordic non-university research employers](nordic-research-institutes.md) and [funding sources](nordic-funding-sources.md) to expand topical coverage. Verify actual official vacancies, appointments or supervision/funding evidence; do not treat a general funding scheme as an open vacancy.

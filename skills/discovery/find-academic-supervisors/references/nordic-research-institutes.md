@@ -1,0 +1,13 @@
+# Nordic non-university research employer routes
+
+Reviewed 2026-12-28. These are verified starting routes beyond the named higher-education inventory, **not an exhaustive list of employers or currently open positions**. Expand by subject using national directories, hospital research centres, museums, government laboratories, university partners and relevant industrial research employers.
+
+| Country | Official starting source | Use |
+| --- | --- | --- |
+| Denmark | [Danish agency GTS overview](https://ufsn.dk/english/research-and-innovation/framework-for-research-and-innovation/technological-services-and-knowledge-based-networks/the-danish-gts-institutes/), [GTS institute directory](https://gts-net.dk/english/the-gts-institutes/) | Identify approved research and technology organizations; follow individual official career and research-group pages. |
+| Sweden | [RISE vacancies](https://www.ri.se/en/about-rise/work-with-us/open-job-positions), [Swedish Research Council research opportunities](https://www.vr.se/english/research-opportunities-in-sweden.html) | Applied research roles and other research infrastructure leads; verify each role and doctorate requirement. |
+| Norway | [Research Council institute sector](https://www.forskningsradet.no/en/research-policy-strategy/institute-sector/), [named research institute list](https://www.forskningsradet.no/forskningspolitikk-strategi/instituttsektoren/basisfinansiering-forskningsinstitutt/grunnbevilgning/) | Identify institutes by field, follow individual employer portals and researcher directories. This roster covers institutions within the cited funding scheme, not all employers. |
+| Finland | [Research.fi research system](https://research.fi/en/science-innovation-policy/research-innovation-system), [VTT careers](https://www.vttresearch.com/en/careers/come-and-build-future-vtt) | Find state and other research organizations, and VTT employer routes. |
+| Iceland | [Marine and Freshwater Research Institute vacancies](https://www.hafogvatn.is/en/about/vacancies/general-application), [Matís research institute](https://matis.is/en/) | MFRI links to government employment listings; Matís official site is a discovery starting point, not verified vacancy listing. |
+
+Keep a separate non-HEI ledger with organization, country, field, official domain, actual recruitment/faculty source and outcome. For doctoral roles and prospective supervisors verify a participating degree-awarding institution and formal supervision arrangement if relevant. Never assume a research grant is a vacancy, an employer is degree-awarding, or a researcher has current student funding.

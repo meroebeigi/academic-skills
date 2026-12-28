@@ -55,3 +55,5 @@ Use these coverage statuses: Not started; In progress; Searched with matches; Se
 In comprehensive mode, account for every inventoried institution and search all applicable institutions before finalizing ranking, even if the requested number has already been found. Complete the identified relevant research-institute checks as well. In focused mode, apply the agreed stopping rule and disclose the narrower coverage.
 
 Use aggregators for discovery only. Verify substantive claims using original institutional, laboratory, publisher, publication, or repository sources.
+
+Consult [Nordic non-university research employers](nordic-research-institutes.md) and [funding sources](nordic-funding-sources.md) to expand topical coverage. Verify actual official vacancies, appointments or supervision/funding evidence; do not treat a general funding scheme as an open vacancy.
