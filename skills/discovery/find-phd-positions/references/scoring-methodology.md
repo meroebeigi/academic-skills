@@ -4,7 +4,7 @@
 
 Evaluate fit against the advertised project and published criteria using supplied candidate evidence. The score measures documented alignment, not an admission probability. Keep mandatory eligibility, match score and evidence coverage independent.
 
-When no candidate evidence is supplied, perform vacancy discovery only. Do not assign personalized eligibility or match scores based on a research-interest list.
+When candidate assessment is requested, require a readable CV or structured academic profile, confirm any proposed research fields, and request transcripts, GPA/grading scale, language results and additional evidence only when a specific criterion requires them. Use supplied evidence; no candidate-only fields or personal scores in search-only mode. Do not assign personalized eligibility or match scores from research interests alone.
 
 ## Mandatory eligibility
 
@@ -55,11 +55,16 @@ Use 80% evidence coverage as the minimum for a definitive score. Below 80%, with
 
 Example: research 0.8, academic 1.0, technical 0.5, experience 0.7 and other unknown yield 90% coverage and a definitive fit score of 77.22. The score does not establish eligibility.
 
-## Recommendation rules
+## Recommendation rules and qualifying target
 
-- A definitive score of 60 or above meets the fit threshold; it may be recommended only if all mandatory requirements and hard filters are supported.
-- A definitive score below 60 is below threshold and is excluded from reported matches. Preserve the exclusion reason in the private working record.
-- A provisional assessment remains separate from definitive recommendations, regardless of its numerical value.
-- An unresolved mandatory requirement remains an explicit eligibility limitation even when fit is high.
-- An eligibility failure overrides every score.
+A current candidate-assessed vacancy counts as one qualifying match only when all of the following hold: unique official active vacancy, relevant research, confirmed hard filters, overall **eligible** (all applicable mandatory requirements supported), **definitive fit score ≥ 60**, and **evidence coverage ≥ 80**. Both the score and coverage are assessed separately; the qualifying threshold uses the score calculated and rounded as specified above.
+
+- A confirmed mandatory failure overrides all scores and is classified ineligible.
+- Unknown applicable mandatory eligibility remains eligibility-unconfirmed even if a definitive score meets the fit threshold.
+- Coverage below 80% with confirmed eligibility is provisional; report a provisional value privately if calculable, not a definitive match.
+- A definitive score below 60 with confirmed eligibility is below threshold.
+- All of these unsuccessful candidate assessments are kept in private working records, not in any delivered workbook/CSV individual rows. Aggregate exclusion counts and reason categories are included in coverage and summary only. Do not invent qualifications or silently change the fit or evidence thresholds to reach 50.
+- For candidate assessment, continue to the requested count of distinct verified eligible qualifying matches across selected countries (default 50), not merely 50 discovered relevant advertisements. Search-only never computes personal scores; it counts verified relevant opportunities meeting discovery filters.
 - Never describe fit as a probability of admission, interview, funding or selection. Do not rank missing evidence as demonstrated alignment.
+
+For reconciliation, classify each distinct verified relevant candidate-assessed record into exactly one primary outcome using precedence: confirmed ineligible; eligibility-unconfirmed; eligible but provisional/insufficient evidence; eligible definitive below threshold; eligible definitive qualifying. Preserve separate eligibility, fit and coverage values and all reason categories privately. Unverified leads, duplicate discoveries and vacancies failing discovery/open-status requirements are tracked outside the distinct verified relevant count.

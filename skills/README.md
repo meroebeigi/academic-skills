@@ -6,7 +6,7 @@ All four discovery skills support search-only mode; personalized fit and eligibi
 
 - [Find master's programmes](discovery/find-masters-programs/SKILL.md)
 - [Find academic supervisors](discovery/find-academic-supervisors/SKILL.md)
-- [Find PhD positions](discovery/find-phd-positions/SKILL.md)
+- [Find PhD positions](discovery/find-phd-positions/SKILL.md) — advertised projects, researcher vacancies and open doctoral cohort calls; target 50 verified relevant vacancies (search-only) or 50 eligible qualifying candidate matches (assessment).
 - [Find postdoc positions](discovery/find-postdoc-positions/SKILL.md)
 
 ## Applications
@@ -86,7 +86,7 @@ Use $find-academic-supervisors with my CV. Find up to [number] potential PhD sup
 ### Find PhD positions
 
 ```text
-Use $find-phd-positions to search for advertised, active PhD projects in [European countries] on [research topics and methods]. My hard filters are [funding, location, start date, other requirements]. Use [stopping point or default]. Verify the official vacancy pages, deadlines, funding and requirements. Deduplicate results and report search coverage. If I supply my CV, assess eligibility, fit and evidence coverage separately. Deliver the relevant Excel and CSV outputs without contacting anyone or tailoring my CV.
+Use $find-phd-positions to search for advertised, active doctoral projects, PhD researcher positions and open doctoral cohort calls in [European countries] on [confirmed research topics and methods]. If these interests are inferred from my CV, propose them and ask me to confirm first. My hard filters are [funding, location, start date, other requirements or none]. Use [search-only without a CV / candidate assessment with my supplied CV or academic profile]. Default to 50 verified relevant vacancies in search-only mode, or 50 verified eligible qualifying matches in assessment mode. Verify official vacancies, deadlines, funding and requirements using English and relevant local-language searches. Finish the current batch, retain all qualifying results, or report a justified shortfall. Provide the English Excel and CSV results, aggregate exclusion counts and coverage, without contacting anyone or tailoring my CV.
 ```
 
 ### Find postdoc positions
