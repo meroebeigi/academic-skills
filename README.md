@@ -25,6 +25,17 @@ This is the general edition. Choose countries supported by each discovery skill 
 
 Discovery has two modes: search-only (no CV required) and candidate assessment (evidence required). The PhD finder targets 50 verified relevant vacancies in search-only mode or 50 eligible qualifying matches in assessment mode; it includes qualifying results beyond the target and reports justified shortfalls. A skill never needs to run the full workflow.
 
+## Search targets
+
+| Discovery | Default |
+| --- | --- |
+| PhD | 50 verified relevant vacancies (search-only) or 50 qualifying eligible matches (assessment) |
+| Postdoc | 50 verified relevant appointments before assessment |
+| Master's | Approx. 50 relevant programmes, search every recognized university |
+| Supervisors | Up to 50 researchers per country, comprehensive by default |
+
+For PhD, finish the batch and include all qualifying matches found, even above target. Search all selected countries; document limits and shortfalls.
+
 ## Workflows
 
 | Workflow | What happens |
@@ -40,7 +51,7 @@ Discovery has two modes: search-only (no CV required) and candidate assessment (
 
 ```sh
 git clone https://github.com/meroebeigi/academic-skills.git
-````
+```
 
 2. Choose a skill above. Provide the full skill folder (including references and assets) to a compatible AI environment using its supported skill or document-loading method. For a workflow also provide its companion skills.
 3. Describe what you want and supply the relevant documents privately.
@@ -57,7 +68,7 @@ See the [skill usage guide and copy-ready prompts](skills/README.md) and [workfl
 
 - It does not contain bundled Python tools, an independent agent runtime, or a scheduler. Work requires the host AI's access to appropriate search and document tools.
 - It does not invent qualifications, vacancies, funding or admissions probabilities. Verify sources and report gaps.
-- It never sends emails or submits applications. Keep real applicant materials private.
+- It never sends emails or submits applications. Keep real applicant materials private. Check institution-specific AI-assistance, authorship and declaration rules before preparing application documents.
 
 ## Contributing
 

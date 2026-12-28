@@ -16,7 +16,7 @@ Also consult official universities, national research institutes/laboratories, a
 1. Confirm named countries worldwide, research field, hard restrictions and target (50 total unless changed). Search every selected country rather than prioritizing a single country without instruction.
 2. Combine research topic, methodologies and related disciplines with postdoc, postdoctoral fellow/researcher/associate, research fellow, research scientist, and equivalent local titles. Use relevant local-language terms when useful; report in English. A role title alone never determines eligibility or relevance.
 3. Record source and institution coverage, specific queries/filters, date/time, results and unresolved leads. Check hosts' official vacancy pages, including project partner/funder pages where relevant.
-4. Verify counted postings; apply hard-filter rules; deduplicate. A target-driven search need not cover every institution; stop at agreed verified count, or document why fewer remain and what was not checked.
+4. Verify counted postings; apply hard-filter rules; deduplicate. A target-driven search need not cover every institution. Count verified relevant appointments before candidate scoring; after the target, finish the current batch, investigate every selected country and applicable approved platform, then report coverage and any shortfall.
 5. Recheck original open status and deadlines before final delivery.
 
 ## Inclusion and official evidence

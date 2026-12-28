@@ -13,7 +13,7 @@ Reuse supplied information. Obtain the applicant CV or evidence-based academic b
 
 Retrieve official pages when a link is supplied. If inaccessible, obtain the official text and flag the limitation. Verify the actual target and programme/project features, research themes, methods, duties and application requirements. Do not infer supervisor interests, funding, lab activities or selection criteria without evidence.
 
-For workflow handoffs, require explicit applicant selection (or an agreed selection rule). A shortlist alone is not consent. Accept target ID, institution/title, role/programme type, official URL/text, verification date, application requirements and known/unknown eligibility. Verify the applicable official requirements as needed.
+Before writing a target-specific letter, apply [application assistance rules](references/application-assistance.md); if drafting is restricted, switch to permitted support and identify required declarations. For workflow handoffs, require explicit applicant selection. A shortlist alone is not consent. Accept target ID, institution/title, role/programme type, official URL/text, verification date, application requirements and known/unknown eligibility. Verify the applicable official requirements as needed.
 
 ## 2. Understand the applicant's authentic motivation
 

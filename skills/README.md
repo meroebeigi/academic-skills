@@ -9,6 +9,10 @@ All four discovery skills support search-only mode; personalized fit and eligibi
 - [Find PhD positions](discovery/find-phd-positions/SKILL.md) — advertised projects, researcher vacancies and open doctoral cohort calls; target 50 verified relevant vacancies (search-only) or 50 eligible qualifying candidate matches (assessment).
 - [Find postdoc positions](discovery/find-postdoc-positions/SKILL.md)
 
+## PhD discovery contract
+
+The target is 50 verified relevant vacancies in search-only mode or 50 qualifying candidate matches in assessment mode (eligibility supported, fit ≥60%, evidence coverage ≥80%). Include funded and self-funded advertised PhD projects and doctoral cohort calls; unknown funding is allowed unless the applicant requires confirmed funding. Search selected countries and applicable sources in English and relevant local languages; return all qualifying results from the completed batch, even above target. The detailed Excel workbook and CSVs contain qualifying current matches only in assessment mode; excluded assessments are summarized by count/reason in coverage. See the [acceptance checks](discovery/find-phd-positions/references/validation.md).
+
 ## Applications
 
 - [Create and tailor an academic CV](applications/tailor-resume/SKILL.md), with an editable LaTeX template, class file, and PDF preview.

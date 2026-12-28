@@ -12,3 +12,12 @@ Reopen the saved workbook through available workbook tooling, inspect populated 
 - The three sheets, links, dates, filters, and text layout are usable. No sample or invented programs appear.
 
 Keep the final chat response to a brief completion or partial-progress summary and the Excel download link. Do not reproduce program recommendations or a top-five list in chat. Research does not authorize contacting universities, submitting applications, paying fees, or uploading candidate documents.
+
+## Acceptance scenarios (illustrative)
+
+- No CV or transcript: search-only still works; published criteria and intake/fee categories are verified, personalized fields Not assessed.
+- More than 50 programmes found early: continue searching every recognized inventoried university, retain all distinct relevant programmes.
+- Same degree offered in two tracks: apply the programme identity rules; do not inflate coverage or count.
+- Deadline passed for the requested intake: retain relevant programme with clearly closed application status, not a current open application.
+- Unknown grade equivalence or scholarship restriction: flag unresolved; do not assert eligibility or award probability.
+- Blocked university portal: incomplete coverage, checkpoint and partial workbook, never zero programmes by assumption.

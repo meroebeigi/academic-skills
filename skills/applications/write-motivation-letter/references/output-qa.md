@@ -31,3 +31,5 @@ Return target ID if supplied, official source, file paths or copyable text, sour
 6. **Cross-document and format audit:** if the corresponding CV is supplied, check degree/role dates, metrics, skills, publications and research direction for contradictions. Check the actual word/character/page count, required formatting and rendered file(s).
 
 Return the copy-ready letter separately from a concise review note with target, official source, actual count and applicable limit, key evidence used, material uncertainties and review status. Use **Ready for applicant review** only for a complete draft grounded in applicant motivation and supplied facts; otherwise use **Review required: unresolved evidence or format constraints**. A draft is not deemed approved or submitted.
+
+If official assistance restrictions apply, the permitted-support output replaces the normal full draft; document the policy, disclosure requirement and unresolved questions separately. Verify that no prohibited content has been generated and do not mark a restricted draft ready for use.
