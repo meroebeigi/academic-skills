@@ -1,10 +1,30 @@
-# Four independent academic workflows
+# Academic workflows
 
-Install the workflow and its named companion standalone skills. Each uses the [private handoff and review gates](HANDOFF.md); search-only is available for discovery and applicant selection precedes application documents or correspondence.
+A workflow coordinates two or more standalone skills. Each can run independently. Install or provide the workflow and its named companion skills; no bundled Python scripts or separate agent are required. Follow the [private handoff and review gates](HANDOFF.md).
 
-- [Master's programmes and application documents](find-masters-and-prepare-application/SKILL.md)
-- [Academic supervisors and outreach drafts](academic-application-workflow/SKILL.md)
-- [PhD positions and application documents](find-positions-and-tailor-cv/SKILL.md)
-- [Postdoc positions and application documents](find-postdocs-and-prepare-application/SKILL.md)
+| Workflow | Companion standalone skills | Output |
+| --- | --- | --- |
+| [PhD vacancy and application](find-positions-and-tailor-cv/SKILL.md) | [PhD finder](../skills/discovery/find-phd-positions/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md), [motivation letter](../skills/applications/write-motivation-letter/SKILL.md) | Verified shortlist and documents for applicant-selected roles |
+| [Postdoc vacancy and application](find-postdocs-and-prepare-application/SKILL.md) | [Postdoc finder](../skills/discovery/find-postdoc-positions/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md), [motivation letter](../skills/applications/write-motivation-letter/SKILL.md) | Verified shortlist and target-specific CV and cover letter |
+| [Master's programme and application](find-masters-and-prepare-application/SKILL.md) | [Master's finder](../skills/discovery/find-masters-programs/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md), [motivation letter](../skills/applications/write-motivation-letter/SKILL.md) | Verified programme shortlist and application documents |
+| [Supervisor discovery and outreach](academic-application-workflow/SKILL.md) | [Supervisor finder](../skills/discovery/find-academic-supervisors/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md) when needed, [outreach](../skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Verified researcher shortlist and personalized email drafts |
 
-The original names `academic-application-workflow` and `find-positions-and-tailor-cv` remain available; the latter now explicitly routes postdocs to the separate postdoctoral workflow. [Standalone skills](../skills/README.md) and the [LaTeX CV template](../skills/applications/tailor-resume/assets/academic-cv.tex) remain independently usable. No workflow sends messages or submits applications.
+## How each workflow runs
+
+1. **Brief:** confirm relevant requirements, academic level, topics, geographic scope and search mode.
+2. **Discovery or verification:** search live sources or verify the applicant's existing targets. Deliver evidence, coverage and unresolved requirements.
+3. **Selection:** the applicant chooses specific opportunities or researchers. Recheck current status and mandatory criteria where relevant.
+4. **Preparation:** load appropriate companion skills, collect authentic evidence and prepare separate target-specific drafts.
+5. **Review and handoff:** inspect deliverables, label gaps, preserve the master CV and private checkpoints. Never send or submit.
+
+This is the Nordic edition, covering Denmark, Sweden, Norway, Finland and Iceland. All five are searched by default; you can select fewer.
+
+### Example
+
+```text
+Use find-positions-and-tailor-cv with my research interests and CV. Search the five Nordic countries (or my selected subset) for relevant PhD positions. Return the shortlist first, and wait for me to choose roles before tailoring any application documents.
+```
+
+A recurring search is optional, not part of a default application workflow. Use the same search brief and preserve private dated records for comparison; incomplete searches must not replace the last successful baseline.
+
+[View standalone skills and prompts](../skills/README.md) · [Back to project overview](../README.md)
