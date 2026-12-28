@@ -17,7 +17,7 @@ Check each explicitly applicable requirement separately before ranking:
 
 Classify each requirement as **meets**, **does not meet**, **unknown**, or **not applicable**. Explain the candidate evidence and official rule. Use overall **eligible** only when all applicable mandatory requirements are supported, **ineligible** if any explicitly mandatory criterion is confirmed unmet, and **eligibility unconfirmed** if an applicable mandatory requirement remains unresolved. Do not equate unpublished or missing evidence with a confirmed failure. Do not promise institutional recognition or admission.
 
-Ineligible positions belong in Ineligible Positions, not recommendations, regardless of research fit. Do not award extra GPA points or convert grades unofficially.
+Confirmed-ineligible positions remain in private working records; report only aggregate counts and reason categories in delivered coverage and summary, regardless of research fit. Do not award extra GPA points or convert grades unofficially.
 
 ## Weighted fit rubric
 
