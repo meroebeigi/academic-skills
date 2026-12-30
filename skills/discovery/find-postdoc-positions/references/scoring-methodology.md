@@ -1,30 +1,40 @@
 # Postdoctoral candidate assessment
 
-Assess only when requested with supplied candidate evidence. Scores quantify documented compatibility with official role criteria, not likelihood of employment, funding, interview or immigration approval.
+Assess only when requested with supplied candidate evidence. Scores quantify documented compatibility with official role criteria, not likelihood of employment, funding, interview or immigration approval. Practical preferences belong to the separate [application priority score](priority-scoring.md).
 
 ## Mandatory eligibility (independent of score)
-Extract each explicitly mandatory criterion and its authoritative source. Consider doctoral discipline and completion/award deadline, years-since-PhD or career-break/mobility rules, residency/citizenship/funding conditions, mandatory methods/experience, language and certifications, and application-specific documents only where published. Check work authorization/sponsorship terms only from official role or program rules; do not invent nationality or immigration conclusions. Distinguish required and preferred criteria.
 
-Label each applicable criterion **meets**, **does not meet**, **unknown**, or **not applicable** with actual candidate evidence and official rule. Overall **eligible** only when all mandatory applicable criteria are supported; **ineligible** if any explicitly mandatory criterion is confirmed unmet; **eligibility unconfirmed** if an applicable mandatory requirement remains unknown. Missing or unpublished evidence is not proof of failure. Never assume a defense means a degree was awarded, or a CV lacking a skill means absence.
+Extract each explicit mandatory criterion, its exact authoritative rule and source/check date. Consider doctoral discipline and award or completion deadline, years-since-PhD, mobility/residency/citizenship/funding restrictions, published career-break exemptions, mandatory methods/experience, language and certifications only as required. Check work authorization/sponsorship terms only from official role or program rules; do not infer immigration eligibility. Distinguish mandatory and preferred criteria.
 
-## Approved weighted fit rubric
+Label each applicable criterion **meets**, **does not meet**, **unknown**, or **not applicable** with actual candidate evidence and official rule. Overall status is **eligible** only when all applicable mandatory criteria are supported; **ineligible** if any explicitly mandatory criterion is confirmed unmet; **eligibility unconfirmed** if an applicable mandatory requirement remains unknown and none is confirmed unmet. Missing evidence is not proof of failure.
+
+A pending PhD is accepted only when the current official vacancy explicitly permits completion by a specified date. Record the requirement, expected/actual award date and evidence. A defense is not necessarily a degree award. Where future completion is still unresolved, use eligibility unconfirmed; when official rules accept documented expected completion and candidate evidence supports that rule, do not claim the degree has been awarded. Apply mobility and career-break exemptions only with relevant official conditions and candidate evidence; request minimal additional evidence only as needed.
+
+## Weighted research match rubric
 
 | Category | Weight | Assess |
 | --- | ---: | --- |
-| Research alignment (`research`) | 30% | Direct overlap with the stated research questions, subject and project objectives; defensible interdisciplinary transfer. |
-| Technical methods (`technical`) | 25% | Demonstrated experimental, computational, quantitative, theoretical or field methods relevant to advertised duties. |
-| Research outputs and independence (`outputs`) | 25% | Documented contributions, publications and their status, software/datasets, patents or research presentations, independent project leadership and collaboration as relevant. |
-| Doctoral background (`doctoral`) | 10% | Relevant doctorate discipline, topic and doctoral preparation; completion requirements remain separately checked as eligibility. |
+| Research outputs and independence (`outputs`) | 35% | Relevance, originality and documented individual contributions to research results, publications, software, datasets, patents, presentations, project leadership and independence appropriate to role/career stage. |
+| Research alignment (`research`) | 25% | Direct overlap with the stated research questions, project objectives and defensible interdisciplinary transfer. |
+| Technical methods (`technical`) | 20% | Demonstrated experimental, computational, quantitative, theoretical or field methods relevant to duties. |
+| Doctoral background (`doctoral`) | 10% | Relevant doctorate discipline, topic and preparation; assess award/timing separately as eligibility. |
 | Other role requirements (`other`) | 10% | Other published preferences such as collaboration, supervision, grant writing, communication or teaching. |
 
-Record official criterion, source URL, candidate evidence, rationale and gaps for each category. Avoid double-counting criteria. Different distinct contributions may support different categories. Preserve research output status (published, accepted, preprint, submitted, in preparation) and only documented applicant contributions; do not infer quality from publication count or prestige, or authorship contribution from order. Assess independence proportionately to the career-stage role.
+Record official criterion, source URL/check date, candidate evidence locator, alignment, rationale and gaps. Avoid double-counting the same contribution. Recognize distinct outputs, contributions and methods across disciplines; preserve exact publication status (published, accepted, preprint, submitted, in preparation). Do not use bibliometric counts, citation metrics, h-index, journal rankings or prestige as proxies for quality; only assess documented relevance and contributions, not inferred authorship contribution based on order. Judge independence proportionately to role and career stage, not absolute seniority. Do not fabricate authorship, experiments, results, grants or impact.
 
-Use 1.0 for direct well-supported alignment, 0.5 for meaningful partial/transferable alignment, 0.0 for confirmed lack of alignment and intermediate values for explicit reasoned evidence. Use null for insufficient official criteria or candidate evidence; missing evidence is never automatically zero.
+Use 1.0 for direct well-supported alignment, 0.5 for meaningful partial/transferable alignment, 0.0 for documented lack of alignment and reasoned intermediate values when justified. Use null for insufficient official criteria or candidate evidence; missing evidence is never automatically zero. Distinguish explicit lack of experience from absent CV mention.
 
-## Deterministic calculation
+## Calculation and evidence coverage
 
-The weight sum is 100. Evidence coverage = sum of weights for known categories. Weighted alignment = sum(weight × alignment). Fit = 100 × weighted alignment / evidence coverage, rounded to two decimals, if coverage > 0 else null. Use the bundled deterministic helper.
+Weight sum = 100. Evidence coverage = sum of weights for known categories (including documented zero). Weighted alignment = sum(weight × alignment) for known categories. Match = 100 × weighted alignment / evidence coverage if coverage > 0 else null. Use available deterministic calculation tools or manual arithmetic; validate independently. Compare unrounded scores to thresholds; round reported values to two decimals.
 
-A definitive score requires coverage >=80. Below 80, report only a clearly labeled provisional score with its coverage and missing evidence; it never meets the definitive match threshold. Example: research 0.8, technical 1.0, outputs 0.6, doctoral 1.0, other unknown gives coverage 90 and definitive score 82.22.
+A definitive match requires evidence coverage ≥80. With coverage <80, withhold a definitive match; record insufficient evidence privately, request relevant clarification where useful, and do not deliver an individual vacancy row as a matched or conditional result. Do not manufacture evidence to reach the threshold. Example: outputs 0.8, research 1.0, technical 0.6, doctoral 1.0 and other unknown gives coverage 90 and match 83.33 (75/90 × 100). A candidate with research, technical and doctoral known but outputs and other unknown has only 55% coverage, so no definitive score.
 
-A definitive score >=60 meets the fit threshold; recommend only with eligibility supported and all hard filters satisfied. Ineligible vacancies belong in Ineligible Positions regardless of score; below-threshold definitive matches stay excluded from reported matches with a private reason; eligibility-unconfirmed and provisional results are separately labeled, not recommendations. No personal assessment in search-only mode.
+## Qualification and conditional reporting
+
+- Confirmed qualifying: official verified active relevant vacancy with hard discovery filters satisfied, eligibility confirmed, match ≥60 and coverage ≥80. Count exactly once toward the assessment target.
+- Conditional: meets the same verification, hard-filter and definitive fit/coverage rules, but candidate eligibility unconfirmed, with no confirmed mandatory failure. Deliver separately with unknown criterion, evidence, next step and explicit non-counted status.
+- Confirmed ineligible, below-threshold, insufficient evidence, out-of-scope, expired and unverified vacancies: no individual rows in delivered report; aggregate counts/reasons only. Keep complete exclusion evidence privately. A 100 match does not override mandatory failure.
+- Search-only: no personal eligibility, candidate match, evidence coverage or application priority score.
+
+Rank qualifying and conditional sets separately using the [priority model](priority-scoring.md); priority is never an eligibility gate.

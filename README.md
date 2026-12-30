@@ -2,7 +2,7 @@
 
 Reusable AI instructions for finding academic opportunities and preparing evidence-based applications. Use a single skill for a specific task, or a workflow to combine skills into a larger application process.
 
-This is the general edition. Choose countries supported by each discovery skill (PhD: European countries; postdoc: named countries worldwide).
+This is the general edition. Choose countries supported by each discovery skill (PhD and postdoc: European countries).
 
 ## Choose your edition
 
@@ -16,25 +16,25 @@ This is the general edition. Choose countries supported by each discovery skill 
 | Skill | What it delivers |
 | --- | --- |
 | [find-phd-positions](skills/discovery/find-phd-positions/SKILL.md) | Verified advertised PhD projects, researcher vacancies and open cohort calls; Excel and CSV |
-| [find-postdoc-positions](skills/discovery/find-postdoc-positions/SKILL.md) | Verified postdoc and PhD-required research vacancies; Excel and CSV |
+| [find-postdoc-positions](skills/discovery/find-postdoc-positions/SKILL.md) | Verified postdoc and equivalent PhD-required research roles; match and priority scores; Excel and CSV |
 | [find-masters-programs](skills/discovery/find-masters-programs/SKILL.md) | Master's programmes, admission requirements, fees and scholarships; Excel |
 | [find-academic-supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Verified relevant researchers and professional contacts; Excel |
 | [tailor-resume](skills/applications/tailor-resume/SKILL.md) | Master or tailored academic CV; Word and PDF by default |
 | [write-motivation-letter](skills/applications/write-motivation-letter/SKILL.md) | Target-specific motivation letter, statement or research cover letter |
 | [draft-phd-supervisor-emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Personalized supervisor outreach drafts; Word |
 
-Discovery has two modes: search-only (no CV required) and candidate assessment (evidence required). The PhD finder targets 50 verified relevant vacancies in search-only mode or 50 eligible qualifying matches in assessment mode; it includes qualifying results beyond the target and reports justified shortfalls. A skill never needs to run the full workflow.
+Discovery has two modes: search-only (no CV required) and candidate assessment (evidence required). The PhD and postdoc finders target 50 verified relevant vacancies in search-only mode or 50 confirmed eligible qualifying matches in assessment mode. Both retain qualifying results beyond target and report justified shortfalls. Postdoc discovery also reports verified conditional eligibility separately and uses a research-first application priority score. A skill never needs to run the full workflow.
 
 ## Search targets
 
 | Discovery | Default |
 | --- | --- |
 | PhD | 50 verified relevant vacancies (search-only) or 50 qualifying eligible matches (assessment) |
-| Postdoc | 50 verified relevant appointments before assessment |
+| Postdoc | 50 verified relevant vacancies (search-only) or 50 confirmed qualifying matches (assessment); conditional opportunities separate |
 | Master's | Approx. 50 relevant programmes, search every recognized university |
 | Supervisors | Up to 50 researchers per country, comprehensive by default |
 
-For PhD, finish the batch and include all qualifying matches found, even above target. Search all selected countries; document limits and shortfalls.
+For PhD and postdoc, finish the batch and include all qualifying matches found, even above target. Search all selected countries; document limits and shortfalls.
 
 ## Workflows
 
