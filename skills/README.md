@@ -4,10 +4,18 @@
 
 All four discovery skills support search-only mode; personalized fit and eligibility assessment requires the appropriate candidate evidence.
 
-- [Find master's programmes](discovery/find-masters-programs/SKILL.md)
+- [Find master's programmes](discovery/find-masters-programs/SKILL.md) — full-time on-campus degrees (including joint/Erasmus Mundus), comprehensive institution coverage with no numerical cap; general/detailed assessment or search-only.
 - [Find academic supervisors](discovery/find-academic-supervisors/SKILL.md)
 - [Find PhD positions](discovery/find-phd-positions/SKILL.md) — advertised projects, researcher vacancies and open doctoral cohort calls; target 50 verified relevant vacancies (search-only) or 50 eligible qualifying candidate matches (assessment).
 - [Find postdoc positions](discovery/find-postdoc-positions/SKILL.md) — advertised postdocs and equivalent PhD-required research appointments, including industrial R&D; target 50 confirmed qualifying matches in assessment or 50 verified relevant vacancies in search-only.
+
+## Master's discovery contract
+
+Search explicitly named European countries for a confirmed intake and field; English-taught programmes by default with additional teaching languages upon request. Use English and local-language queries across official institution and national admission platforms, not commercial programme aggregators by default. Search every relevant recognized institution; no minimum target or numerical cap. Joint degrees count once unless independently verifiable distinct award/application routes; upcoming/unannounced dates remain labelled, closed intake is reference-only. Do not consider university rankings or investigate employment outcomes.
+
+Search-only requires no CV. Candidate assessment uses CV and relevant transcripts and applicant-confirmed study interests, with general or optional detailed course/credit review. Assess grades, academic prerequisites, language alternatives/exemptions and official admission requirements separately. Use one of four confirmed compatibility models (balanced default; ≥60 match, ≥80 evidence coverage) and one of three application priority models (balanced default, adaptive weights). Report sufficiently matched conditional/unconfirmed eligibility separately; aggregate rejected reasons only. Verify tuition, mandatory fees, documented living estimates and financial requirements, comprehensive official scholarship sources and independent scholarship eligibility; no assumed awards or unsupported conversions. Deliver up to 15 applicable English workbook worksheets and CSV tables, detailed document checklist, coverage and optional comparable repeat report.
+
+See [assessment](discovery/find-masters-programs/references/assessment.md), [compatibility scoring](discovery/find-masters-programs/references/scoring-methodology.md), [application priority](discovery/find-masters-programs/references/priority-scoring.md), [funding and scholarships](discovery/find-masters-programs/references/funding-and-scholarships.md), [report schema](discovery/find-masters-programs/references/output-schema.md) and [validation](discovery/find-masters-programs/references/validation.md).
 
 ## PhD discovery contract
 
@@ -42,11 +50,11 @@ Use the skill's search-only mode if you do not want personal eligibility or fit 
 
 ## Search sources
 
-The project was designed initially around Denmark, Finland, Norway, and Sweden. Individual skills define their own geographic scope. The PhD and postdoc finders currently support selected European countries; other discovery skills support the named countries specified in their instructions.
+The project was designed initially around Denmark, Finland, Norway, and Sweden. Individual skills define their own geographic scope. The PhD, postdoc and master's finders currently support selected European countries; other discovery skills support the named countries specified in their instructions.
 
 | Research task | Starting sources |
 | --- | --- |
-| Master's programmes | Official university catalogues, authorized admission services, government education and scholarship pages. |
+| Master's programmes | Official university catalogues, recognized institution directories, authorized national admission platforms and official joint/Erasmus Mundus routes; comprehensive official scholarship discovery separately. See [master's source guide](discovery/find-masters-programs/references/search-sources.md). |
 | Academic supervisors | Institutional faculty directories, official research group pages, research portals, and original publications or projects. |
 | PhD vacancies | [EURAXESS](https://euraxess.ec.europa.eu/jobs/search), [Academic Positions](https://academicpositions.com/find-jobs), [FindAPhD](https://www.findaphd.com/PhDs/), [PhDScanner](https://www.phdscanner.com/), [Nature Careers](https://www.nature.com/naturecareers/), [jobs.ac.uk](https://www.jobs.ac.uk/), [AcademicTransfer](https://www.academictransfer.com/), and relevant official institutional vacancy pages. |
 | PhD programme leads | [PhDportal](https://www.phdportal.com/) and official doctoral programme pages. Programme listings alone do not count as verified vacancies. |
@@ -84,7 +92,7 @@ When no official or applicant limit applies, motivation-letter body lengths defa
 ### Find master's programmes
 
 ```text
-Use $find-masters-programs with my CV and transcript. Search [countries] for full-time, on-campus master's programmes in [fields] for [intake]. My language results are [test, scores, date or no test], my tuition budget is [amount/currency or no limit], and my ranking priorities are [priorities]. Verify official requirements, deadlines, fees and scholarships. Return a sourced Excel workbook and explain coverage limitations.
+Use $find-masters-programs in [search-only without documents / general assessment / detailed assessment with CV and relevant transcripts]. Search [European countries] for full-time on-campus master's programmes (including joint/Erasmus Mundus) in [confirmed fields] for [intake/year], English-taught by default or [additional languages]. If fields inferred, propose study directions and obtain my confirmation. Search every relevant recognized institution using official university/national portals, with no numerical cap. Hard filters [or none]; optional tuition/total budget, funding, country preferences [or none]; select compatibility and priority models [balanced defaults]. Verify official programme, prerequisite/grade/language criteria, application availability, fees/study costs, scholarship eligibility and document checklist. Report confirmed qualifying and conditional opportunities separately when assessed; return English Excel and CSV, aggregate exclusions and full coverage, partial if blocked. No external contact or application submission.
 ```
 
 ### Find academic supervisors
