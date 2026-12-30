@@ -1,65 +1,33 @@
-# Master’s admission, deadlines, tuition and scholarships
+# Master's admission, prerequisite and applicant assessment
 
-## Search-only boundary
+Use programme-specific official rules, university-wide rules, applicable national qualification guidance and authorized admissions-service requirements together. Cite exact claim, source URL, date checked, intake and candidate evidence locator. Prefer actual intake/category rule; document contradictions, never select easier requirement. In search-only record published rules and categories without personal evidence, eligibility, matching or priority scoring.
 
-In search-only mode, extract official academic and language requirements, deadlines, fee categories and funding conditions; set candidate assessment fields to Not assessed (search-only). Never use missing candidate evidence to imply ineligibility. Assess personal eligibility only in candidate assessment mode using adequate, supplied evidence. If intended intake is unknown, label the official cycle instead of assuming one.
+## Assessment depth and candidate background
+General: inspect CV and relevant academic transcripts (bachelor's, master's where applicable), exact degree/discipline/award institution/country/completion status, relevant academic courses, grades/scale, language and documented experience. Compare degree-level and clearly evidenced course/subject requirements without claiming detailed credit map. If proof insufficient for mandatory requirement, leave unresolved; offer detailed assessment. Detailed: additionally map each published academic requirement to specific course evidence, course content, original credits/units, subject buckets, official equivalency basis, counted credits, gap and permitted remedy. Ask for course descriptions/recognition evidence only if necessary. Depth does not waive eligibility.
 
-## Assess published admission requirements
+Consider prior degrees and second master's restrictions, conversion and interdisciplinary programmes, degree-level/discipline recognition, required coursework/credits, mandatory work experience/portfolio/proposal/supervision or other published selection requirements. Do not assume later degree or relevant professional experience replaces undergraduate prerequisite unless official rules explicitly recognize it. Pending degree: check official completion, evidence and submission dates. Never infer award status from anticipated graduation.
 
-Check program-specific rules, university-wide rules, applicable country/qualification guidance, and authorized admissions-service requirements together. Prefer the applicable intake's official rule; document unresolved contradictions rather than silently choosing the easier requirement.
+## Academic prerequisites and ECTS
+Identify official subject thresholds, required courses and total/subject-specific credit conditions, relevant official course equivalency. For detailed assessment create criterion-level mapping with required units, evidence from transcript/course syllabus, original credit system, official conversion/recognition source (if any), mapped units, counted amount, remaining gap and possible officially permitted supplementary route, cost/time if published. Avoid double-counting credits between overlapping categories unless institution explicitly permits. Do not arbitrarily convert international credits into ECTS, infer credit from course title/duration, or invent institutional recognition. If conversion/course equivalency not established, mark comparison unresolved; seek evidence not assumptions. Documented supplementary or pre-master's route conditional, not direct admission. In general mode record summary and unresolved gaps without fictitious course-by-course evidence.
 
-### Academic assessment
+## Separate GPA and grades
+Maintain original GPA/grade scale, final vs interim results, relevant course grades and documented academic progression. Distinguish mandatory thresholds from competitive selection/preference or minimum-subject grade. Compare only with official university/admissions-service or authoritative equivalency criteria applicable to qualification/intake. If conversion not established, show original grades and unresolved status, not guessed equivalent. Keep GPA/grade performance separate from compatibility scoring: no numerical GPA or grade-performance boost in match or priority. Minimum grade met does not guarantee admission. Scholarship grade criteria independently assessed.
 
-Check degree recognition and level, subject prerequisites, required courses or credits, minimum GPA or grades, work experience, entrance tests, and any other published requirements such as a portfolio, proposal, or supervisor agreement. For research master's degrees, verify relevant supervision or proposal conditions where published.
+## Comprehensive language qualifications
+Verify teaching languages, accepted test types/versions, component and overall minima, test validity/reference date, official retake/combined-score rules where applicable, accepted alternative qualifications, country-specific recognized evidence, English-medium degrees or medium-of-instruction certificates only when explicitly accepted. Verify exemption conditions, relevant alternative local-language proficiency, separate country-/category-specific language submission deadlines and official later submission or conditional routes. Compare actual scores, test dates and evidence. Overall score does not substitute for failed component unless expressly permitted. An unattempted or pending test not a pass and English-taught degree not automatic exemption.
 
-Compare these requirements with actual supplied evidence. Use only official university or admissions-service grade equivalencies. Do not perform unofficial GPA conversion, infer equivalence from degree length alone, or equate course titles with required credits without adequate evidence. Flag cases requiring institutional recognition or individual academic assessment. Separate a requirement that is not published from one the candidate demonstrably fails.
+For each applicable test/alternative criterion record rule and evidence: met, not met, pending, official exemption applicable, unconfirmed. Identify accepted alternatives, applicant actual status and published submission deadline (if any); do not invent future score or assume late acceptance.
 
-Summarize academic eligibility in one column, including the status, relevant candidate evidence, unmet requirements, and unresolved checks. Use linked requirement sources alongside it. Do not add separate degree, GPA, and prerequisite-assessment columns.
+## Eligibility status independent of scores
+At criterion level mark meets, does not meet, unknown, or not applicable, with evidence and rule. Track academic and language separately, plus other official requirements. Aggregate candidate status:
+- **Confirmed eligible:** all applicable mandatory criteria documented met (including officially valid alternative/exemption actually supported).
+- **Conditionally eligible:** at least one outstanding criterion has specific documented permitted route/condition (e.g. permitted degree completion or later language submission, approved supplementary credits), no confirmed mandatory failure without official remedy; record remaining actions, added time/cost if published and relevant date. A proposed pathway not an offer of conditional admission.
+- **Eligibility unconfirmed:** no confirmed unremediable failure, but evidence or interpretation/recognition needed; distinguish lack of evidence from officially permitted conditional route. If both documented pathway and unresolved unrelated requirement, report unconfirmed and note pathway.
+- **Ineligible:** a mandatory criterion confirmed unmet with no applicable officially permitted remedy. Missing candidate data alone not failure.
 
-### Language assessment
+A pending qualification cannot be treated as met unless actual current eligibility rule already supported. Conditional/unconfirmed status not guarantee. Assess hard discovery filters independently, including mandatory budget constraints only where comparable cost evidence exists. Keep availability (open/upcoming/unannounced/closed), grade evidence, admission, financial affordability and scholarship eligibility separate. Confirmed admission eligibility does not mean funding/admission guaranteed.
 
-Use two columns: published language requirements and candidate language assessment. Include the teaching language and check:
-- Accepted test types and versions, including any published rules on online tests, retakes, or combined scores where relevant.
-- Overall and individual section minimums.
-- Test validity and the published reference date, such as application or enrollment.
-- Official exemptions, waivers, and alternative evidence.
-- Any additional language requirement for a multilingual program.
+Use [scoring methodology](scoring-methodology.md): only verified relevant hard-filter-satisfying programmes with match ≥60 and coverage ≥80 may appear as confirmed eligible or conditional/unconfirmed rows in assessed results; confirmed ineligible, insufficient fit/evidence and unverifiable discovery records excluded individually, aggregate reasons only. Search-only never uses personal labels.
 
-Do not treat English-medium education as an automatic exemption. Compare each required component; an adequate overall score does not compensate for a failed section unless the rule explicitly permits it. A candidate who has not taken a test has not demonstrated the score requirement unless a documented exemption applies. Distinguish a pending test from a failed score and explain whether a later submission is officially permitted.
-
-### Status labels
-
-Assess academic and language requirements separately using:
-- **Meets published requirements**: available evidence supports every applicable published requirement in that assessment; this does not guarantee admission.
-- **Potentially eligible—confirmation needed**: a specific documented conditional route, exemption, recognition decision, or comparable unresolved official interpretation could establish eligibility. Name the condition; do not use this label merely because eligibility is unknown.
-- **Does not meet one or more requirements**: supplied evidence demonstrates a shortfall. Identify it and any officially documented remedy.
-- **Insufficient information**: essential candidate evidence or official requirements are unavailable or inadequate for assessment.
-
-Include officially documented conditional admission and preparatory routes, such as pre-master's study, prerequisite courses, or later language evidence. Explain conditions, added time, and any published additional cost in the assessment notes. Do not present a pathway as direct admission or assume a future test score.
-
-Keep academic eligibility, language eligibility, deadline status, fee category, and scholarship eligibility separate. Do not label someone academically ineligible simply because a deadline passed or tuition exceeds budget. Do not estimate admission chances or promise recognition, admission, or funding.
-
-
-## Deadlines, tuition, and scholarships
-
-### Main application deadline
-
-Record the main application deadline applicable to the stated applicant category and requested intake, plus its official source. Distinguish opening dates from closing dates, rolling admissions from fixed dates, and priority from final dates when the main deadline requires clarification. Include a published time and time zone where material; do not invent an exact date from a vague month.
-
-Do not add separate scholarship-deadline or document-deadline columns. The requested deadline field is the main program application deadline only. Make clear that it is not necessarily the scholarship deadline.
-
-Keep passed-deadline programs and mark Deadline passed. Show the next intake only when officially published. If the requested intake's deadline is not yet published, mark Not yet published and show any useful previous-intake deadline separately as historical reference, labelled with intake and year. Do not roll a previous year's date forward.
-
-### Tuition and budget
-
-Show annual tuition, currency, and official fee-page URL using the applicable stated applicant category. In search-only mode when no category is stated, show the official published categories and explain applicability is unassessed. Record the category and fee academic year in the tuition text or notes. Do not add total-cost, application-fee, or deposit columns.
-
-If the official source charges per semester or credit, preserve that basis. Derive annual tuition only when the official annual study load and charging structure establish a reliable calculation; label the derivation. Otherwise mark annual tuition unconfirmed and report the published basis in the same field. Distinguish tuition-free study from an unpublished fee.
-
-For unpublished requested-year fees, show Not yet published and clearly separate historical fees by academic year. Mark budget comparisons Above budget, Within budget, or Unconfirmed. Do not compare unlike currencies silently; retain original currency and, if conversion is necessary, identify the dated exchange-rate source and that the budget comparison is approximate.
-
-### Scholarships
-
-Research university and official government scholarships only. Verify applicability to the program, degree level, intake, nationality/residency, academic background, and other relevant published conditions. Record scholarship name, amount or coverage, candidate eligibility with reasons in assessment mode (or official conditions and Not assessed in search-only mode), separate application requirement, and official URL. Distinguish tuition waivers, stipends, partial awards, and full funding; do not infer living-cost coverage from a tuition award.
-
-For multiple awards, use clearly named numbered entries within the scholarship columns so each name, eligibility assessment, and URL remains associated. Do not duplicate program rows to list awards. Use Not publicly found when no relevant award is located; do not imply no scholarships exist. Scholarship existence does not establish candidate eligibility or likelihood of award. Flag expired or unconfirmed award cycles rather than presenting historical funding as currently open.
+## Detailed application checklist
+Record official direct programme/application links, selected intake/fee category, main deadline, relevant published document/language/scholarship deadline and separate application deadline, application fee/basis, required CV, transcripts, degree certificates, language proof, motivation/statement, recommendations or other explicitly required documents and format. Keep each deadline context/timezone where published; separate historic dates and unknown future dates; do not invent requirements. Verify requirements for nationality/qualification category only as relevant, record any official AI-use/authorship conditions for downstream document work. Do not invent/prepare application material, contact institution or submit/pay. Report closed periods reference only, no academic ineligibility implied.
