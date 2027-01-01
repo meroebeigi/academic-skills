@@ -1,47 +1,27 @@
-# Supervisor evidence, verification and ranking
+# Supervisor and host assessment
 
-## Verify researchers
+Read [researcher verification](researcher-verification.md) first. Use source-backed current appointment, relevant role, research contributions and hard constraints in both modes. Keep official researcher facts separate from interpretive compatibility, supervision authority, applicant eligibility, recruitment and funding. Neither a score nor a professor's published work implies an invitation, admission, hosting, fellowship, visa or access to facilities.
 
-Consider all academic ranks, including professors, associate and assistant professors, lecturers, readers, research fellows, principal investigators, adjuncts, visiting faculty, and local equivalents. Preserve exact official titles and appointment types.
+## Candidate profile and confirmed interests
 
-**Exclude retired researchers, including retired emeritus faculty. Include only researchers whose active, non-retired status can be confirmed through official appointment evidence.** A current directory entry identifying an active appointment can support this; an undated legacy biography, recent publication, or emeritus title alone cannot resolve retirement uncertainty. If status remains ambiguous, exclude the researcher and record the exclusion reason in working notes.
+Search-only requires confirmed topic, methods if relevant, countries and goal; no CV required and no personal compatibility/priority, candidate eligibility or inferred preparation. Describe topic relevance only. Candidate assessment requires readable CV or structured academic evidence; extract education, thesis/project/research experience, demonstrated methods/skills, exact output status and documented personal contribution, career stage, future research aims and independence/leadership where relevant. Ask additional thesis abstract, publications/proposal/research statement or clarification only as needed. Distinguish aspirations from demonstrated skills and applicant's research from collaborators' work. Do not infer identity attributes or personal background. If interests inferred, propose direct/adjacent fields, methods and transferable opportunities, confirm before research. Respect confirmed scope and hard filters; no private CV or identifiers to third-party services.
 
-Minimum inclusion evidence:
-- An official source confirming current affiliation and supporting an active, non-retired appointment in the requested country.
-- At least one specific relevant publication or project supporting research fit. Add further evidence where needed to explain fit.
+## Evidence-based alignment
 
-Prefer research from the last five years relative to the search date. Allow older work when relevant, explicitly flagging its age and explaining its relevance. Distinguish the date checked from the publication date or source update date; checking an old page today does not make its content current.
+Verify official current researcher profile, 3–5 relevant research contributions when available (minimum one specific verified contribution), research topics/methods, activity in past five years or supported continuing work for older contribution, appropriate research role. Map confirmed field and candidate evidence against actual relevant outputs, methods and group direction. Explain direct, transferable, complementary and interdisciplinary links with concrete evidence, and preparation gaps. No publication count/prestige/citation metrics or speculative mentoring quality, acceptance probability or salary. With both goals assess PhD and postdoctoral host role separately; do not score academic career-stage suitability for a role unsupported by supplied applicant evidence. No unrequested collaboration role.
 
-For each potential match verify:
-- Identity, exact title, affiliation, country, department, and group. Resolve namesakes and retain relevant joint affiliations.
-- Specific topic and methods overlap, linked to the confirmed topic and, in candidate assessment mode, the candidate's actual CV experience.
-- For PhD searches: independent supervision eligibility, possible co-supervision, recruitment, open positions, and funding where published. Title, past supervision, or a generic admissions page alone does not establish current availability.
-- For collaboration: complementary expertise, relevant projects, and a plausible shared contribution. PhD recruitment is not required.
-- Public professional email from an official institutional or laboratory source. Never guess email patterns. If absent, use Not publicly found and provide an official profile or contact-page link. Missing email does not exclude a researcher.
-- LinkedIn where publicly discoverable. Verify against institution, research area, and career history; prefer links from official profiles. Use Not verified for ambiguity or blocked verification, and Not publicly found when absent. Missing LinkedIn does not exclude a researcher. Do not use search-result URLs as profile links.
+## Public supervision and facilities context
 
-Include strong research matches when supervision eligibility or availability is unknown, clearly flagging what needs confirmation, unless an explicit hard requirement rules them out. This does not relax the active, non-retired appointment requirement.
+Record officially documented current or prior PhD supervision/co-supervision, postdoctoral mentoring and group leadership where available, including project title/date/role only if public and relevant. Not publicly found means unknown, not lack of mentoring ability; do not infer quality or team culture. No comprehensive supervision outcomes or graduate career analysis. Distinguish history and present formal authority.
 
-Confirm recruitment and funding only from explicit current evidence, including dates or deadlines where published. Treat expired calls as historical. A grant does not establish an available PhD position. Report funding independently of research-fit ranking. Prefer dated official evidence when sources conflict and record unresolved uncertainty. Do not assume individual programme eligibility from country-level rules.
+Verify relevant documented group facilities/capabilities (experimental laboratories, computational resources, datasets, methods/equipment or comparable field-specific infrastructure). Record source/date and specific relevance; do not infer guaranteed access or ability to use facilities. Include basic relevant project information from official profile/group (project title, short public description, dates and role/funder only where stated); no exhaustive grant portfolio or assumed candidate funding.
 
-If the search spans multiple sessions, recheck shortlisted affiliations, recruitment, and funding before final export. During any search, resolve discovered stale or conflicting evidence before treating a claim as confirmed.
+## Search-only topic alignment
 
+Use evidenced topic tiers (not personal scores): High = direct topic/method overlap with specific verified recent/current research contribution; Medium = meaningful adjacent/transferable method or research direction with plausible documented connection; Low = broad theme/no defensible specific alignment, exclude. Rank High then Medium by actual topic relevance, methods link, recency/evidence, then stable key. Never calculate personalized match, evidence coverage or outreach score, nor infer candidate eligibility; display independently verified role/recruitment/funding facts.
 
-## Assess and rank
+## Candidate compatibility and qualification
 
-Exclude researchers who fail a hard requirement; do not create an alternatives list that bypasses those requirements. Deduplicate people across affiliations. In multi-country results, use one researcher row with all relevant verified countries and affiliations, count the person once per applicable country's shortlist, and explain this counting convention.
+Calculate role-specific [compatibility score](scoring-methodology.md) with ≥80 weighted evidence coverage and ≥60 definitive score (or higher explicitly requested threshold). One verified person, separate role evidence/status and scores. Include verified current relevant researchers meeting all hard filters, with at least one requested role and sufficient fit/coverage. Keep authority/recruitment/funding unknown or explicitly nonavailable labels separate; a plausible role with unconfirmed ordinary authority is eligible for discovery, not confirmed supervision/hosting. Special appointment exceptions require documented current authority. Confirmed no appropriate requested role and no alternative relevant route is out of scope. Confirmed not recruiting/no contact is non-actionable reference if otherwise relevant and user has not required availability; never suggest outreach against instructions. A hard funding/recruitment/authority requirement must be verified, not unknown.
 
-In candidate assessment mode use these research-fit tiers:
-- **High:** direct overlap with the proposed research, a specific connection to demonstrated CV experience, and relevant research activity supporting a credible supervision or collaboration angle.
-- **Medium:** meaningful adjacent topic or methods fit with a specific CV connection, but a clear research-direction or preparation gap.
-- **Low:** only broad thematic similarity or no convincing CV connection. Exclude from the shortlist.
-
-Include High and Medium matches, clearly labelled. Explain preparation or skills gaps rather than automatically excluding strong matches. Rank within tiers by topic fit, methods fit, CV connection, research activity, and evidence quality. Do not use numerical scores or estimate admission probability. For both goals, assess supervision and collaboration suitability separately.
-
-In search-only mode assess topic alignment only:
-- **High (topic):** clear direct research overlap with specific supporting activity.
-- **Medium (topic):** meaningful adjacent topic or methods and a plausible research angle.
-- **Low (topic):** broad thematic similarity only; exclude from shortlist.
-Rank within topic tiers by topic fit, methods fit, research activity and evidence quality; do not infer CV alignment, personal preparation, candidate eligibility or personal collaboration suitability. Mark personal assessment fields Not assessed (search-only). Institutionally published supervision eligibility, recruitment and funding are still independently reported. Any suggested research angle is thematic, not a candidate-specific recommendation. Both modes retain the shortlist size and minimum evidence rules.
-
-Keep uncertainty in verification notes; do not add a separate evidence-confidence score or column. Distinguish verified facts, inferred fit, and unknowns. Unknown recruitment is not evidence of rejection.
+Use one combined shortlist, not separate conditional or ineligible sheets. Distinct outcomes: verified qualifying (with explicit authority/availability/funding labels), low topic/fit, insufficient candidate evidence, unverified current appointment or relevant contribution, outside role/scope, hard-filter unmet/unverified. Exclude individual rejected records from current report; private reason details and aggregate mutually exclusive primary counts plus separate duplicate discoveries. If both goals, include one researcher when at least one qualifies; mark other role not qualified/not assessed without using its failed score as a recommendation. Prioritize using [research-first priority](priority-scoring.md). Never silently relax threshold or candidate hard filters.

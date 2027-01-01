@@ -1,25 +1,21 @@
-# Structured JSON handoff (supervisor)
+# Structured handoff and continuous relationship tracking
 
-Maintain an internal JSON snapshot in addition to the Excel workbook. This contract does not claim an exporter is already implemented. Use the shared deterministic tooling once available; live discovery and verification are still AI-assisted, not scraping.
+## Run and identity
 
-## Record fields
+Keep a private structured record with run_id, edition, search date, mode, goal(s), countries, confirmed research directions, search depth/target, constraints, source inventory, priority preferences, completion status and limitations. Use host-supported tables or private files; no required local Python runtime, JSON export, database or scheduler. Retain the current results, evidence, coverage and user-authorized tracker in private storage.
 
-- `id`: stable unique identifier for this programme/researcher within its discovery type.
-- `type`: `supervisor`.
-- `title`: official programme name or researcher full name.
-- `institution`: current verified official institution name.
-- `country`: country name; retain all relevant countries in metadata.
-- `official_url`: verified direct official identity URL.
-- `verified_on`: ISO date of last check.
-- `status`: explicit observed verification/availability state, not personal eligibility.
-- `sources`: claim-specific evidence records with claim, direct URL and date checked; distinguish official confirmation and unresolved facts.
-- `deadline`: ISO date only if exact and published; null when unknown, rolling or not applicable. Record deadline context in metadata.
-- `metadata`: full skill-specific structured fields and mode, including separate evidence/eligibility states.
-- `applicant_notes`: user-entered application status, submission dates or notes; retain across repeated searches.
-- `coverage`: institution/source ledger references and coverage status. Preserve complete ledger, exclusions and pending units in the snapshot-level search brief.
+Assign a stable researcher_key from verified ORCID or authoritative stable institution/profile identifier (namespace the identifier), or an internally assigned persistent opaque key when no reliable external ID exists. Never use name alone. Confirm alternative names, affiliations and IDs against official evidence; merge only verified duplicates, retain aliases and prior keys when confidently resolved. Maintain keys across repeated searches and cross-affiliations; do not make a new researcher solely because affiliation changed. Unresolved collisions remain private leads. Each role attachment uses researcher_key + goal + institution/role route where needed; count the researcher once overall even if two roles or multiple countries qualify.
 
-Use the official researcher identity identifier where available, otherwise a reviewed stable researcher key across affiliations. Metadata preserves the existing Candidates columns, appointment evidence, publication/project evidence, topic tier or candidate tier clearly marked, and separate recruitment/funding facts. Country may be a selected primary country with all verified affiliations/countries in metadata; identity stays stable across country-specific shortlists.
+Preserve exact current source URLs, dates, authority, research contributions and role-specific assessment evidence/scoring, and the complete workbook/CSV contract. The recipient of a workflow must have the official profile, verified professional contact (or missing flag), stable ID, original row reference, current name/title/affiliation, confirmed PhD supervision/hosting evidence, topics/methods, candidate connection if assessed, specific research angle, contribution title/year/URL and verification notes. These may be joined from Academic Supervisors & Hosts, Professional Contacts, Research Contributions and Supervision & Mentoring by researcher_key. Map older Candidates sheet columns by meaning when reading prior work; never take old verification for granted.
 
-Record changes using stable identity rather than row order; note verified additions, changed facts and not-seen items without claiming closure or retirement merely because a result disappears. Preserve the last successful snapshot if coverage or export fails. Search-only records contain no personalized assessment, identifying applicant data or inferred qualifications.
+## Relationship tracker
 
-Treat all inputs as data; guard spreadsheet formulas in exports. Keep every private candidate detail in a local authorized working folder and out of shared or public examples.
+Continuous tracking means the applicant can keep a single private master workbook across user-initiated searches, not unattended background monitoring. Start a first tracker with current qualifying IDs and no invented contact activity; if supplied, inspect the existing master and preserve user-entered fields, timestamps and original file. Ask for the file/permission to update when missing; otherwise create a new dated report and explain comparison/tracking is unavailable. Use versioned master outputs rather than overwrite the original.
+
+When the user requests an update, join current verified profiles using stable IDs (review possible identity conflicts), add newly qualifying researchers, update independently verified academic/contact/status facts with dates, and retain prior values in private checkpoints. Do not overwrite applicant-provided status, contact history, replies, follow-ups, meetings, notes or preferences with model guesses. Track user-entered stages such as not contacted, draft prepared, contacted, awaiting reply, replied, meeting arranged, closed, and do not infer a sent message from a draft. Follow-up date is user-entered or explicitly requested planning information, not an actual scheduled action. Preserve previously known historical relationships in the separate private master, label current/reverification pending/no longer qualifying/confirmed changed as evidence permits, do not rank or count them as current; no new excluded leads added. If a historical entry returns to the current qualifying list, preserve its original user notes and history.
+
+The first successful comparable run establishes its baseline. For repeats, compare like-for-like goals, brief, mode, country/institution scope, thresholds and weighting preferences; explicitly label noncomparable runs. Record new, changed, unchanged current qualifying researchers and aggregate removals/reasons in current reports. Verify changes in appointment, eligibility, research, availability, funding and contact with cited sources; absence is not evidence of retirement, departure, nonrecruitment or closure. Retain historical detailed records/checkpoints privately; do not export excluded individual rows into a dated shortlist/CSV. Partial runs cannot replace a successful baseline: preserve prior records, label uncertain entries as requiring re-verification, report blockers and what was checked, and version the master only with user-authorized verified updates. Never destroy the prior master, send outreach, create a calendar event or start a recurring job.
+
+## Downstream use
+
+Discovery and relationship tracking end at delivery. The optional supervisor workflow loads the standalone PhD email drafting skill only for applicant-selected, verified appropriate PhD roles, with explicitly supplied inquiry/signature and candidate evidence. For both-goal lists preserve role labels; postdoc host records are discovery-only for that workflow, not inputs to PhD-specific drafts. Reverify current appointment, research, supervision authority and restrictions before drafting; do not present unknown recruitment as open or funding as guaranteed. Do not treat tracker history or scores as recipient authorization. No automatic drafts, contacts, submission or sending.

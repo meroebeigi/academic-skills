@@ -18,12 +18,12 @@ This is the Nordic edition, covering Denmark, Sweden, Norway, Finland and Icelan
 | [find-phd-positions](skills/discovery/find-phd-positions/SKILL.md) | Verified advertised PhD projects, researcher vacancies and open cohort calls; Excel and CSV |
 | [find-postdoc-positions](skills/discovery/find-postdoc-positions/SKILL.md) | Verified postdoc and equivalent PhD-required research roles; match and priority scores; Excel and CSV |
 | [find-masters-programs](skills/discovery/find-masters-programs/SKILL.md) | Master's programmes, general/detailed assessment, eligibility, costs and scholarships; Excel and CSV |
-| [find-academic-supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Verified relevant researchers and professional contacts; Excel |
+| [find-academic-supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Verified potential PhD supervisors and postdoctoral hosts; role-specific compatibility, priority and relationship tracking; Excel and CSV |
 | [tailor-resume](skills/applications/tailor-resume/SKILL.md) | Master or tailored academic CV; Word and PDF by default |
 | [write-motivation-letter](skills/applications/write-motivation-letter/SKILL.md) | Target-specific motivation letter, statement or research cover letter |
 | [draft-phd-supervisor-emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Personalized supervisor outreach drafts; Word |
 
-Discovery supports search-only (no CV required) and candidate assessment (evidence required). Master's discovery additionally offers general or detailed academic assessment. The PhD and postdoc finders target 50 verified relevant vacancies in search-only mode or 50 confirmed eligible qualifying matches in assessment mode. Both retain qualifying results beyond target and report justified shortfalls. Postdoc discovery also reports verified conditional eligibility separately and uses a research-first application priority score. Master's discovery investigates every relevant recognized institution without a numerical cap; it reports verified conditional opportunities separately and uses independent admission, compatibility, priority and scholarship assessments. A skill never needs to run the full workflow.
+Discovery supports search-only (no CV required) and candidate assessment (evidence required). Master's discovery additionally offers general or detailed academic assessment. The PhD and postdoc finders target 50 verified relevant vacancies in search-only mode or 50 confirmed eligible qualifying matches in assessment mode. Both retain qualifying results beyond target and report justified shortfalls. Postdoc discovery also reports verified conditional eligibility separately and uses a research-first application priority score. Master's discovery investigates every relevant recognized institution without a numerical cap; it reports verified conditional opportunities separately and uses independent admission, compatibility, priority and scholarship assessments. Supervisor discovery covers both PhD supervision and postdoctoral hosting, even without advertised recruitment; it offers focused or comprehensive research, separate compatibility models, and a private user-controlled tracker. A skill never needs to run the full workflow.
 
 ## Search targets
 
@@ -32,9 +32,9 @@ Discovery supports search-only (no CV required) and candidate assessment (eviden
 | PhD | 50 verified relevant vacancies (search-only) or 50 qualifying eligible matches (assessment) |
 | Postdoc | 50 verified relevant vacancies (search-only) or 50 confirmed qualifying matches (assessment); conditional opportunities separate |
 | Master's | Comprehensive search of all relevant recognized institutions, no numerical maximum |
-| Supervisors | Up to 50 researchers per country, comprehensive by default |
+| Supervisors | Comprehensive by default (no cap); optional focused search targets 50 distinct qualifying researchers total |
 
-For PhD and postdoc, finish the batch and include all qualifying matches found, even above target. Search all selected countries; document limits and shortfalls.
+For PhD and postdoc, finish the batch and include all qualifying matches found, even above target. Focused supervisor searches also retain qualifying surplus; comprehensive supervisor searches cover all relevant inventoried institutions without a cap. Search all selected countries; document limits and shortfalls.
 
 ## Workflows
 
@@ -43,7 +43,7 @@ For PhD and postdoc, finish the batch and include all qualifying matches found, 
 | [PhD vacancy and application](workflows/find-positions-and-tailor-cv/SKILL.md) | Find or verify PhDs → applicant selects → tailor CV → write letter if applicable |
 | [Postdoc vacancy and application](workflows/find-postdocs-and-prepare-application/SKILL.md) | Find or verify postdocs → applicant selects → tailor CV → write cover letter |
 | [Master's programme and application](workflows/find-masters-and-prepare-application/SKILL.md) | Find or verify programmes → applicant selects → tailor CV → write motivation letter |
-| [Supervisor discovery and outreach](workflows/academic-application-workflow/SKILL.md) | Find researchers → applicant selects → draft personal outreach |
+| [Supervisor discovery and outreach](workflows/academic-application-workflow/SKILL.md) | Find supervisors/hosts → applicant selects verified PhD recipients → draft PhD outreach; postdoc hosts discovery only |
 
 ## Quick start
 
