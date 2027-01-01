@@ -1,0 +1,9 @@
+# From supervisor discovery to correspondence
+
+Prefer the current dated Academic Supervisors & Hosts shortlist and its researcher_key, Research Contributions, Professional Contacts, Supervision & Mentoring, Funding & Recruitment and Research Groups & Facilities tables; map legacy Candidates columns by meaning. Preserve links, source dates, role/authority labels, institution/route, research evidence and restrictions. Read authorized Outreach Tracker history only if supplied; the master relationship tracker is the same as discovery's, not a second contact list.
+
+Ask the applicant to select specific IDs (or explicitly selected named researchers for manual input) and purpose; accept an explicit selection already given. Rank, fit score, historical rows and recruitment labels are not selection. PhD/postdoc combined lists must be filtered to appropriate selected PhD roles. A postdoc-only host, unverified/archived row or unknown authority cannot be used for new PhD outreach just because it is listed. An applicant-selected historical person may be reverified as a current appropriate PhD role or handled as an actual reply to an existing thread, subject to restrictions.
+
+For standalone manual entries resolve identity, assign/reuse a persistent verified key and collect the same evidence; do not require a discovery run or create fictional data. Independently reverify each target immediately before strategy/drafting, including contact route, current appointment, activity, authority, scientific evidence and instructions; do not assume the previous shortlist remains current. Record failed verification and do not silently substitute recipients.
+
+See [discovery handoff](../../../discovery/find-academic-supervisors/references/structured-handoff.md) and [private workflow handoffs](../../../../workflows/HANDOFF.md).

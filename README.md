@@ -21,9 +21,9 @@ This is the general edition. Choose countries supported by each discovery skill 
 | [find-academic-supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Verified potential PhD supervisors and postdoctoral hosts; role-specific compatibility, priority and relationship tracking; Excel and CSV |
 | [tailor-resume](skills/applications/tailor-resume/SKILL.md) | Create, improve or tailor academic CVs; Word and PDF plus separate assessment, skills gaps, change log and development roadmap |
 | [write-motivation-letter](skills/applications/write-motivation-letter/SKILL.md) | Target-specific motivation letters; interview, approved scientific narrative, weighted quality and separate source/assessment report |
-| [draft-phd-supervisor-emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Personalized supervisor outreach drafts; Word |
+| [draft-phd-supervisor-emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Approved PhD initial inquiries, permitted follow-ups, replies and meeting drafts or critical review; consolidated Word/PDF, separate assessment/source report and private tracker update |
 
-Discovery supports search-only (no CV required) and candidate assessment (evidence required). Master's discovery additionally offers general or detailed academic assessment. The PhD and postdoc finders target 50 verified relevant vacancies in search-only mode or 50 confirmed eligible qualifying matches in assessment mode. Both retain qualifying results beyond target and report justified shortfalls. Postdoc discovery also reports verified conditional eligibility separately and uses a research-first application priority score. Master's discovery investigates every relevant recognized institution without a numerical cap; it reports verified conditional opportunities separately and uses independent admission, compatibility, priority and scholarship assessments. Supervisor discovery covers both PhD supervision and postdoctoral hosting, even without advertised recruitment; it offers focused or comprehensive research, separate compatibility models, and a private user-controlled tracker. A skill never needs to run the full workflow.
+Discovery supports search-only (no CV required) and candidate assessment (evidence required). Master's discovery additionally offers general or detailed academic assessment. The PhD and postdoc finders target 50 verified relevant vacancies in search-only mode or 50 confirmed eligible qualifying matches in assessment mode. Both retain qualifying results beyond target and report justified shortfalls. Postdoc discovery also reports verified conditional eligibility separately and uses a research-first application priority score. Master's discovery investigates every relevant recognized institution without a numerical cap; it reports verified conditional opportunities separately and uses independent admission, compatibility, priority and scholarship assessments. Supervisor discovery covers both PhD supervision and postdoctoral hosting, even without advertised recruitment; it offers focused or comprehensive research, separate compatibility models, and a private user-controlled tracker. A skill never needs to run the full workflow. The PhD correspondence skill uses supervisor discovery as its preferred handoff, supports independent review or actual-thread replies, and requires explicit strategy approval before drafting. It permits only one unanswered follow-up per inquiry after 10–14 calendar days from confirmed sending, when contact rules allow.
 
 ## Planned standalone writing skills
 
@@ -50,7 +50,7 @@ For PhD and postdoc, finish the batch and include all qualifying matches found, 
 | [PhD vacancy and application](workflows/find-positions-and-tailor-cv/SKILL.md) | Find or verify PhDs → applicant selects → tailor CV → route required document; motivation letter if applicable |
 | [Postdoc vacancy and application](workflows/find-postdocs-and-prepare-application/SKILL.md) | Find or verify postdocs → applicant selects → tailor CV → verify required letter type; cover-letter skill planned |
 | [Master's programme and application](workflows/find-masters-and-prepare-application/SKILL.md) | Find or verify programmes → applicant selects → tailor CV → route required document; motivation letter if applicable |
-| [Supervisor discovery and outreach](workflows/academic-application-workflow/SKILL.md) | Find supervisors/hosts → applicant selects verified PhD recipients → draft PhD outreach; postdoc hosts discovery only |
+| [Supervisor discovery and outreach](workflows/academic-application-workflow/SKILL.md) | Find supervisors/hosts → applicant selects verified PhD recipients → CV/confirmed interests → verify and approve inquiry/scientific link → draft and review → authorized private tracker; postdoc hosts discovery only |
 
 ## Quick start
 
@@ -75,7 +75,7 @@ See the [skill usage guide and copy-ready prompts](skills/README.md) and [workfl
 
 - It does not contain bundled Python tools, an independent agent runtime, or a scheduler. Work requires the host AI's access to appropriate search and document tools.
 - It does not invent qualifications, vacancies, funding or admissions probabilities. Verify sources and report gaps.
-- It never sends emails or submits applications. Keep real applicant materials private. Check institution-specific AI-assistance, authorship and declaration rules before preparing application documents.
+- It never sends emails, creates mailbox drafts, schedules meetings, automatically follows up or submits applications. Keep real applicant materials private. Check institution-specific AI-assistance, authorship and declaration rules before preparing application documents.
 
 ## Contributing
 
