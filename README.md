@@ -1,12 +1,22 @@
 # Academic Skills — General edition
 
+**Created by Meroe Asgharbeigi | [Apply to Scandinavia](https://t.me/applytoscandinavian)**
+
 A reusable academic application toolkit for applicants, researchers and academic advisers. Use standalone AI skills to discover master's programmes, PhD positions, postdoctoral research appointments and academic supervisors, and to prepare evidence-based CVs, motivation letters and PhD correspondence.
+
+## Why I built Academic Skills
+
+I'm Meroe Asgharbeigi, and I created this project through my work with **Apply to Scandinavia** to help students, researchers and graduates who want to pursue academic opportunities. Applying to universities and research positions can be an overwhelming process, especially when you are navigating an unfamiliar education system and do not have easy access to reliable guidance.
+
+I wanted to make that process more accessible. Academic Skills brings the steps applicants often struggle with — finding suitable opportunities, checking eligibility and funding, understanding application requirements, and preparing personalized CVs, motivation letters and supervisor correspondence — into a set of practical, reusable AI skills.
+
+My goal is to help people make informed decisions, save time and prepare stronger, honest applications based on their own academic achievements and ambitions. Whether someone is applying for a master's degree, a PhD or a postdoctoral position, they should have a clearer starting point and the confidence to navigate the process independently.
 
 **General edition:** discover opportunities in explicitly named European countries. Name the countries to search; use the Nordic edition when you want a ready-made five-country scope.
 
 This repository is the portable instruction library for [Apply to Scandinavia](https://t.me/applytoscandinavian), not an autonomous agent. Each skill can be used independently in a compatible AI environment. The separate [Nordic Academic Agent](https://github.com/meroebeigi/nordic-academic-agent) repository contains the Python implementation, automation development, tests and demos.
 
-[Choose your edition](#choose-your-edition) · [How to use](#how-to-use) · [Skills](#skills) · [Copy-ready prompts](#copy-ready-prompts) · [Search sources](#search-sources) · [Workflows](#workflows)
+[Why I built Academic Skills](#why-i-built-academic-skills) · [Choose your edition](#choose-your-edition) · [How to use](#how-to-use) · [Skills](#skills) · [Copy-ready prompts](#copy-ready-prompts) · [Search sources](#search-sources) · [Workflows](#workflows)
 
 ## Choose your edition
 
@@ -370,7 +380,7 @@ Read the [detailed standalone skill guide](skills/README.md) for the full method
 
 ## About the project
 
-Created by **Meroe Asgharbeigi** for the [Apply to Scandinavia community](https://t.me/applytoscandinavian) to help applicants navigate university admissions and research opportunities with evidence-based, reusable instructions and human review.
+**Apply to Scandinavia** is the community behind this project. Connect with us for academic application guidance, updates and discussion.
 
 [Telegram channel](https://t.me/applytoscandinavian) · [Discussion group](https://t.me/applydenmarkfinland) · [Instagram](https://instagram.com/applytoscandinavian)
 
