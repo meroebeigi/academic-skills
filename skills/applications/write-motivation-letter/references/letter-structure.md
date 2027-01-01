@@ -1,0 +1,11 @@
+# Adaptive motivation-letter structure
+
+Mandatory official questions, template, language and word/character/page limits first. Identify genre by function (see [document-type identification](document-type-identification.md)). If separate form answers required, map each question to confirmed evidence, answer in required order with its individual limits; don't impose an essay. Otherwise choose flexible paragraph purposes, not fixed count:
+| Level | Narrative purposes | Default body word range (motivation letter only) |
+| --- | --- | --- |
+| Master's | Research-driven/academic opening; relevant learning and experiences; specific verified curriculum/research features and reasons; academic development and confirmed future goals | 500–750 |
+| PhD | Genuine scientific motivation; relevant thesis/research contributions and methods; specific verified project/group publications and connections; methodological development and realistic potential contribution; longer-term goals | 400–600 |
+| Postdoc | Scientific identity, actual doctoral/subsequent contributions, methodological depth, specific group/project research alignment, actual collaboration/independence and future research goals | 500–700 |
+| Other research positions | Scientific interest, supported expertise/contributions, verified objectives/methods, realistic project contribution and future development | 400–600 |
+
+Use shorter if sufficient or official limits dictate; never add filler to reach a range. Planned SOP/cover-letter uses different methodology; do not generate those genres. Earlier discussion of SOP 500–1,000 / postdoc cover 500–700 / research cover 400–600 is provisional only for separately designed skills. Count body words distinctly from addresses/signature; follow official counting conventions and individual limits, report actual counts. Personalized opening link actual journey to selected research question/opportunity. Each paragraph has a distinct purpose and uses selected evidence not full CV chronology. Close forward-looking with confirmed near-end future goals and realistic fit/contribution, not repeated opening or unsupported superiority. If target asks true cover letter/SOP, stop routing rather than relabel.

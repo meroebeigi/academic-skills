@@ -38,7 +38,9 @@ See [source coverage](discovery/find-academic-supervisors/references/search-sour
 ## Applications
 
 - [Create, improve and tailor an academic CV](applications/tailor-resume/SKILL.md) — master CV, independently tailored versions, separate assessment and change log; Word/PDF by default, optional LaTeX.
-- [Write an academic motivation letter](applications/write-motivation-letter/SKILL.md)
+- [Write an academic motivation letter](applications/write-motivation-letter/SKILL.md) — create, improve, tailor or critically review; candidate-approved narrative and scientific connections, Word/PDF and comprehensive assessment/source report.
+- `write-statement-of-purpose` — planned, not implemented.
+- `write-academic-cover-letter` — planned, not implemented.
 
 ## Academic CV contract
 
@@ -47,6 +49,16 @@ The CV skill supports creating a comprehensive master CV, improving an existing 
 The general European guide adapts to a selected country's academic application practices and official institutional requirements. Official template, page/format/language limits and academic AI-use rules take priority; otherwise use clean professional machine-readable design and appropriate academic length. Deliver editable Word and matching PDF by default, optional LaTeX, and a separate comprehensive assessment report (candidate profile, requirement mapping, skills/evidence gaps, change log, development roadmap and QA/readiness). Reuse authorized verified discovery evidence and selected IDs; no automated CV batches, external sharing or submission.
 
 See [candidate assessment](applications/tailor-resume/references/candidate-assessment.md), [tailoring methodology](applications/tailor-resume/references/tailoring-methodology.md), [professional summary](applications/tailor-resume/references/professional-summary.md), [skills-gap analysis](applications/tailor-resume/references/skills-gap-analysis.md), [report](applications/tailor-resume/references/assessment-report.md), [regional guidance](applications/tailor-resume/references/regional-guidance.md), [workflow handoff](applications/tailor-resume/references/structured-handoff.md) and [acceptance checks](applications/tailor-resume/references/validation.md).
+
+## Academic motivation letter contract
+
+Create, improve, tailor or critically review a genuine motivation letter for selected master's, PhD, postdoctoral and research positions. Classify official requested document by actual purpose: `write-statement-of-purpose` and `write-academic-cover-letter` are separate planned skills (not implemented); do not substitute a motivation letter. No dedicated scholarship/fellowship or general industry letter. Review-only returns a paragraph-by-paragraph assessment without automatic rewriting.
+
+Use CV/profile and official instructions first; interview candidate about actual motivations, relevant publications and individual contributions, research and teaching experience, why suitable, strengths/weaknesses and confirmed future goals. Verify current institutional features and group/project/publications, analyze accessible abstract/full text, choose one or two relevant scientific links and confirm candidate genuinely endorses the connection; never claim prior reading/following without confirmation. Explain weaknesses and gaps to applicant before proposing truthful narrative and improvement goals. Explicit applicant approval of target-specific narrative and scientific connections is mandatory before full drafting or substantive rewrite. Candidate-authorized sensitive circumstances only. Write natural academic English or required language; selective evidence-based narrative complements CV, personalized opening and confirmed future goals near end, actual question-by-question mapping and official limits first.
+
+Assess letter quality with fixed weighted rubric (20/20/20/15/10/10/5), separate evidence coverage (minimum 80% definitive, provisional otherwise), aim quality ≥80 without exaggeration, before/after assessment when applicable and critical issues separate. Check official AI-use/authoring policy before drafting; no fabricated claims, invented motivations, copied text or detector bypass. Deliver Word and matching PDF by default and separate comprehensive assessment, source verification, approval and revision report; official format first. Keep reusable candidate-approved narrative profile and independent versions privately, selected IDs/verified discovery and CV handoffs only; no automatic letter batches, external sharing or submission. European guidance adapts to the selected country's and institution's actual instructions.
+
+See [document routing](applications/write-motivation-letter/references/document-type-identification.md), [interview](applications/write-motivation-letter/references/candidate-interview.md), [publication analysis](applications/write-motivation-letter/references/publication-analysis.md), [approval gate](applications/write-motivation-letter/references/candidate-approval.md), [critical review](applications/write-motivation-letter/references/critical-review.md), [quality rubric](applications/write-motivation-letter/references/scoring-methodology.md), [assessment report](applications/write-motivation-letter/references/assessment-report.md), [regional guidance](applications/write-motivation-letter/references/regional-guidance.md) and [validation](applications/write-motivation-letter/references/validation.md).
 
 ## Outreach
 
@@ -101,7 +113,7 @@ The CV skill also includes a reusable LaTeX academic CV template for applicants 
 
 [PDF preview](applications/tailor-resume/assets/academic-cv.pdf) · [Editable LaTeX](applications/tailor-resume/assets/academic-cv.tex) · [Required class file](applications/tailor-resume/assets/cvhari.cls)
 
-When no official or applicant limit applies, motivation-letter body lengths default to 500–750 words for master's, 400–600 for PhD, and 500–700 for postdoc/research appointments. The skill asks for genuine applicant motivation before writing a finished letter.
+When no official or applicant limit applies, genuine motivation-letter body lengths are flexible: 500–750 words for master's, 400–600 for PhD, 500–700 for postdoc, 400–600 for other research appointments. Candidate approval of proposed narrative and scientific connections is mandatory before drafting. Word and matching PDF plus separate assessment/source report by default. SOP and academic cover letter are separate planned skills.
 
 ## Copy-ready prompts
 
@@ -138,7 +150,7 @@ Use $tailor-resume to [create a master CV / improve my existing CV / tailor a se
 ### Write an academic motivation letter
 
 ```text
-Use $write-motivation-letter with my CV and the official application instructions [URL or attachment]. I am applying to [programme or position]. My reasons are [motivations], and my goal is [academic or research goal]. Answer the required questions within [word limit], ground claims in my evidence, and return a complete letter for my review.
+Use $write-motivation-letter in [create / improve existing / tailor / critical review only] mode with my CV and official instructions [URL or attachment, target ID]. First identify whether the institution requests a genuine motivation letter, SOP or cover letter; route planned skills honestly if required. Ask only necessary unanswered motivation questions about my relevant publications, research/teaching, why I am suitable, weaknesses and future goals. Investigate verified programme/group features and publications; propose narrative, scientific connections and truthful gap framing for my approval BEFORE drafting. Follow policy, mandatory questions, limits and language. Provide Word and matching PDF by default if drafting is authorized, plus separate comprehensive assessment/source report and quality/evidence coverage; review-only returns assessment, not automatic rewriting. Preserve independent versions privately and do not submit.
 ```
 
 ### Draft PhD supervisor emails
