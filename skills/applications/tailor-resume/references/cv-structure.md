@@ -1,0 +1,13 @@
+# Adaptive academic CV structure
+
+Use official mandatory template/sections and limits first. Otherwise start with name/professional contact header, then **Professional Summary** (an actual opening summary, not just a headline), followed by an adaptive sequence. Follow [professional-summary](professional-summary.md) and [academic-content](academic-content.md). Omit empty sections; do not add sections with invented contents. Use standard headings and readable dates; reverse chronological within relevant sections unless the official format dictates different ordering. Use a short cross-reference to a thesis in Education if substantively described in Research Experience to avoid repetition.
+
+| Mode/level | Typical priority after summary (adapt to evidence, not rigid) |
+| --- | --- |
+| Master academic CV | Education, Research Experience, Professional Experience, Projects, Research Outputs, Skills, Awards/Funding, Teaching/Service, other documented sections; comprehensive relevant history and outputs |
+| Master's | Education, relevant coursework/credits and distinctions, thesis/capstone, projects, research or work experience, skills/languages, outputs and achievements if available |
+| PhD | Education and thesis, Research Experience, methods and scientific outputs/projects, Skills, additional professional experience, awards/teaching/service |
+| Postdoc | Research Experience (doctoral and later), Research Outputs, contribution/independence, methodological expertise, Education, projects/funding and collaborations, teaching/mentoring/service |
+| Research-focused appointment | Research/technical and professional experience, relevant methodologies, documented results/projects and outputs, Education, skills and relevant grants/service |
+
+Do not label a master's graduate as a doctoral researcher or a doctoral applicant as a postdoctoral fellow. Use official historical role and degree titles; candidate-confirmed future goals can be expressed in summary/interests, not titles. Use a dedicated Research Experience section when substantive documented research exists; accurately label course projects, theses, internships and industrial work. For a less experienced candidate, documented coursework/labs/thesis can be relevant without renaming them scientific employment. Strong research history can be preserved in the master and selectively prioritized in derived versions, labeling selected publications/outputs and keeping required complete histories. Avoid hiding chronological gaps or removing required disclosures. If section or opening summary is forbidden by an official fixed template, comply, use equivalent field where permitted and document the exception. No self-assigned prestige, admission probability or GPA conversion.

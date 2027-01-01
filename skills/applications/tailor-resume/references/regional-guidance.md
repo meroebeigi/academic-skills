@@ -1,0 +1,13 @@
+# European academic CV guidance (main)
+
+Use the shared methodology for selected European academic/research applications; a standalone master may be country-neutral. User may choose one or more countries, but tailor each selected programme/role independently. If a target is ambiguous, ask which country/institution and intake or position. Treat official vacancy, programme, employer and applicable declaration rules as authoritative. Do not prescribe universal European CV length, photo, nationality, title, degree equivalence, grading conversion, language certificate validity or recruitment rules.
+
+## Official starting points
+
+- [ENIC-NARIC country pages](https://www.enic-naric.net/page-countries-of-the-networks) for national education systems, competent recognition bodies and credential information. Use original degree and transcript; include an official recognition statement only when supplied and relevant. A national-system explanation is not proof of the applicant's individual recognition or eligibility.
+- [Europass CV](https://europass.europa.eu/en/create-europass-cv) for the official format when required or requested and permissible. Use offline preparation where possible; external profile creation/upload requires explicit approval.
+- The specific institution's official admissions/doctoral school/HR/research recruitment page and current posting or applicant guide are primary for academic level, mandatory criteria, language, CV/research-output format, page limits, template, referee handling, declaration and document submission. For industrial/partner research use both official employer and university routes where applicable.
+
+## Regional application checks
+
+Identify whether application is degree admission, doctoral admission plus employment, fellowship or research employment; do not assume one route proves another. Preserve official titles, translations, degree dates/status, grading scale, coursework/credits (no invented ECTS), certified language details and personal contribution. Verify whether separate publication list, academic portfolio, degree evidence, sample, reference list or declaration is required; don't stuff unsolicited materials into CV. Follow official template and privacy choices; no blanket headshot or sensitive information convention. Different countries/institutions may have different eligibility and appointment rules; separately note unresolved requirements, do not provide legal determinations or invent equivalence. If country-specific guidance unavailable, disclose, request target instructions and apply only common evidenced presentation. The Nordic edition provides dedicated five-country starting routes; common factual integrity and QA identical.

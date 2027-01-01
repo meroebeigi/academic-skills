@@ -1,5 +1,7 @@
 # Section-by-section academic CV tailoring
 
+Use [CV structure](cv-structure.md), [professional summary](professional-summary.md) and [academic content](academic-content.md) for the agreed defaults. The examples below describe permissible paraphrasing and alignment only.
+
 ## Rewrite the entire CV
 
 Review every existing section, not only the summary and skills. Rewrite, reorder, condense, or remove content wherever the evidence and target justify it. Retain accurate material that remains relevant. Comprehensive tailoring does not require cosmetic changes to fixed facts or inventing content for absent sections.
@@ -10,7 +12,7 @@ Replace a generic headline with a truthful description of the candidate's curren
 
 ### Summary, profile, or About Me
 
-Rewrite the existing profile, or add a brief profile when appropriate for the requested format. Connect academic background, strongest supported methods or achievements, and the target research direction. Express future interests as interests, not past accomplishments. Prefer specific evidence over claims such as passionate, world-class, expert, or perfect fit.
+Every CV includes an opening Professional Summary after the name/contact header and before other sections, except when a mandatory template prohibits it; use an equivalent field where permitted and record the exception. Rewrite or assemble it only from confirmed facts. Propose research directions as suggestions, ask for candidate confirmation before inclusion, and never describe them as past expertise. Connect academic background, strongest supported methods or achievements, and the target research direction. Express future interests as interests, not past accomplishments. Prefer specific evidence over claims such as passionate, world-class, expert, or perfect fit.
 
 ### Education
 
@@ -62,7 +64,7 @@ For the most important selection criteria, record internally:
 | --- | --- | --- | --- | --- |
 | Requirement or preferred qualification | Specific entry, project, or output | Direct, transferable, interest only, confirmed gap, or unknown | Appropriate section | Clarification needed, if any |
 
-Use this mapping to check coverage, not to manufacture a numerical match score. If the user requests a comparison, provide a concise evidence-based match table and explain unverified criteria. Do not describe a keyword count as a probability of admission, interview, or selection. No separate job-description-analyzer skill is required; perform the analysis within this workflow.
+Use this mapping to check coverage, not to manufacture a numerical match score. Provide a comprehensive separate evidence-based requirement mapping, skills gaps, missing evidence and development recommendations by default; see [skills-gap analysis](skills-gap-analysis.md). Do not describe a keyword count as a probability of admission, interview, or selection. No separate job-description-analyzer skill is required; perform the analysis within this workflow.
 
 ## Relevance, ordering, and keyword decisions
 
@@ -94,6 +96,6 @@ Choose the pattern that matches the actual evidence; the bracketed terms below a
 
 Prefer a precise action verb that reflects the evidence. Distinguish led, developed, implemented, supported, contributed to, analysed, validated and assisted; these are not interchangeable. Use one main contribution per bullet and avoid overloading it with unrelated tools. A result can be a supported finding, implementation, experiment, dataset, report, publication or qualitative improvement; not every contribution needs a number.
 
-When numeric results are supplied, preserve units, experimental/model conditions, comparison baseline, scope and uncertainty. Only derive a metric if the necessary inputs are provided and the calculation is valid; retain its derivation in the separate review notes. Do not silently round, generalize a single result to an overall claim, or attribute a team achievement to the applicant individually.
+When numeric results are supplied, preserve units, experimental/model conditions, comparison baseline, scope and uncertainty. Do not independently add new calculated achievements or derived metrics as CV facts. Ask the applicant to confirm and supply supporting evidence for any additional metric; retain its documented derivation in the separate review notes. Do not silently round, generalize a single result to an overall claim, or attribute a team achievement to the applicant individually.
 
 Before finalizing, read any supplied cover letter or statement for consistency of dates, degree status, role, publication status, research direction and metrics. Keep the CV concise and evidence-led; let the letter explain motivation rather than repeating an identical narrative.

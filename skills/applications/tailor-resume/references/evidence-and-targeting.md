@@ -1,5 +1,7 @@
 # Applicant evidence intake and academic targeting
 
+Companion to [candidate assessment](candidate-assessment.md) and [tailoring methodology](tailoring-methodology.md). Use a CV or structured profile first; obtain supporting evidence only as needed. The core skill also supports general improvement without a specific target.
+
 ## 1. Establish the authoritative candidate record
 
 Read relevant applicant-supplied documents, including their current master CV, transcript, thesis/project descriptions, publications and explicitly confirmed corrections. Do not treat generic memory, examples, guessed equivalencies or the target posting as evidence of the applicant's credentials.
@@ -30,7 +32,7 @@ When the posting is inaccessible, request official text. If working from supplie
 For each important requirement or preferred criterion, record:
 | Criterion and type | Source | Applicant evidence and location | Evidence classification | Action in CV | Gap / question |
 | --- | --- | --- | --- | --- | --- |
-| Mandatory, preferred, or contextual | Official URL or supplied posting | Specific role, degree, module, project, publication or confirmed fact | Direct; transferable; interest only; confirmed gap; unknown | Profile, education, research, skills, outputs, etc. | Evidence needed, known gap, or none |
+| Mandatory, preferred, or contextual | Official URL or supplied posting | Specific role, degree, module, project, publication or confirmed fact | Direct; partial; transferable; interest only; confirmed gap; missing/unverified evidence; not applicable | Profile, education, research, skills, outputs, etc. | Evidence needed, known gap, or none |
 
 - Direct evidence supports a factual claim.
 - Transferable evidence supports a precise connection, not a claim that the target method has already been used.
@@ -53,11 +55,11 @@ For multiple targets, maintain an independent evidence map and file set per targ
 
 ## 5. Final candidate-facing review report
 
-Provide a compact report separate from the CV:
+Provide the comprehensive [assessment report](assessment-report.md) and [skills-gap analysis](skills-gap-analysis.md) separate from the CV. The intake review contributes:
 - Target and official source, format and length requirements.
 - What changed by relevant section and why.
 - Important criteria and the strongest supported evidence now visible in the CV.
 - Confirmed mandatory gaps, unknown evidence, questions and any factual conflicts resolved by applicant confirmation.
 - Actual generated formats, version names and whether the documents are ready for applicant review or require further facts/format checks.
 
-Do not turn this report into a second CV, introduce a score, or claim that the applicant is likely to be admitted or hired.
+Also provide a traceable change log and short/long-term development recommendations, private evidence and QA status as specified in the assessment report. Do not duplicate the whole CV, invent a score or claim likely admission/hiring.

@@ -15,7 +15,7 @@ A workflow coordinates two or more standalone skills. Each can run independently
 2. **Discovery or verification:** search live sources or verify the applicant's existing targets. Deliver evidence, coverage and unresolved requirements.
 3. **Selection:** the applicant chooses specific opportunities or researchers. Recheck current status and mandatory criteria where relevant.
 4. **Preparation:** load appropriate companion skills, collect authentic evidence and prepare separate target-specific drafts.
-5. **Review and handoff:** inspect deliverables, label gaps, preserve the master CV and private checkpoints. Never send or submit.
+5. **Review and handoff:** inspect deliverables, label gaps, preserve the master CV and private checkpoints. For each selected academic target, the CV skill delivers independent editable/rendered CV versions (official format or Word/PDF default) and a separate comprehensive candidate/requirement assessment, skills gaps, change log and development roadmap; the mandatory opening Professional Summary uses only supported facts unless an official template prohibits it. Never send or submit.
 
 This is the general edition. Choose countries supported by each discovery skill (all four discovery skills: European countries).
 
