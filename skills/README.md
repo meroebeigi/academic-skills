@@ -70,6 +70,8 @@ See [discovery handoff](outreach/draft-phd-supervisor-emails/references/discover
 
 ## How to use a skill
 
+Use standalone skills individually or via the [four workflows](../workflows/README.md). Workflows share [methodological references](../workflows/shared/workflow-methodology.md) but each uses its own separate private applicant workspace, profile, documents and tracker. Application readiness is assessed separately from each skill's fit/quality scores. Optional interview support is a planned skill (`prepare-academic-interview`), not yet implemented.
+
 Open the linked SKILL.md and provide its complete folder, including its references and assets, to a compatible AI environment using that platform's supported mechanism. In Codex, invoke an installed skill with `$skill-name` where supported. Other hosts may require attaching or loading the instructions explicitly. The skills require appropriate host tools for live web research, calculations or file generation; this repository does not supply an autonomous agent or a scheduler.
 
 ### Clone this edition
