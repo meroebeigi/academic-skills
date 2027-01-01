@@ -1,0 +1,3 @@
+# Subject lines
+
+Initial: short and specific to the inquiry, discipline/project and relevant route. Examples of patterns (not real vacancies): PhD inquiry | [specific topic]; PhD project [verified reference] | [method/question]; [verified fellowship] | PhD supervision inquiry. Use an official mandatory vacancy reference when stated; no false awards, urgency, vague Request or flattering language. Prefer a single clear subject without multiple requests. For follow-up, reply or meeting inside an existing thread retain the exact original subject/thread convention; ask for it if missing, do not invent a prior thread or manually imply an unverified response. A new standalone meeting inquiry may have a specific subject when appropriate.
