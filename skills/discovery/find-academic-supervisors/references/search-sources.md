@@ -1,53 +1,42 @@
-# Supervisor search brief, sources and coverage
+# Supervisor discovery brief, sources and coverage
 
-Search-only requires named countries, research topic and the goal (PhD supervision, collaboration, or both). A CV is optional for discovery, but personalized assessment requires sufficient candidate evidence. Do not treat lack of a CV as reason to stop a search-only request. Preserve comprehensive/focused search and institution verification in both modes.
+## Scope and search mode
 
-## Gather the search brief
+General edition: explicitly named European countries; clarify broad regional requests into selected countries. Confirm PhD supervision, postdoctoral hosting or both; research topics/methods, optional candidate assessment, hard filters, soft priorities and focused/comprehensive depth (comprehensive default if no preference). If inferred from supplied profile, propose research directions and obtain confirmation. Search-only needs no documents; candidate assessment CV or structured profile first, extra evidence only as needed. Restrict external queries to research topic/method and public researcher facts, never transmit candidate private documents.
 
-Use information already supplied. Ask together for missing essential inputs:
-- A named target country or explicitly selected countries. The collection focuses on Nordic countries of Denmark, Finland, Norway, and Sweden, and this skill supports other named countries on request. Start with one country by default. Ask the candidate to narrow regional or worldwide requests to a named country list before searching.
-- Research area, proposed topic, or research questions.
-- In candidate assessment mode only, a readable CV or structured summary covering education, research, methods, skills, publications, and experience. If an attachment is unreadable, request readable text or offer search-only; do not invent qualifications.
+## Approved source categories and starting routes
 
-Clarify PhD supervision, collaboration, or both only when the goal is unclear.
+Use live web research. Verify current official appointment and role independently of research databases; third-party profiles are discovery leads. Search applicable sources, respect access controls, subscriptions and inaccessible pages; no credentials required by the skill, do not claim a blocked source was searched. Original published work, publisher/repository, official project/group and authoritative funder evidence verify facts; a profile, index, general grant or old vacancy alone does not establish current role, supervision authority or funding.
 
-Ask the candidate to choose:
-- **Comprehensive:** inventory and search every university in each target country before finalizing the shortlist.
-- **Focused:** prioritize relevant institutions and departments; stop only after the requested number of qualifying matches is found and all initially identified relevant departments have been checked.
+| Source | URL / route | Purpose |
+| --- | --- | --- |
+| Official institutions and recognized research employers | Current official institution directories, faculty/lab/group and industrial R&D pages | Current appointment, affiliation, research directions, role authority, professional contacts and practical facts |
+| Google Scholar | https://scholar.google.com/ | Discover relevant publications/authors; not citation scoring |
+| ORCID | https://orcid.org/ | Corroborate public identity and research record; not sole appointment proof |
+| OpenAlex | https://openalex.org/ | Identify research outputs/author records; verify claims against originals |
+| Scopus | https://www.scopus.com/ | Search relevant scholarly records only where authorized/access available |
+| Web of Science | https://www.webofscience.com/ | Scholarly discovery where authorized/access available |
+| ResearchGate | https://www.researchgate.net/ | Research discovery leads, not proof of current appointment or eligibility |
+| EU CORDIS | https://cordis.europa.eu/projects/en | Verify relevant project facts in support of researcher discovery; no automatic recruitment inference |
+| Original publishers, repositories, scholarly data/software/patent sources | Official output/DOI or repository links identified during discovery | Specific contribution/title/date, identity and methods |
+| National research portals, government/funder and group websites | Resolve current authoritative routes for selected countries | Relevant public research and funding/participation evidence |
+| Official research vacancy and host routes | Employer official application/admission/host pages when relevant | Explicit recruitment/hosting/funding only where supported |
 
-If the candidate has no preference, default to comprehensive. Do not silently select a mode without offering the choice. Ask for the desired shortlist size, with a default of up to 50 researchers per country. Honor a different requested size. The limit applies to the final shortlist, not discovery or institution coverage. Return fewer if evidence does not justify the requested number.
-
-Ask once about practical constraints such as intended start date, study language, location restrictions, institution preferences, and remote collaboration. Proceed if there are no preferences. Record which constraints are hard requirements. Rank by research fit and report funding separately; do not make funding a default ranking criterion. Respect any explicit hard funding requirement.
-
-When assessing a candidate, extract a concise CV profile distinguishing demonstrated experience from aspirations. Do not infer personal attributes such as age, nationality, ethnicity, or health. Do not send the CV or identifying details to external services or search engines; use topic and method keywords for discovery.
-
-
-## Establish coverage
-
-Use live web research. If unavailable, report that verification is blocked; do not present recalled researchers as verified results.
-
-For comprehensive searches, build a country-wide university inventory from current ministry, accreditation, national university association, or equivalent authoritative directories. Include public, private, specialist, and technical universities without prestige filtering. Where no complete official directory exists, reconcile credible directories and explain coverage limitations.
-
-For focused searches, identify and record the initial set of relevant institutions and departments before evaluating individual researchers. Record why they were selected. Do not redefine this initial set simply to stop early. Newly discovered relevant units can be added, with the expansion recorded. If the requested number is not found after checking the initial set, expand the search; if reasonable discovery sources are exhausted, return fewer and explain the limitation.
-
-Include relevant research institutes outside universities, clearly labelled. For PhD searches, verify any university partnership or degree-awarding arrangement needed for supervision; if unconfirmed, flag it without implying independent degree-awarding authority. List institute coverage separately from university totals.
-
-Keep an institution ledger with stable institution IDs. Deduplicate alternate names, renamed institutions, and campuses belonging to the same university while retaining distinct institutions. Record joint and branch arrangements explicitly and explain the counting basis where ambiguous.
+Investigate all applicable platforms and relevant official routes across selected countries, document not applicable and access barriers. No university rankings, h-index, citation counts or publication volume as eligibility, scientific fit or priority signals. Basic relevant project information only, no comprehensive grant portfolio.
 
 
-## Search institutions
 
-Use research-topic synonyms, related concepts, local-language equivalents where useful, and methods specified in the brief or from the supplied CV. Consider unexpected departments and interdisciplinary centres.
+## Inventory and investigation
 
-Count a university as searched only after:
-1. Searching its official website using topic synonyms.
-2. Inspecting relevant departments or centres.
-3. Checking accessible faculty or laboratory directories.
+Build an official country-wise ledger of recognized universities (public/private/technical/specialist, university colleges/UAS when applicable), academic hospitals, independent institutes/labs, specialist centers and relevant corporate R&D organizations with documented plausible doctoral collaborations or postdoctoral hosting. Use current official ministry/accreditation or association directories, research agency networks, research center/industry partnership directories and institutional sites. Record directory coverage and gaps; industry inventory scoped to confirmed research interests and credible applicable official directories, not fabricated exhaustive universe. Include institution category, official domain, recognition, verified university partnership/degree authority as relevant, source date; do not assume authority from name. Deduplicate aliases/campuses, record joint institutions distinctly as needed. Document nonapplicable reason and source.
 
-Record the units searched, terms used, and supporting URLs. If required resources are inaccessible and cannot be adequately checked through official alternatives, mark coverage incomplete rather than silently complete. A no-match result describes the search outcome; it is not proof that no relevant researcher exists.
+Search in English and relevant local-language variants, confirmed topics/synonyms, methodologies, adjacent departments and group terms. Report English while preserving original names, titles and research outputs. At institution/unit level inspect official domain, relevant department/centre/group and accessible official faculty or laboratory directories, supplement with relevant output data; record actual query, route, language, date/date checked, matches, blockers and next unit. Mark searched only after actual checks or adequate authoritative alternatives. Status: Not started, In progress, Searched with matches, Searched with no verified match, Incomplete/inaccessible, Outside focused scope, Not applicable (document evidence). No-match reports search outcome, not proof no researcher exists.
 
-Use these coverage statuses: Not started; In progress; Searched with matches; Searched with no verified match; Incomplete/inaccessible. In focused mode, mark inventoried institutions outside the selected scope as Outside focused scope rather than searched.
+## Stopping rules
 
-In comprehensive mode, search every inventoried university before finalizing ranking, even if the requested number has already been found. Complete the identified relevant research-institute checks as well. In focused mode, apply the agreed stopping rule and disclose the narrower coverage.
+- Focused: identify initial relevant units and rationale before individual search. Default 50 distinct qualifying researchers total across selected countries (user can request another target). Search all selected countries and applicable source platforms (actual attempts and limitations documented), check all initially identified units, expand if needed, finish current batch after target, return all additionally qualifying results, not just 50. Document outside-focused-scope institutions. If fewer justified, report exhausted/reasonable coverage and reason, never broaden filters silently.
+- Comprehensive: investigate every relevant inventoried institution, department, lab and group, and applicable sources in chosen countries; no numerical target or cap. If credible directory gaps, inaccessible sources without adequate official alternatives or unsearched relevant units, report partial/incomplete, not exhaustive. No match count proves completeness.
+- Focused completion `target_met` requires target and required scope/source investigation or documented attempts, current verification; `justified_shortfall` for reasonable source exhaustion; `partial_interrupted` for interruption/blockers/unfinished essential verification/output. Comprehensive `complete` only with actual applicable unit/source coverage and usable output, else `partial_interrupted`. Save private evidence/next steps, disclose limitations.
+- Assessment counting: unique verified researcher with at least one requested plausible role, hard filters satisfied and definitive compatibility ≥60 with evidence ≥80 (or requested higher threshold); unknown availability/funding/ordinary role authority labels allowed unless hard constraints require confirmation. Search-only: unique verified relevant High/Medium topic match, role and hard filters, no personal scores. Count each person once overall across countries/goals and keep joint affiliations; country counts may overlap, explain denominator. No capping comprehensive or beyond-target focused qualifying discoveries.
 
-Use aggregators for discovery only. Verify substantive claims using original institutional, laboratory, publisher, publication, or repository sources.
+Verify each delivered identity and current appointment, relevant outputs, candidate-role assessment and evidence with [verification](researcher-verification.md). Report only aggregate exclusion reasons (detailed logs private); recheck material facts before delivery and resume.

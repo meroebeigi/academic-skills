@@ -1,23 +1,25 @@
-# Supervisor delivery QA
+# Acceptance checks
 
-## Verify and deliver
+Check these assertions before delivering; where tools are absent or a check fails, repair or label partial/blocked and describe the limitation. This is a portable behavioral test checklist, not bundled executable automation.
 
-Before delivery, reopen the saved workbook through available workbook tooling and inspect populated sheets and layout. Check that:
-- Every shortlisted researcher meets minimum evidence and active/non-retired requirements, passes hard constraints, and has High or Medium fit with a specific CV connection in candidate assessment mode; in search-only mode, has High or Medium topic alignment supported by research evidence and no personal fit conclusion.
-- Confirmed opportunities have supporting current sources; uncertainties and older research are labelled.
-- Researchers are deduplicated and country counts follow the recorded convention.
-- Coverage totals reconcile with ledger rows, and completion claims match the chosen search mode.
-- Names, URLs, dates, filters, and sheet contents are usable. Do not invent missing values.
+## Search and sources
 
-Keep the final chat response to a brief completion or partial-progress summary and the workbook download link. Do not reproduce the shortlist or top matches in chat.
+- Correct branch-specific geography confirmed; no silent expansion. Both PhD supervision and postdoctoral hosting supported, alone or together; search-only without documents and assessment with academic CV/structured profile and only needed supplements. Confirm inferred interests before searching.
+- All funding circumstances unless user sets a hard filter. Potential hosts/supervisors without advertised vacancies accepted on documented research role; unknown authority, recruitment and funding separate, no guarantee based on job title or grant. Academic and industrial research and verified partnership routes considered.
+- Focused target defaults to 50 distinct qualifying researchers total across selected countries; attempts for all applicable source families/platforms, countries and initially inventoried relevant units before completion, finish current batch, include surplus. Justified shortfall with actual coverage; do not fill with unqualified leads. Comprehensive searches every inventoried relevant institution/unit and applicable source; no cap. Inaccessible or unsearched applicable units => partial. Preserve actual multilingual queries and English reporting.
+- Recheck current official identity and appointment, role authority/eligibility and restrictions separately; name match, generic title or a third-party profile alone insufficient. Visiting, adjunct or emeritus exception needs official current appointment, continued relevant research and appropriate authority. A retired legacy biography alone is excluded.
+- Research evidence includes at least one specific verified relevant contribution, aims for three to five where available; five-year lookback at run date, older only with continuing research and stated rationale. Verify original contribution authorship/role and relevance, professional contacts source and date, public mentoring, relevant capabilities and basic project information. No assumed access, inferred email, private contact, prestige, citation metrics or rankings. Missing email alone does not exclude.
 
-Exclude outreach drafting from this skill. Do not contact researchers, submit applications, or upload the CV. Do not promise admission, supervision, funding, or a response.
+## Match, priority and deduplication
 
-## Acceptance scenarios (illustrative)
+- PhD weights 40/15/20/15/10; postdoc 25/20/30/10/15; each sums to 100. Use role-specific formulas in [scoring methodology](scoring-methodology.md); definitive result only at ≥80 evidence coverage; match ≥60 (or stated higher threshold). Known zero counts in coverage; unknown never zero. Example PhD known weighted 74 of 90 = 82.22 match, coverage 90; postdoc 68 of 90 = 75.56. Exactly 60 at exactly 80 coverage passes if all other rules met; 59.99 or 79.99 coverage fails, use unrounded values. No score for search-only; High/Medium documented topic relevance only.
+- Eligibility/authority labels independent of match; an applicant with both goals gets separate scientific models and independent role status. One same verified researcher in two institutions with both qualifying goals = one unique person, two role assessments (with affiliation overlap labelled). No averaging cross-role scores. No fit score used to override explicit mandatory exclusion.
+- Outreach priority 65/10/10/10/5 sums to 100; apply [priority model](priority-scoring.md) only to candidate-assessed qualifying role(s). If funding/country not stated, applicable A=85; match 80, recruitment 100 and authority 100 => 84.71, coverage 100; unknown recruitment => 82.67, coverage 88.24, incomplete. Known zero differs from unknown; no preference means N/A and redistributes proportionally. Preserve original/effective weights, known evidence, completeness and restrictions. Complete then incomplete actionable role groups; explicit unavailable/no-contact reference rows last, no invitation; no rank based on bibliometrics. Primary ordering role recorded when both requested.
+- Confirmed unavailable researcher without no-contact requirement may remain a clearly labelled reference if otherwise in scope; do not imply recruitment. Confirmed no appropriate role or hard-filter failure excluded. A qualifying researcher whose other requested role does not qualify appears once for the qualifying role only. Individual low-fit, insufficient-evidence, unverified, superseded or hard-filter-failed researcher records excluded from current workbook/CSV; coverage summary only, no individual excluded tab. No false zero totals for blocked sources.
 
-- No CV: rank topic alignment only; do not imply personal fit or admission likelihood.
-- Comprehensive search reaches 50 researchers early: finish recognized university coverage before ranking; shortlist up to 50 per country.
-- Focused search: inspect all initially recorded relevant units; report limitations.
-- Researcher has two affiliations or repeated publication records: deduplicate by identity, retain verified affiliations and country mapping.
-- Emeritus or unverifiable active appointment: exclude; recent publications alone do not prove an active appointment.
-- Strong topical match with no evidence of funding/recruitment: retain unless hard filters exclude, explicitly mark both unknown.
+## Workbook, CSV, tracker and handoff
+
+- Verify workbook opens, sheet names/headers and joins using [output schema](output-schema.md), up to 15 applicable sheets; all records' IDs unique in shortlist and valid foreign keys in supporting tables. English narrative; preserve original names, titles, links, dates. Dashboard counts agree with deduplicated current rows, overlap labelled. Source links, coverage, summary counts, contact/eligibility statuses correctly distinguished; readable widths, filters, charts when possible, numeric fields actual numbers, CSV values match applicable tabular data; safe literal text. Search-only omits candidate-specific sheets/fields/scores. No invented rows if empty.
+- Exercise repeat case conceptually: prior verified A and B have user notes; new verified A changed affiliation (identity proven) and C qualifies; B not reverified. Current report contains A/C only, with new/changed summary and aggregate no-longer-verified count. Updated private versioned master preserves A's and B's contact notes, B historical/reverification pending, C added blank activity; no newly excluded lead, no guessed closure. Partial run preserves last successful baseline, no deletion/overwrite of original master, label blockers, preserve prior user history. No schedule or contact actions.
+- Legacy Candidates sheet or current Academic Supervisors & Hosts usable by workflow with stable IDs and linked evidence; select current appropriate verified PhD role only for separate PhD email drafting, not the postdoc-only host, not historical tracker entries. No external outreach or submissions.
+- If live tools are blocked or files cannot be produced/reopened/inspected, communicate verified partial results, actual constraints and missing artifact/check; no fabricated completion. Before handoff record what was checked, unresolved gaps, paths and dates; keep applicant information, research plans and private tracker out of public GitHub.

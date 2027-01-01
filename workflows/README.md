@@ -7,7 +7,7 @@ A workflow coordinates two or more standalone skills. Each can run independently
 | [PhD vacancy and application](find-positions-and-tailor-cv/SKILL.md) | [PhD finder](../skills/discovery/find-phd-positions/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md), [motivation letter](../skills/applications/write-motivation-letter/SKILL.md) | Verified shortlist and documents for applicant-selected roles |
 | [Postdoc vacancy and application](find-postdocs-and-prepare-application/SKILL.md) | [Postdoc finder](../skills/discovery/find-postdoc-positions/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md), [motivation letter](../skills/applications/write-motivation-letter/SKILL.md) | Verified postdoc shortlist (conditional opportunities separate) and target-specific CV and cover letter |
 | [Master's programme and application](find-masters-and-prepare-application/SKILL.md) | [Master's finder](../skills/discovery/find-masters-programs/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md), [motivation letter](../skills/applications/write-motivation-letter/SKILL.md) | Comprehensive verified programme shortlist (conditional separated), Excel/CSV and selected application documents |
-| [Supervisor discovery and outreach](academic-application-workflow/SKILL.md) | [Supervisor finder](../skills/discovery/find-academic-supervisors/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md) when needed, [outreach](../skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Verified researcher shortlist and personalized email drafts |
+| [Supervisor discovery and outreach](academic-application-workflow/SKILL.md) | [Supervisor finder](../skills/discovery/find-academic-supervisors/SKILL.md), [CV](../skills/applications/tailor-resume/SKILL.md) when needed, [outreach](../skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Combined verified PhD supervisor/postdoc host shortlist, Excel/CSV and user-controlled tracker; personalized PhD email drafts for selected eligible PhD recipients only |
 
 ## How each workflow runs
 
@@ -17,7 +17,7 @@ A workflow coordinates two or more standalone skills. Each can run independently
 4. **Preparation:** load appropriate companion skills, collect authentic evidence and prepare separate target-specific drafts.
 5. **Review and handoff:** inspect deliverables, label gaps, preserve the master CV and private checkpoints. Never send or submit.
 
-This is the general edition. Choose countries supported by each discovery skill (PhD, postdoc and master's: European countries).
+This is the general edition. Choose countries supported by each discovery skill (all four discovery skills: European countries).
 
 ### Example
 
@@ -25,6 +25,6 @@ This is the general edition. Choose countries supported by each discovery skill 
 Use find-positions-and-tailor-cv with my research interests and CV. Search my selected European countries for relevant PhD positions. Return the shortlist first, and wait for me to choose roles before tailoring any application documents.
 ```
 
-A recurring search is optional, not part of a default application workflow. Use the same search brief and preserve private dated records for comparison; incomplete searches must not replace the last successful baseline.
+A recurring search is optional, not part of a default application workflow. Supervisor discovery supports a continuous user-owned relationship tracker across requested updates; it does not start background monitoring or contact anyone. Postdoctoral host discovery ends at the shortlist/tracker in this workflow; the existing email skill is PhD-specific. Use the same search brief and preserve private dated records for comparison; incomplete searches must not replace the last successful baseline.
 
 [View standalone skills and prompts](../skills/README.md) · [Back to project overview](../README.md)
