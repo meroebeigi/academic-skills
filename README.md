@@ -25,10 +25,11 @@ This is the Nordic edition, covering Denmark, Sweden, Norway, Finland and Icelan
 
 Discovery supports search-only (no CV required) and candidate assessment (evidence required). Master's discovery additionally offers general or detailed academic assessment. The PhD and postdoc finders target 50 verified relevant vacancies in search-only mode or 50 confirmed eligible qualifying matches in assessment mode. Both retain qualifying results beyond target and report justified shortfalls. Postdoc discovery also reports verified conditional eligibility separately and uses a research-first application priority score. Master's discovery investigates every relevant recognized institution without a numerical cap; it reports verified conditional opportunities separately and uses independent admission, compatibility, priority and scholarship assessments. Supervisor discovery covers both PhD supervision and postdoctoral hosting, even without advertised recruitment; it offers focused or comprehensive research, separate compatibility models, and a private user-controlled tracker. A skill never needs to run the full workflow. The PhD correspondence skill uses supervisor discovery as its preferred handoff, supports independent review or actual-thread replies, and requires explicit strategy approval before drafting. It permits only one unanswered follow-up per inquiry after 10–14 calendar days from confirmed sending, when contact rules allow.
 
-## Planned standalone writing skills
+## Planned standalone skills
 
 - `write-statement-of-purpose` — planned, not implemented.
 - `write-academic-cover-letter` — planned, not implemented.
+- `prepare-academic-interview` — planned, not implemented (future interview preparation, mock interviews and feedback integration).
 
 Identify the actual required document by the institution's prompt. Use the motivation-letter skill only for true motivation letters; when an SOP or academic cover letter is required and its separate skill is unavailable, the letter stage is blocked, not replaced by a motivation letter. Continue verified discovery and selected CV preparation; explain pending documents and do not claim readiness.
 
@@ -47,10 +48,12 @@ For PhD and postdoc, finish the batch and include all qualifying matches found, 
 
 | Workflow | What happens |
 | --- | --- |
-| [PhD vacancy and application](workflows/find-positions-and-tailor-cv/SKILL.md) | Find or verify PhDs → applicant selects → tailor CV → route required document; motivation letter if applicable |
-| [Postdoc vacancy and application](workflows/find-postdocs-and-prepare-application/SKILL.md) | Find or verify postdocs → applicant selects → tailor CV → verify required letter type; cover-letter skill planned |
-| [Master's programme and application](workflows/find-masters-and-prepare-application/SKILL.md) | Find or verify programmes → applicant selects → tailor CV → route required document; motivation letter if applicable |
-| [Supervisor discovery and outreach](workflows/academic-application-workflow/SKILL.md) | Find supervisors/hosts → applicant selects verified PhD recipients → CV/confirmed interests → verify and approve inquiry/scientific link → draft and review → authorized private tracker; postdoc hosts discovery only |
+| [PhD vacancy and application](workflows/find-positions-and-tailor-cv/SKILL.md) | Find/verify PhDs → select → research dossier/checklist → approved personalized documents and optional PhD outreach → readiness/tracking/feedback |
+| [Postdoc vacancy and application](workflows/find-postdocs-and-prepare-application/SKILL.md) | Find/verify postdocs → select → research contribution/independence and eligibility → personalized documents/readiness/tracking; cover-letter skill planned |
+| [Master's programme and application](workflows/find-masters-and-prepare-application/SKILL.md) | Find/verify programmes → select → curriculum/admission/independent scholarship dossier → personalized documents/readiness/tracking |
+| [Supervisor discovery and outreach](workflows/academic-application-workflow/SKILL.md) | Find supervisors/hosts → applicant selects verified PhD recipients → CV/confirmed interests → verify and approve inquiry/scientific link → draft and review → independent private tracker; postdoc hosts discovery only |
+
+All four workflows use a [shared methodology](workflows/shared/workflow-methodology.md) with flexible entry, explicit selection and approval, verified dossier/checklist, evidence-based personalization, versioned profile, QA and continuous user-controlled tracking. Each workflow has a **separate private applicant workspace** (independent profile, evidence, documents and tracker); shared instructions do not imply shared data. Application workflows use adaptive preparation readiness (default ≥80 quality and ≥80 evidence coverage, mandatory gates independent), not admission probability. Supervisor outreach uses its own rubric and tracker, not application-readiness scoring. See [workspace structure](workflows/shared/workspace-management.md) and [readiness rubric](workflows/shared/application-readiness.md).
 
 ## Quick start
 
@@ -60,7 +63,7 @@ For PhD and postdoc, finish the batch and include all qualifying matches found, 
 git clone --branch nordic-academic-skills --single-branch https://github.com/meroebeigi/academic-skills.git
 ```
 
-2. Choose a skill above. Provide the full skill folder (including references and assets) to a compatible AI environment using its supported skill or document-loading method. For a workflow also provide its companion skills.
+2. Choose a skill above. Provide the full skill folder (including references and assets) to a compatible AI environment using its supported skill or document-loading method. For a workflow also provide its companion skills, the workflow's shared references and handoff guide; see the workflow guide.
 3. Describe what you want and supply the relevant documents privately.
 
 Example prompt:
