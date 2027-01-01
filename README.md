@@ -19,7 +19,7 @@ This is the Nordic edition, covering Denmark, Sweden, Norway, Finland and Icelan
 | [find-postdoc-positions](skills/discovery/find-postdoc-positions/SKILL.md) | Verified postdoc and equivalent PhD-required research roles; match and priority scores; Excel and CSV |
 | [find-masters-programs](skills/discovery/find-masters-programs/SKILL.md) | Master's programmes, general/detailed assessment, eligibility, costs and scholarships; Excel and CSV |
 | [find-academic-supervisors](skills/discovery/find-academic-supervisors/SKILL.md) | Verified potential PhD supervisors and postdoctoral hosts; role-specific compatibility, priority and relationship tracking; Excel and CSV |
-| [tailor-resume](skills/applications/tailor-resume/SKILL.md) | Master or tailored academic CV; Word and PDF by default |
+| [tailor-resume](skills/applications/tailor-resume/SKILL.md) | Create, improve or tailor academic CVs; Word and PDF plus separate assessment, skills gaps, change log and development roadmap |
 | [write-motivation-letter](skills/applications/write-motivation-letter/SKILL.md) | Target-specific motivation letter, statement or research cover letter |
 | [draft-phd-supervisor-emails](skills/outreach/draft-phd-supervisor-emails/SKILL.md) | Personalized supervisor outreach drafts; Word |
 

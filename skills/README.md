@@ -39,8 +39,16 @@ See [source coverage](discovery/find-academic-supervisors/references/search-sour
 
 ## Applications
 
-- [Create and tailor an academic CV](applications/tailor-resume/SKILL.md), with an editable LaTeX template, class file, and PDF preview.
+- [Create, improve and tailor an academic CV](applications/tailor-resume/SKILL.md) — master CV, independently tailored versions, separate assessment and change log; Word/PDF by default, optional LaTeX.
 - [Write an academic motivation letter](applications/write-motivation-letter/SKILL.md)
+
+## Academic CV contract
+
+The CV skill supports creating a comprehensive master CV, improving an existing CV or tailoring separate CVs to applicant-selected master's, PhD, postdoctoral and research-focused positions. Start with CV/profile and necessary evidence only. Conduct comprehensive academic candidate assessment; map actual official mandatory and desirable requirements to supported direct/transferable competencies, separate confirmed gaps from missing evidence, and resolve essential contradictions. Every CV includes an opening Professional Summary unless a mandatory template prohibits it; research-direction suggestions require candidate confirmation. Only paraphrase, clarify and strategically reorder documented/candidate-confirmed facts; never invent qualifications, metrics, publication status, responsibilities or insert unsupported target keywords. Adapt sections, grades/coursework, outputs, experience, skills, achievements, service, language/credentials and privacy-conscious references to academic level. Preserve the private master, original facts and separate target versions and change logs.
+
+The Nordic guide covers Denmark, Sweden, Norway, Finland and Iceland, with official country-specific credential starting points and institution-specific application checks. Official template, page/format/language limits and academic AI-use rules take priority; otherwise use clean professional machine-readable design and appropriate academic length. Deliver editable Word and matching PDF by default, optional LaTeX, and a separate comprehensive assessment report (candidate profile, requirement mapping, skills/evidence gaps, change log, development roadmap and QA/readiness). Reuse authorized verified discovery evidence and selected IDs; no automated CV batches, external sharing or submission.
+
+See [candidate assessment](applications/tailor-resume/references/candidate-assessment.md), [tailoring methodology](applications/tailor-resume/references/tailoring-methodology.md), [professional summary](applications/tailor-resume/references/professional-summary.md), [skills-gap analysis](applications/tailor-resume/references/skills-gap-analysis.md), [report](applications/tailor-resume/references/assessment-report.md), [regional guidance](applications/tailor-resume/references/regional-guidance.md), [workflow handoff](applications/tailor-resume/references/structured-handoff.md) and [acceptance checks](applications/tailor-resume/references/validation.md).
 
 ## Outreach
 
@@ -93,7 +101,7 @@ Additional Nordic references: [admissions and requirements](discovery/find-maste
 
 ## Academic CV and letter formats
 
-The default CV deliverables are editable Word (.docx) and PDF unless the applicant or institution specifies another format.
+The default CV deliverables are editable Word (.docx) and matching PDF, plus a separate comprehensive assessment report, unless the applicant or institution specifies another format. Preserve the master CV and keep each target version and assessment private.
 
 ### LaTeX CV template
 
@@ -132,7 +140,7 @@ Use $find-postdoc-positions to search for postdocs and equivalent PhD-required r
 ### Create and tailor an academic CV
 
 ```text
-Use $tailor-resume with my CV or academic notes and the official posting [URL or attachment]. Follow [page limit, language, file format or template]. Map important criteria to verified experience, tailor each relevant section, preserve my master CV, and flag material gaps separately.
+Use $tailor-resume to [create a master CV / improve my existing CV / tailor a separate CV to my selected academic opportunity]. Use my CV or academic profile and supporting documents only as needed. For tailoring use official requirements [URL or attachment, country, institution, role/programme ID], recheck instructions and AI-assistance rules. Follow [page limit, language, format or template]. Confirm inferred research directions, include an opening Professional Summary unless prohibited by a mandatory template, map mandatory/desirable criteria to supported evidence and review every section. Only paraphrase, restructure and align actual facts. Preserve my private master and independent versions. Deliver editable Word and matching PDF by default (or official format; optional LaTeX), separate comprehensive requirement/gap assessment, change log and development roadmap. Never invent information, contact referees, upload externally or submit.
 ```
 
 ### Write an academic motivation letter
